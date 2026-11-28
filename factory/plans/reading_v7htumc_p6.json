@@ -1,0 +1,40 @@
+{
+ "source": "v7htumc.mp4",
+ "brand": "KT_READING6",
+ "test": false,
+ "clips": [
+  {
+   "slug": "ireadanswer",
+   "in": 112.9,
+   "out": 153.8,
+   "hook": [
+    "Why Rich People",
+    "Never Stop Reading"
+   ],
+   "caption": "How one habit lets a person talk about almost anything.\n\nKevin Trudeau recalls an evening at home with some very successful guests. Subject after subject came up, and he had something to say on each one. Finally they asked how he knew so much.\n\nHis answer was simple: he read about it, talked to people about it, and learned about it. Kevin explains that those three plain steps built his knowledge.\n\nWhich subject would you like to learn about next?\n\n#ad #success #mindset #kevintrudeau",
+   "cta_kind": "question"
+  },
+  {
+   "slug": "bookliststory",
+   "in": 454.9,
+   "out": 509.9,
+   "hook": [
+    "The Rich Man's",
+    "Reading List"
+   ],
+   "caption": "How a room of rich people shared what they read.\n\nKevin Trudeau describes a business meeting of the Billionaire Boys Club. Each member agreed to share the books he had read and enjoyed lately.\n\nOne member handed out a thick stapled guide to the more than a thousand books he read in five years, ranked in his order of preference. He left out the ones he did not like.\n\nThen Kevin asks what books you would have brought. Probably nothing, he says.\n\nWhat would be on your list today?\n\n#ad #wealth #success #kevintrudeau",
+   "cta_kind": "offer"
+  },
+  {
+   "slug": "peopleskillgold",
+   "in": 830.4,
+   "out": 885.3,
+   "hook": [
+    "Why People Skills",
+    "Still Build Success"
+   ],
+   "caption": "Why one old-fashioned skill still sets people apart.\n\nKevin Trudeau says one skill makes a person stand out with everyone they meet: interpersonal relationship skills.\n\nHe argues few people have it today because so much communication happens by text. Many no longer know how to meet someone, hold a conversation, be heard, or get people to like them.\n\nKevin names the book he calls the greatest on the topic: How to Win Friends and Influence People by Dale Carnegie.\n\nWhen did you last have a really good face-to-face conversation?\n\n#ad #relationships #success #kevintrudeau",
+   "cta_kind": "question"
+  }
+ ]
+}

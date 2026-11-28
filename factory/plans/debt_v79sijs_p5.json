@@ -1,0 +1,28 @@
+{
+ "source": "v79sijs.mp4",
+ "brand": "KT_DEBT5",
+ "test": false,
+ "clips": [
+  {
+   "slug": "underfive",
+   "in": 1164.2,
+   "out": 1201.0,
+   "hook": [
+    "Why Half-Used Cards Hurt Your Credit"
+   ],
+   "caption": "Your credit score cares how much of your limit you use.\n\nKevin Trudeau explains the idea of credit utilization. If you use half of your limit, your score still goes down.\n\nHis rule is to stay under five percent of the limit, which means owing very little on the card at any time.\n\nKevin says that is what it takes for the score to go up.\n\nHow much of your limit do you usually use?\n\n#ad #credit #money #habits",
+   "cta_kind": "offer"
+  },
+  {
+   "slug": "zerobalance",
+   "in": 1409.4,
+   "out": 1452.8,
+   "hook": [
+    "How Kevin Uses Credit Cards",
+    "Safely"
+   ],
+   "caption": "A credit card isn't the enemy. Spending money you don't have is.\n\nKevin Trudeau says that before he uses a card he asks one question: do I have the money in my bank account to pay for this?\n\nHe explains that he uses a credit card instead of a debit card for safety, because if a debit number gets out, someone can reach your bank account. He keeps business charge cards separate from personal credit.\n\nHis bottom line: you want a high credit score.\n\nDo you ask yourself that question before you swipe?\n\n#ad #credit #money #habits",
+   "cta_kind": "offer"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "source": "v6sr8uf.mp4",
+ "brand": "KT_PRIORITIES6",
+ "test": false,
+ "clips": [
+  {
+   "slug": "abpriority",
+   "in": 1763.0,
+   "out": 1797.6,
+   "hook": [
+    "A Daily Habits Question"
+   ],
+   "caption": "One question that sorts a whole to-do list in seconds.\n\nKevin explains a step he takes the night before. He reads each item on his list and makes what he calls a determination, not just a decision.\n\nThe question: does this absolutely, positively have to happen today? If the answer is no, it instantly becomes a B priority.\n\nWhich item on your list would you move to B first?\n\n#ad #habits #success #kevintrudeau",
+   "cta_kind": "question"
+  },
+  {
+   "slug": "ontopworld",
+   "in": 1884.6,
+   "out": 1930.0,
+   "hook": [
+    "How Success Feels",
+    "By Ten O'Clock"
+   ],
+   "caption": "How to finish your key tasks and feel great by mid-morning.\n\nKevin explains a priority system where very few items count as A priorities. He says when you finish those in 30 to 45 minutes or an hour, you feel powerful and efficient.\n\nThen you choose from the B list whatever you want to do next, whatever gives you some pleasure. Kevin says that even with part of the list undone, you still feel great.\n\nWhich task would you pick as your first A priority?\n\n#ad #success #habits #kevintrudeau",
+   "cta_kind": "offer"
+  },
+  {
+   "slug": "vanishthought",
+   "in": 2195.7,
+   "out": 2228.7,
+   "hook": [
+    "How Habits Keep",
+    "Ideas From Vanishing"
+   ],
+   "caption": "The simple way to stop good ideas from vanishing.\n\nKevin explains that a thought will vanish into the ether unless you write it down. So he keeps a page for each key person he works with.\n\nWhen something comes to mind to discuss with that person, he writes it on their page and closes the book. Any time another thought comes, he adds it.\n\nWhere do you keep the ideas you are afraid to forget?\n\n#ad #habits #business #kevintrudeau",
+   "cta_kind": "offer"
+  }
+ ]
+}

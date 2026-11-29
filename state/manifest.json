@@ -8828,7 +8828,12 @@
    "file": "KT_LUCK10/01_mindmachine_54s.mp4",
    "caption": "The machine had already finished. The result still followed the wish.\n\nKevin Trudeau describes a test in which a random number generator ran a billion selections with nobody around. Only after it finished did the researchers bring in a person. They asked the person to want more zeros than ones, and the person did.\n\nKevin says that in every repeat of the test, the machine had given the number the person wanted more of. He calls it spooky, and says it points to a field where time and space don't work the way we think.\n\nWhether you believe it or not, it is a strange idea to sit with.\n\nWhen did something go your way and you felt it was not an accident?\n\n#ad #luck #mindset #kevintrudeau",
    "bytes": 14569455,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "youtube": "posted",
+    "tiktok": "held - Tiktok spaced 3h apart",
+    "instagram": "held - Instagram spaced 2.5h apart while under review"
+   },
    "cta_kind": "question",
    "t5_best": 29.7,
    "t5_from": null,
@@ -8840,7 +8845,14 @@
    "cine_v": 16,
    "scheduled_at": "2026-11-29T11:47",
    "cta_keyword": "GOALS",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1596206498979822/",
+    "youtube": "https://youtube.com/shorts/g8ZKJZz_IPA"
+   },
+   "caption_at_post": "The machine had already finished. The result still followed the wish.\n\nKevin Trudeau describes a test in which a random number generator ran a billion selections with nobody around. Only after it finished did the researchers bring in a person. They asked the person to want more zeros than ones, and the person did.\n\nKevin says that in every repeat of the test, the machine had given the number the person wanted more of. He calls it spooky, and says it points to a field where time and space don't work the way we think.\n\nWhether you believe it or not, it is a strange idea to sit with.\n\nWhen did something go your way and you felt it was not an accident?\n\n#ad #luck #mindset #kevintrudeau",
+   "posted_at": "2026-11-29T11:52"
   },
   {
    "file": "KT_RELATIONSHIPS11/01_wrongquestion_45s.mp4",
@@ -9029,7 +9041,7 @@
    "cover": "KT_WEALTH30--02_moneytarget_55s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "scheduled_at": "2026-11-29T11:50",
+   "scheduled_at": "2026-11-29T12:37",
    "cta_keyword": "GOALS",
    "cta_variant": 1
   }

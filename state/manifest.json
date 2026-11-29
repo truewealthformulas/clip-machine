@@ -6083,13 +6083,12 @@
    "bytes": 11338080,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-19T06:33",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "style": "T5",
    "t5_v": 5,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-03T19:08"
   },
   {
    "file": "KT_READING4/01_muskhabit_38s.mp4",
@@ -8754,7 +8753,13 @@
    "file": "KT_WORDS6/01_parentswords_52s.mp4",
    "caption": "Old voices from childhood can still shape how you think about money.\n\nKevin Trudeau explains that when you practice saying a big goal out loud, old programming can come to the surface. A guidance counselor who said you would never amount to anything. A parent who said you would struggle your whole life.\n\nHe says that is exactly why the exercise is worth doing. The words bring up what you absorbed long ago, so you can see it for what it is.\n\nWhat you were told as a kid may still be running your adult choices.\n\nWhose voice do you hear when you think about money?\n\n#ad #money #mindset #kevintrudeau",
    "bytes": 18172427,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "t5_best": 44.0,
    "t5_from": null,
@@ -8766,7 +8771,17 @@
    "cine_v": 16,
    "scheduled_at": "2026-11-29T16:15",
    "cta_keyword": "GOALS",
-   "cta_variant": 3
+   "cta_variant": 3,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1123551147137695/",
+    "instagram": "https://www.instagram.com/reel/DgVyD8AxhmW/",
+    "youtube": "https://youtube.com/shorts/n42cnK8QkwI"
+   },
+   "caption_at_post": "Old voices from childhood can still shape how you think about money.\n\nKevin Trudeau explains that when you practice saying a big goal out loud, old programming can come to the surface. A guidance counselor who said you would never amount to anything. A parent who said you would struggle your whole life.\n\nHe says that is exactly why the exercise is worth doing. The words bring up what you absorbed long ago, so you can see it for what it is.\n\nWhat you were told as a kid may still be running your adult choices.\n\nWhose voice do you hear when you think about money?\n\n#ad #money #mindset #kevintrudeau",
+   "posted_at": "2026-11-29T16:23",
+   "done": true,
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/113"
   },
   {
    "file": "KT_ADVERSITY23/01_partnerultimatum_45s.mp4",

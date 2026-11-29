@@ -30,7 +30,10 @@ DRY = "--dry" in sys.argv
 POSTS_PER_DAY = int(os.environ.get("POSTS_PER_DAY", "5"))
 WINDOW_H = 48
 ISSUE_TITLE = "Posting health: action needed"
-OK_WORDS = ("posted", "in your tiktok inbox", "inbox", "duplicate", "story posted")
+# "held - ..." is a DECISION (daily cap, spacing, quiet hours, flagged source),
+# not a failure. 27 Nov 2026: the watch retried held TikToks and sent 6 drafts
+# in 4 hours past the 4-a-day / 3-h gate. Held is never retried.
+OK_WORDS = ("posted", "in your tiktok inbox", "inbox", "duplicate", "story posted", "held")
 LOGIN_WORDS = ("token", "oauth", "expired", "revoked", "invalid_grant", "unauthorized",
                "401", "permission", "not configured", "access_token", "session has been invalidated")
 SKIP_PLATFORMS = ("instagram_story",)       # a story failure never counts against a post

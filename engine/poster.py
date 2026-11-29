@@ -544,7 +544,22 @@ def ig_clean(caption):
     if not body:
         return " ".join(tags)
     question = next((l for l in reversed(body[1:]) if l.endswith("?")), "")
-    out = [body[0]] + (["", question] if question else [])
+    # Instagram is searched like a search engine now: the first line carries
+    # the words people type (29 Nov 2026).
+    KW = {"money": "money mindset", "wealth": "how to build wealth", "rich": "how to get rich",
+          "success": "success habits", "mindset": "millionaire mindset", "habits": "success habits",
+          "confidence": "confidence", "goals": "goal setting", "manifest": "manifesting",
+          "love": "relationships", "business": "business advice", "discipline": "self discipline",
+          "motivation": "motivation", "leadership": "leadership", "luck": "luck mindset"}
+    kws = []
+    for t in tags:
+        k = KW.get(t.lstrip("#").lower())
+        if k and k not in kws:
+            kws.append(k)
+    first = body[0]
+    if kws:
+        first = f"{first.rstrip('.')} | Kevin Trudeau on {' & '.join(kws[:2])}"
+    out = [first] + (["", question] if question else [])
     return "\n".join(out + ([""," ".join(tags)] if tags else []))
 
 
@@ -958,12 +973,19 @@ def instagram(path, caption, public_url, clip=None, trial=False):
     if clip and clip.get("cover") and public_url.endswith(".mp4"):
         body["cover_url"] = public_url.rsplit("/", 1)[0] + "/" + clip["cover"]
         body.pop("thumb_offset", None)
+    # 29 Nov 2026, the owner (Instagram restriction lifted, "how to improve the
+    # views like TikTok?"): every reel goes out as a TRIAL to non-followers
+    # first, graduating to followers by itself when it performs well
+    # (SS_PERFORMANCE). IG_TRIAL=0 turns it off.
+    if not trial and os.environ.get("IG_TRIAL", "1") == "1":
+        trial = True
     if trial:
         # share_to_feed is meaningless for a trial - it has no followers to
         # share to - and sending both is how you get a container that is
         # accepted and then behaves like an ordinary reel.
         body.pop("share_to_feed", None)
-        body["trial_params"] = json.dumps({"graduation_strategy": "MANUAL"})
+        body["trial_params"] = json.dumps({"graduation_strategy":
+                                           os.environ.get("IG_TRIAL_GRAD", "SS_PERFORMANCE")})
     # PAID PARTNERSHIP LABEL. 15 Oct 2026: Instagram flagged six reels as
     # branded content without the label ("Tu reel parece ser contenido de
     # marca..."). They ARE affiliate promotions, so every post carries the
@@ -980,6 +1002,13 @@ def instagram(path, caption, public_url, clip=None, trial=False):
     d = _j(r)
     if not d.get("id") and body.get("cover_url"):   # cover refused: keep the label, drop the cover
         body.pop("cover_url", None)
+        r = requests.post(f"https://graph.facebook.com/v21.0/{ig}/media", timeout=T,
+                          data=body)
+        d = _j(r)
+    if not d.get("id") and body.get("trial_params"):   # trial refused: post it as an ordinary reel
+        body.pop("trial_params", None)
+        body["share_to_feed"] = "true"
+        trial = False
         r = requests.post(f"https://graph.facebook.com/v21.0/{ig}/media", timeout=T,
                           data=body)
         d = _j(r)

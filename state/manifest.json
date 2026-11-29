@@ -6063,7 +6063,6 @@
    "bytes": 13946904,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-18T19:31",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 6.9,
@@ -6076,7 +6075,7 @@
    "tiktok_file": "KT_MANIFESTING9--01_howwillpresent_40s__tt.mp4",
    "cine_v": 16,
    "cine_cover": 13,
-   "stale": true
+   "scheduled_at": "2026-12-01T12:20"
   },
   {
    "file": "KT_ADVERSITY13/01_defeatsuccess_39s.mp4",
@@ -6126,7 +6125,6 @@
    "bytes": 16178944,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-11-19T06:33",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 38.8,
@@ -6139,7 +6137,7 @@
    "cine_cover": 13,
    "tiktok_file": "KT_ADVERSITY14--01_turnaround_46s__tt.mp4",
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-01T08:10"
   },
   {
    "file": "KT_SUCCESS26/01_ninetofive_51s.mp4",
@@ -6354,7 +6352,6 @@
    "bytes": 11012916,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-21T07:06",
    "cta_keyword": "GOALS",
    "cta_variant": 4,
    "t5_best": 37.1,
@@ -6365,7 +6362,7 @@
    "cover": "KT_BELIEF--01_selfdoubtprogram_43s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-01T09:54"
   },
   {
    "file": "KT_MINDSET40/01_blessenemies_40s.mp4",
@@ -6373,7 +6370,6 @@
    "bytes": 15318012,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-11-23T10:12",
    "cta_keyword": "GOALS",
    "cta_variant": 7,
    "t5_best": 30.2,
@@ -6384,7 +6380,7 @@
    "cover": "KT_MINDSET40--01_blessenemies_40s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-02T08:29"
   },
   {
    "file": "KT_MINDSET40/01_noteasy_33s.mp4",
@@ -6392,7 +6388,6 @@
    "bytes": 15186905,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-20T20:06",
    "cta_keyword": "GOALS",
    "cta_variant": 2,
    "t5_best": 17.8,
@@ -6405,7 +6400,7 @@
    "cine_cover": 14,
    "tiktok_file": "KT_MINDSET40--01_noteasy_33s__tt.mp4",
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-11-29T21:45"
   },
   {
    "file": "KT_MONEY10/01_letgooutcome_58s.mp4",
@@ -6482,7 +6477,6 @@
    "bytes": 16926147,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-20T20:50",
    "cta_keyword": "GOALS",
    "cta_variant": 3,
    "t5_best": 42.0,
@@ -6493,7 +6487,7 @@
    "cover": "KT_WORDS4--01_mimicking_49s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-01T13:22"
   },
   {
    "file": "KT_ADVERSITY15/01_lostbusiness_42s.mp4",
@@ -6571,7 +6565,6 @@
    "bytes": 14113739,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-21T07:06",
    "cta_keyword": "GOALS",
    "cta_variant": 2,
    "t5_best": 12.2,
@@ -6582,7 +6575,7 @@
    "cover": "KT_ADVERSITY17--01_persistence_50s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-03T11:55"
   },
   {
    "file": "KT_BUSINESS4/01_prisonstory_45s.mp4",
@@ -6616,7 +6609,6 @@
    "bytes": 25479184,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-11-23T12:18",
    "cta_keyword": "GOALS",
    "cta_variant": 10,
    "t5_best": 9.1,
@@ -6629,7 +6621,7 @@
    "cine_cover": 14,
    "tiktok_file": "KT_BUSINESS4--02_billgates_48s__tt.mp4",
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-11-30T11:54"
   },
   {
    "file": "KT_LETTINGGO4/01_judgeprison_43s.mp4",
@@ -6637,7 +6629,6 @@
    "bytes": 14748861,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-11-21T08:00",
    "cta_keyword": "GOALS",
    "cta_variant": 3,
    "t5_best": 16.5,
@@ -6648,7 +6639,7 @@
    "cover": "KT_LETTINGGO4--01_judgeprison_43s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-11-30T14:22"
   },
   {
    "file": "KT_LUCK7/01_broadcast_50s.mp4",
@@ -6701,7 +6692,6 @@
    "bytes": 11893891,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-21T09:52",
    "cta_keyword": "GOALS",
    "cta_variant": 4,
    "t5_best": 23.4,
@@ -6712,7 +6702,7 @@
    "cover": "KT_MILLIONAIRE3--01_mouthmoney_50s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-11-30T21:06"
   },
   {
    "file": "KT_RELATIONSHIPS8/01_sailboat_56s.mp4",
@@ -6851,7 +6841,6 @@
    "bytes": 16164350,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-27T06:43",
    "cta_keyword": "GOALS",
    "cta_variant": 25,
    "t5_best": 30.9,
@@ -6864,7 +6853,7 @@
    "cine_cover": 14,
    "tiktok_file": "KT_ADVERSITY19--01_tibetanmonks_58s__tt.mp4",
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-03T12:47"
   },
   {
    "file": "KT_ADVERSITY19/02_frankl_43s.mp4",
@@ -6872,7 +6861,6 @@
    "bytes": 12860998,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-24T07:20",
    "cta_keyword": "GOALS",
    "cta_variant": 18,
    "t5_best": 15.6,
@@ -6885,7 +6873,7 @@
    "cine_cover": 15,
    "tiktok_file": "KT_ADVERSITY19--02_frankl_43s__tt.mp4",
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-11-29T19:05"
   },
   {
    "file": "KT_ATTITUDE5/01_oilhole_39s.mp4",
@@ -6926,7 +6914,6 @@
    "bytes": 11984029,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-25T11:24",
    "cta_keyword": "GOALS",
    "cta_variant": 24,
    "t5_best": 45.9,
@@ -6937,7 +6924,7 @@
    "cover": "KT_ATTITUDE5--02_stupidstatement_53s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-01T21:00"
   },
   {
    "file": "KT_BUSINESS5/01_commskills_34s.mp4",
@@ -7018,7 +7005,6 @@
    "bytes": 15661569,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-24T08:15",
    "cta_keyword": "GOALS",
    "cta_variant": 19,
    "t5_best": 16.5,
@@ -7029,7 +7015,7 @@
    "cover": "KT_LETTINGGO5--01_letgomyth_41s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-02T14:08"
   },
   {
    "file": "KT_LETTINGGO5/01_tirednotbored_38s.mp4",
@@ -7102,7 +7088,6 @@
    "bytes": 21218485,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-23T16:06",
    "cta_keyword": "GOALS",
    "cta_variant": 16,
    "t5_best": 30.9,
@@ -7115,7 +7100,7 @@
    "cine_cover": 14,
    "tiktok_file": "KT_LUCK8--01_mindrandom_69s__tt.mp4",
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-11-30T15:36"
   },
   {
    "file": "KT_MANIFESTING12/01_moremoney_41s.mp4",
@@ -7123,7 +7108,6 @@
    "bytes": 14568515,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-22T11:30",
    "cta_keyword": "GOALS",
    "cta_variant": 6,
    "t5_best": 5.3,
@@ -7134,7 +7118,7 @@
    "cover": "KT_MANIFESTING12--01_moremoney_41s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-11-30T07:55"
   },
   {
    "file": "KT_MANIFESTING12/02_feelbetter_46s.mp4",
@@ -7142,7 +7126,6 @@
    "bytes": 11778356,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-11-25T09:50",
    "cta_keyword": "GOALS",
    "cta_variant": 23,
    "t5_best": 5.6,
@@ -7153,7 +7136,7 @@
    "cover": "KT_MANIFESTING12--02_feelbetter_46s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-03T06:54"
   },
   {
    "file": "KT_MANIFESTING13/01_rightfrequency_35s.mp4",
@@ -7161,7 +7144,6 @@
    "bytes": 16432772,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-11-23T13:21",
    "cta_keyword": "GOALS",
    "cta_variant": 15,
    "t5_best": 18.7,
@@ -7172,7 +7154,7 @@
    "cover": "KT_MANIFESTING13--01_rightfrequency_35s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-01T18:33"
   },
   {
    "file": "KT_MANIFESTING14/01_recipemushroom_55s.mp4",
@@ -7180,7 +7162,6 @@
    "bytes": 15035026,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-11-23T10:12",
    "cta_keyword": "GOALS",
    "cta_variant": 13,
    "t5_best": 14.9,
@@ -7191,7 +7172,7 @@
    "cover": "KT_MANIFESTING14--01_recipemushroom_55s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-11-30T18:33"
   },
   {
    "file": "KT_MEMORY4/01_namedeal_53s.mp4",
@@ -7277,7 +7258,6 @@
    "bytes": 17317846,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-23T12:15",
    "cta_keyword": "GOALS",
    "cta_variant": 14,
    "t5_best": 39.1,
@@ -7288,7 +7268,7 @@
    "cover": "KT_MINDSET45--01_missingfirststep_46s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-02T12:54"
   },
   {
    "file": "KT_MONEY12/01_richsay_56s.mp4",
@@ -7296,7 +7276,6 @@
    "bytes": 21262450,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-22T12:15",
    "cta_keyword": "GOALS",
    "cta_variant": 7,
    "t5_best": 6.0,
@@ -7307,7 +7286,7 @@
    "cover": "KT_MONEY12--01_richsay_56s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-11-30T21:16"
   },
   {
    "file": "KT_SUCCESS33/01_puppetstrings_43s.mp4",
@@ -7586,11 +7565,10 @@
    "style": "T5",
    "cover": "KT_ADVERSITY20--01_gameoflife_41s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-27T12:59",
    "cta_keyword": "GOALS",
    "cta_variant": 23,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-03T09:37"
   },
   {
    "file": "KT_ADVERSITY20/02_winnersfight_30s.mp4",
@@ -7605,13 +7583,12 @@
    "style": "T5",
    "cover": "KT_ADVERSITY20--02_winnersfight_30s__cover15.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-24T12:56",
    "cta_keyword": "GOALS",
    "cta_variant": 5,
    "cine_cover": 15,
    "tiktok_file": "KT_ADVERSITY20--02_winnersfight_30s__tt.mp4",
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-11-30T06:34"
   },
   {
    "file": "KT_ADVERSITY21/01_worsethanyou_38s.mp4",
@@ -7701,11 +7678,10 @@
    "style": "T5",
    "cover": "KT_ADVERSITY22--02_coldmind_47s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-27T13:14",
    "cta_keyword": "GOALS",
    "cta_variant": 24,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-01T15:51"
   },
   {
    "file": "KT_DEBT3/01_coffeecandryer_60s.mp4",
@@ -7720,11 +7696,10 @@
    "style": "T5",
    "cover": "KT_DEBT3--01_coffeecandryer_60s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-24T20:44",
    "cta_keyword": "GOALS",
    "cta_variant": 9,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-02T15:36"
   },
   {
    "file": "KT_LETTINGGO6/01_fakinghappy_57s.mp4",
@@ -7778,11 +7753,10 @@
    "style": "T5",
    "cover": "KT_LUCK9--01_dnaplanet_56s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-27T16:30",
    "cta_keyword": "GOALS",
    "cta_variant": 25,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-02T12:12"
   },
   {
    "file": "KT_LUCK9/01_raffleknew_52s.mp4",
@@ -7797,11 +7771,10 @@
    "style": "T5",
    "cover": "KT_LUCK9--01_raffleknew_52s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-24T08:15",
    "cta_keyword": "GOALS",
    "cta_variant": 2,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-11-29T20:33"
   },
   {
    "file": "KT_MANIFESTING15/01_juliachild_51s.mp4",
@@ -7816,11 +7789,10 @@
    "style": "T5",
    "cover": "KT_MANIFESTING15--01_juliachild_51s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-24T21:47",
    "cta_keyword": "GOALS",
    "cta_variant": 10,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-02T19:57"
   },
   {
    "file": "KT_MANIFESTING16/01_heartattack_56s.mp4",
@@ -7893,11 +7865,10 @@
    "style": "T5",
    "cover": "KT_MANIFESTING17--01_brainbroadcastreceiver_34s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-23T20:01",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-02T06:25"
   },
   {
    "file": "KT_MANIFESTING17/02_stairsnosebreath_53s.mp4",
@@ -7952,11 +7923,10 @@
    "style": "T5",
    "cover": "KT_MILLIONAIRE5--01_obsessionjourney_33s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-24T09:53",
    "cta_keyword": "GOALS",
    "cta_variant": 3,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-02T19:17"
   },
   {
    "file": "KT_MILLIONAIRE5/02_voicebrain_49s.mp4",
@@ -8007,13 +7977,12 @@
    "style": "T5",
    "cover": "KT_MONEY13--01_rollsroycejoe_59s__cover15.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-25T08:30",
    "cta_keyword": "GOALS",
    "cta_variant": 11,
    "cine_cover": 15,
    "tiktok_file": "KT_MONEY13--01_rollsroycejoe_59s__tt.mp4",
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-01T11:57"
   },
   {
    "file": "KT_PERSISTENCE3/01_dreamaddslife_37s.mp4",
@@ -8028,11 +7997,10 @@
    "style": "T5",
    "cover": "KT_PERSISTENCE3--01_dreamaddslife_37s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-23T21:39",
    "cta_keyword": "GOALS",
    "cta_variant": 1,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-02T09:27"
   },
   {
    "file": "KT_PERSISTENCE3/01_persistencecarbon_45s.mp4",
@@ -8122,11 +8090,10 @@
    "style": "T5",
    "cover": "KT_READING5--01_magicbelieving_58s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-25T13:05",
    "cta_keyword": "GOALS",
    "cta_variant": 15,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-01T20:18"
   },
   {
    "file": "KT_RELATIONSHIPS10/01_givefirst_42s.mp4",
@@ -8141,11 +8108,10 @@
    "style": "T5",
    "cover": "KT_RELATIONSHIPS10--01_givefirst_42s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-27T11:56",
    "cta_keyword": "GOALS",
    "cta_variant": 22,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-03T08:09"
   },
   {
    "file": "KT_RELATIONSHIPS10/01_notaloneship_41s.mp4",
@@ -8160,11 +8126,10 @@
    "style": "T5",
    "cover": "KT_RELATIONSHIPS10--01_notaloneship_41s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-24T11:23",
    "cta_keyword": "GOALS",
    "cta_variant": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-11-30T09:40"
   },
   {
    "file": "KT_SUCCESS38/01_sensesliemind_53s.mp4",
@@ -8218,11 +8183,10 @@
    "style": "T5",
    "cover": "KT_WEALTH21--01_rightpeople_40s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-24T16:11",
    "cta_keyword": "GOALS",
    "cta_variant": 7,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-02T21:59"
   },
   {
    "file": "KT_WEALTH22/01_dreamnotdelusion_63s.mp4",
@@ -8237,11 +8201,10 @@
    "style": "T5",
    "cover": "KT_WEALTH22--01_dreamnotdelusion_63s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-25T09:50",
    "cta_keyword": "GOALS",
    "cta_variant": 12,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-01T07:36"
   },
   {
    "file": "KT_WEALTH23/01_losteverything_55s.mp4",
@@ -8306,7 +8269,6 @@
    "bytes": 14260253,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-11-24T07:20",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 16.4,
@@ -8317,7 +8279,7 @@
    "cover": "KT_ATTITUDE6--01_attitudecheck_36s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-11-30T11:45"
   },
   {
    "file": "KT_ATTITUDE6/01_nextshinything_55s.mp4",

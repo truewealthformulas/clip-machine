@@ -8028,8 +8028,14 @@
    "file": "KT_PERSISTENCE3/01_persistencecarbon_45s.mp4",
    "caption": "No carbon, no steel. No persistence, no character.\n\nKevin shares Napoleon Hill's idea that persistence is to character what carbon is to steel: the most important element.\n\nHe says most people fail because they stop making new plans when the old ones fail. Ray Kroc did the opposite and stayed committed to his goal, not to one venture.\n\nWhat plan did you drop too soon?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #goals",
    "bytes": 10241290,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "t5_best": 20.3,
    "t5_from": null,
@@ -8043,7 +8049,16 @@
    "cta_variant": 26,
    "cine_cover": 16,
    "tiktok_file": "KT_PERSISTENCE3--01_persistencecarbon_45s__tt.mp4",
-   "cine_v": 16
+   "cine_v": 16,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1162287419829249/",
+    "instagram": "https://www.instagram.com/reel/DgU02T3B0OW/",
+    "youtube": "https://youtube.com/shorts/_OVMzetFCLo"
+   },
+   "caption_at_post": "No carbon, no steel. No persistence, no character.\n\nKevin shares Napoleon Hill's idea that persistence is to character what carbon is to steel: the most important element.\n\nHe says most people fail because they stop making new plans when the old ones fail. Ray Kroc did the opposite and stayed committed to his goal, not to one venture.\n\nWhat plan did you drop too soon?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #goals",
+   "posted_at": "2026-11-29T07:28",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/109"
   },
   {
    "file": "KT_PERSISTENCE3/02_lovepullsthree_43s.mp4",

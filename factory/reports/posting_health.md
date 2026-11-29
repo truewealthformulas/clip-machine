@@ -1,14 +1,6 @@
-# Posting health - Sun 29 Nov 2026 08:49
+# Posting health - Sun 29 Nov 2026 17:54
 
-- Posted today: **2** (target 5)
-- Queue: **0** clip(s) = 0.0 days, folders: none
+- Posted today: **6** (target 5)
+- Queue: **42** clip(s) = 8.4 days, folders: KT_ADVERSITY13, KT_ADVERSITY14, KT_ADVERSITY17, KT_ADVERSITY19, KT_ADVERSITY20, KT_ADVERSITY22, KT_ATTITUDE5, KT_ATTITUDE6, KT_BELIEF, KT_BUSINESS4, KT_DEBT3, KT_LETTINGGO4, KT_LETTINGGO5, KT_LUCK7, KT_LUCK8, KT_LUCK9, KT_MANIFESTING12, KT_MANIFESTING13, KT_MANIFESTING14, KT_MANIFESTING15, KT_MANIFESTING17, KT_MANIFESTING9, KT_MILLIONAIRE3, KT_MILLIONAIRE5, KT_MINDSET40, KT_MINDSET45, KT_MONEY12, KT_MONEY13, KT_PERSISTENCE3, KT_READING5, KT_RELATIONSHIPS10, KT_SUCCESS33, KT_WEALTH21, KT_WEALTH22, KT_WORDS4
 - Login problems: none
-- Retried once (upload glitches): 1
-  - KT_MANIFESTING17/02_stairsnosebreath_53s.mp4 -> tiktok, instagram
-
-## Glitches seen (48h)
-- KT_MANIFESTING17/02_stairsnosebreath_53s.mp4 on tiktok: held - Tiktok spaced 3h apart
-- KT_MANIFESTING17/02_stairsnosebreath_53s.mp4 on instagram: held - Instagram spaced 4h apart while under review
-
-## Needs you
-- [ ] **Queue low:** 0 clip(s) = 0.0 days. The clipper agent runs daily; if this stays low check the `agents` workflow log.
+- Retried once (upload glitches): 0

@@ -7360,7 +7360,6 @@
    "bytes": 14142776,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-11-24T09:53",
    "cta_keyword": "GOALS",
    "cta_variant": 20,
    "t5_best": 34.0,
@@ -7371,7 +7370,7 @@
    "cover": "KT_SUCCESS33--02_richartifacts_41s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-03T16:08"
   },
   {
    "file": "KT_SUCCESS36/01_thinkbig_43s.mp4",

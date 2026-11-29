@@ -9031,7 +9031,13 @@
    "file": "KT_WEALTH30/02_moneytarget_55s.mp4",
    "caption": "Why owning money once made people feel hunted.\n\nKevin Trudeau tells a story about a farmer on the prairie. A dying rider hands him a bag of gold and asks only for a burial.\n\nThe farmer doesn't feel safe. He feels hunted, because back then there were no banks, and anyone holding money became a target.\n\nKevin says that kind of fear can be passed down through families and sit quietly under what we believe about money today.\n\nWhat did your family teach you about having money?\n\n#ad #money #mindset #wealth",
    "bytes": 15371562,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "t5_best": 20.3,
    "t5_from": null,
@@ -9043,7 +9049,17 @@
    "cine_v": 16,
    "scheduled_at": "2026-11-29T12:37",
    "cta_keyword": "GOALS",
-   "cta_variant": 1
+   "cta_variant": 1,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1542321351283540/",
+    "instagram": "https://www.instagram.com/reel/DgVZcFVtHvq/",
+    "youtube": "https://youtube.com/shorts/YHDmM280dTE"
+   },
+   "caption_at_post": "Why owning money once made people feel hunted.\n\nKevin Trudeau tells a story about a farmer on the prairie. A dying rider hands him a bag of gold and asks only for a burial.\n\nThe farmer doesn't feel safe. He feels hunted, because back then there were no banks, and anyone holding money became a target.\n\nKevin says that kind of fear can be passed down through families and sit quietly under what we believe about money today.\n\nWhat did your family teach you about having money?\n\n#ad #money #mindset #wealth",
+   "posted_at": "2026-11-29T12:48",
+   "done": true,
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/112"
   }
  ],
  "replan_v": 3

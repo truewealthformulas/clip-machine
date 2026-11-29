@@ -1,0 +1,41 @@
+# Replies to new Instagram comments every 30 minutes (agents/ig_replies.py).
+# 29 Nov 2026, the owner: yes. No links, no promotion; quiet 23:00-07:00 NY.
+name: ig-replies
+on:
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "Write the replies, send nothing"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "5,35 * * * *"
+concurrency:
+  group: ig-replies
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  replies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q anthropic requests
+      - run: python agents/ig_replies.py ${{ inputs.dry && '--dry --force' || '' }}
+      - name: Remember what was answered
+        if: ${{ !inputs.dry }}
+        run: |
+          git config user.name "kt-machine"
+          git config user.email "noreply@github.com"
+          git add state/ig_replied.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -q -m "ig replies"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

@@ -735,9 +735,14 @@ def render(src, t_in, t_out, hook, phrases, dst, seed, cover=None):
 
 # ---------------------------------------------------------------- the jobs
 
+def _revivable(c):
+    m = re.search(r"\((\d+)/10\)", str(c.get("dropped") or ""))
+    return bool(m) and int(m.group(1)) >= POINT_MIN
+
+
 def queued(man):
     return [c for c in man["clips"]
-            if not c.get("done") and not c.get("posting") and not c.get("posted_at")
+            if (not c.get("done") or _revivable(c)) and not c.get("posting") and not c.get("posted_at")
             and not any("posted" in str(v) for v in (c.get("status") or {}).values())
             and (c.get("cine_v") or 0) < CINE_V]
 
@@ -872,7 +877,11 @@ def start_thought(srt, t_in, t_out):
     return t_in
 
 
-POINT_MIN = int(os.environ.get("CINE_POINT_MIN", "7"))
+# 29 Nov 2026: at 7 the gate threw out 46 clips scored 6/10 in a week and the
+# queue ran dry (2 videos on 28 Nov, none for 14 h). 6 = a clear, complete point
+# that is merely not the strongest; 5 and below still go. Clips dropped at 6
+# come back into the queue (revivable) and are cut again.
+POINT_MIN = int(os.environ.get("CINE_POINT_MIN", "6"))
 
 
 def point_window(srt, t_in, t_out):
@@ -1136,6 +1145,8 @@ def cmd_commit(d):
             os.remove(tup)
         # restyle must leave it alone: it is finished in its own style
         c["style"], c["t5_v"], c["cine_v"] = R.STYLE, R.T5_V, CINE_V
+        if c.pop("dropped", None):
+            c.pop("done", None)          # revived: back in the posting queue
         c["bytes"] = os.path.getsize(p)
         n += 1
         print("cinematic in:", f)

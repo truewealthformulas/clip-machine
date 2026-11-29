@@ -6673,7 +6673,6 @@
    "bytes": 22516230,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-11-23T10:12",
    "cta_keyword": "GOALS",
    "cta_variant": 9,
    "t5_best": 39.4,
@@ -6684,7 +6683,7 @@
    "cover": "KT_LUCK7--02_solarplexus_52s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-03T14:12"
   },
   {
    "file": "KT_MILLIONAIRE3/01_mouthmoney_50s.mp4",
@@ -7846,11 +7845,10 @@
    "style": "T5",
    "cover": "KT_MANIFESTING17--01_billionairemindwave_46s__cover.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-11-26T06:59",
    "cta_keyword": "GOALS",
    "cta_variant": 19,
    "cine_v": 16,
-   "stale": true
+   "scheduled_at": "2026-12-05T06:50"
   },
   {
    "file": "KT_MANIFESTING17/01_brainbroadcastreceiver_34s.mp4",

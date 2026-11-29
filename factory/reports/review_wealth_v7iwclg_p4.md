@@ -1,0 +1,11 @@
+# Rules review: wealth_v7iwclg_p4 (KT_WEALTH37, source v7iwclg.mp4)
+
+1 clip(s) approved.
+
+- DROP `workformoney`: Starts mid-thought ('And you hit a couple of them.') and ends by opening a new contrast ('It's not that you work all day and make a million dollars a year...') without finishing it. It does not stand alone. The 7-word hook was also over the limit, and the caption carried a hand-written GIN line in first person ('my highlights').
+- DROP `homelessfree`: Starts mid-thought ('So with financial resources.') and ends on an open question about needing a certain amount of money, so it is a setup with no payoff. A stranger would not follow it. The hook promise ('Freedom Without Money Is Not Freedom') is also not delivered.
+- FIXED `debtfreedream`: Clear method and example about debt and goals. The hook was 7 words with parentheses, and the caption had a hand-written GIN line in first person ('my highlights'), which the machine adds itself. Both are rewritten. (hook was 'Define Your Debt Free / Life (Money Goal)')
+- DROP `notquitting`: Starts mid-quote ('I'm going to do this.') and ends by moving into a new 'go back to the steps' setup, so the payoff is lost. The timestamps span about 61s against the stated 38.9s, which makes the length unreliable. The caption also has a hand-written GIN line in first person.
+- DROP `misery`: Starts on a garbled mid-thought ('We would laugh that nade fun out.') and ends on an unrelated question to someone else ('So you mentioned about dream for building, right?'). The caption also uses 'millionaire' language and has a hand-written GIN line in first person.
+- DROP `deservemoney`: Starts mid-thought ('I deserve it.') and ends on an unfinished list of excuses with no punchline. The caption's 'self-image problem' claim is not in the spoken words. The hook opens with 'Do You', which is not a promise word and targets the viewer personally. The caption also has a hand-written GIN line in first person.
+- DROP `dreambigfirst`: Starts mid-thought ('I need to get the income out.') and ends on a context-dependent reference to 'Rebecca who boarded that plane', so it does not stand alone. The timestamps span about 45s against the stated 34.9s. The caption also has a hand-written GIN line in first person.

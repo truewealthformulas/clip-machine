@@ -1,0 +1,15 @@
+# Rules review: wealth_v77l7um_p2 (KT_WEALTH38, source v77l7um.mp4)
+
+3 clip(s) approved.
+
+- FIXED `easiesttime`: Hook was 7 words and didn't start with a promise word. Caption had the hand-written 'in my highlights' line (impersonation, duplicates the machine CTA) and described an ending that isn't in the clip. Clip itself is clean: 38.6s, starts on the Gates story, ends on the punchline. (hook was 'Easier To Make Money / Than Ever Before')
+- FIXED `seepotential`: Clip is good: 56.7s, starts on the setup, ends on the 'listen to people who have what you want' payoff. The hook uses 'I' (impersonating Kevin) and the caption has the hand-written highlights line. There is a mild 'hell' in the audio. (hook was 'The Business Idea / I Laughed At')
+- DROP `casinoowner`: The main point is a gambling system that 'made millions' and 'clearly works'. That is a results claim and promotes gambling, and any caption about it carries FTC and platform risk. It also uses 'degenerate gamblers' language.
+- FIXED `worthymoney`: Content is fine: 47.8s, starts at 'Do you have belief in yourself?' and ends on a clean line. Only the hand-written highlights line ('in my highlights') has to go. (hook was 'Why Worthiness Decides / Your Money')
+- FIXED `beststudent`: Clip is usable at 38.2s. The caption mentions a cruise ship and a 'sweet spot' that are not in the clip, and it has the hand-written highlights line. I removed the direct-sales company reference and any income wording. (hook was 'Why Confidence Starts / With Learning')
+- DROP `casinodiscipline`: The audio contains a slur ('retarded person') and 'degenerate gambler'. The topic is gambling, and the clip starts mid-scene ('You look at anybody else here...'). It cannot be fixed with a caption.
+- FIXED `sabotagelove`: Clip is fine: 33.6s, ends on a clear payoff about mindset. The hook spoke to the viewer ('You Sabotage'), and the caption had the hand-written highlights line and the 'miserable' framing. (hook was 'Why You Sabotage Love / And Money')
+- FIXED `worthyscotch`: Clip is good: 48.8s, ends on 'I love being me'. The caption had the hand-written highlights line. I rewrote it to avoid featuring cigars and alcohol. Note that cigar and scotch are visible and audible in the clip, which is a minor Meta/TikTok tobacco and alcohol policy risk. The main message is self-worth. (hook was 'Why Feeling Worthy / Comes Before Money')
+- FIXED `nowhole`: Content is fine: 53.0s, starts and ends cleanly, and the lesson is about things not making you whole. Only the hand-written highlights line has to go. (hook was "Why Money Won't / Make You Whole")
+- FIXED `completeyou`: Clip is usable: 39.5s, ends on a clear line. The caption had the hand-written highlights line and a riddle-style opener that addresses the viewer's relationship, so I rewrote it to speak about the idea. The 'copyright violation' interjection is a minor wobble in the middle. (hook was 'Why Real Love Never / Completes You')
+kept the best 3 of 8 approved clip(s) (one per episode): ['Why Confidence Starts With Learning', 'The Success Advice Bill Gates Gave', 'Why Real Love Never Completes You']

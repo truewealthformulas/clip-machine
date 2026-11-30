@@ -8344,7 +8344,12 @@
    "file": "KT_ATTITUDE6/01_attitudecheck_36s.mp4",
    "caption": "Where you look decides how you respond to your life.\n\nKevin Trudeau asks a direct question: when you look at your situation, do you see the obstacles, the challenges and the facts? Or do you keep your eye on what you want, your goal, your dream?\n\nHe says it is easy to blame what others do and what you are dealing with. His line: when your attitude is right, the facts don't count.\n\nWhere is your attention going today?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "bytes": 14260253,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "youtube": "init failed 400: {'error': {'code': 400, 'message': 'The user has exceeded the number of videos they may upload.', 'errors': [{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtu",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post",
+    "instagram": "held - Instagram spaced 2.5h apart while under review"
+   },
    "cta_kind": "offer",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
@@ -8356,7 +8361,14 @@
    "cover": "KT_ATTITUDE6--01_attitudecheck_36s__cover.jpg",
    "cover_v": 4,
    "cine_v": 16,
-   "scheduled_at": "2026-11-30T11:45"
+   "scheduled_at": "2026-11-30T11:45",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1470828321688638/"
+   },
+   "caption_at_post": "Where you look decides how you respond to your life.\n\nKevin Trudeau asks a direct question: when you look at your situation, do you see the obstacles, the challenges and the facts? Or do you keep your eye on what you want, your goal, your dream?\n\nHe says it is easy to blame what others do and what you are dealing with. His line: when your attitude is right, the facts don't count.\n\nWhere is your attention going today?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
+   "posted_at": "2026-11-30T11:47",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/115"
   },
   {
    "file": "KT_ATTITUDE6/01_nextshinything_55s.mp4",

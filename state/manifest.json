@@ -6621,7 +6621,13 @@
    "file": "KT_BUSINESS4/02_billgates_48s.mp4",
    "caption": "Was it luck? Bill Gates gave an honest answer on live TV.\n\nKevin Trudeau recalls Larry King asking Bill Gates the secret to his success. Gates said he was in the right place at the right time and that luck played a part. Kevin adds that you create your own luck with your own thoughts.\n\nGates also said many people stood in the same place he did. The difference was that he had vision. He saw the potential in the computer business and most people didn't.\n\nWhat potential are you not seeing yet?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "bytes": 25479184,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "held - Tiktok spaced 3h apart"
+   },
    "cta_kind": "offer",
    "cta_keyword": "GOALS",
    "cta_variant": 10,
@@ -6635,7 +6641,16 @@
    "cine_cover": 14,
    "tiktok_file": "KT_BUSINESS4--02_billgates_48s__tt.mp4",
    "cine_v": 16,
-   "scheduled_at": "2026-11-30T12:32"
+   "scheduled_at": "2026-11-30T12:32",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1460328245603759/",
+    "instagram": "https://www.instagram.com/reel/DgX9rjYpZdY/",
+    "youtube": "https://youtube.com/shorts/xhY0hDK9Z1c"
+   },
+   "caption_at_post": "Was it luck? Bill Gates gave an honest answer on live TV.\n\nKevin Trudeau recalls Larry King asking Bill Gates the secret to his success. Gates said he was in the right place at the right time and that luck played a part. Kevin adds that you create your own luck with your own thoughts.\n\nGates also said many people stood in the same place he did. The difference was that he had vision. He saw the potential in the computer business and most people didn't.\n\nWhat potential are you not seeing yet?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
+   "posted_at": "2026-11-30T12:42",
+   "done": true
   },
   {
    "file": "KT_LETTINGGO4/01_judgeprison_43s.mp4",

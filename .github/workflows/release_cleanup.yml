@@ -1,0 +1,23 @@
+# Keeps the 'media' release under GitHub's 1,000-file limit (agents/release_cleanup.py).
+name: release-cleanup
+on:
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "Only count what would be deleted"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 9 * * *"
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: python agents/release_cleanup.py ${{ inputs.dry && '--dry' || '' }}

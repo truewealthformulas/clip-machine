@@ -2,7 +2,7 @@
  "clips": [
   {
    "file": "KT_MIND/01_iamamillionaire_62s.mp4",
-   "caption": "Ad: Kevin Trudeau on the exact moment you've earned the right to say \"I am a millionaire\" \u2014 and why saying it before you believe it just keeps you stuck. Which stage are you on right now?",
+   "caption": "Ad: Kevin Trudeau on the exact moment you've earned the right to say \"I am a millionaire\" — and why saying it before you believe it just keeps you stuck. Which stage are you on right now?",
    "bytes": 42027239,
    "done": true,
    "status": {
@@ -22,7 +22,7 @@
     "instagram": "https://www.instagram.com/reel/DeQMrrQDAKe/",
     "youtube": "https://youtube.com/shorts/UGIy4qyf9vk"
    },
-   "caption_at_post": "Ad: Kevin Trudeau on the exact moment you've earned the right to say \"I am a millionaire\" \u2014 and why saying it before you believe it just keeps you stuck. Which stage are you on right now?",
+   "caption_at_post": "Ad: Kevin Trudeau on the exact moment you've earned the right to say \"I am a millionaire\" — and why saying it before you believe it just keeps you stuck. Which stage are you on right now?",
    "posted_at": "2026-10-08T20:16",
    "tt_extra": "dropped - no clear point (6/10)"
   },
@@ -127,7 +127,7 @@
     "facebook": "https://facebook.com/reel/1116887407455460/",
     "instagram": "https://www.instagram.com/reel/DeUGnxmAhbz/"
    },
-   "caption_at_post": "Ad: Kevin Trudeau on why the very first step toward a big goal isn't \"I want\" \u2014 it's a much smaller word. Would you actually say it out loud?",
+   "caption_at_post": "Ad: Kevin Trudeau on why the very first step toward a big goal isn't \"I want\" — it's a much smaller word. Would you actually say it out loud?",
    "posted_at": "2026-10-10T08:40",
    "style": "C1",
    "tt_extra": "dropped - no clear point (6/10)"
@@ -6100,7 +6100,9 @@
    "style": "T5",
    "t5_v": 5,
    "cine_v": 16,
-   "scheduled_at": "2026-12-03T19:08"
+   "scheduled_at": "2026-12-03T19:08",
+   "done": true,
+   "dropped": "no clear point (5/10)"
   },
   {
    "file": "KT_READING4/01_muskhabit_38s.mp4",
@@ -6404,7 +6406,7 @@
   {
    "file": "KT_MINDSET40/01_blessenemies_40s.mp4",
    "caption": "Bless the teacher who yelled at you. That is the hard part.\n\nKevin Trudeau recalls the bedtime prayers he said as a child. One blessed everyone, even a teacher he was upset with because she had yelled at him that day.\n\nHe says that sent love and good wishes to everyone, enemies included. His reason: whatever you give out will come back. For Kevin, that is the law of attraction.\n\nWho would be hardest for you to wish well?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #love #relationships #happiness",
-   "bytes": 15318012,
+   "bytes": 16998289,
    "status": {},
    "cta_kind": "offer",
    "cta_keyword": "GOALS",
@@ -6414,10 +6416,12 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MINDSET40--01_blessenemies_40s__cover.jpg",
+   "cover": "KT_MINDSET40--01_blessenemies_40s__cover17.jpg",
    "cover_v": 4,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-02T08:29"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-02T08:29",
+   "cine_cover": 17,
+   "tiktok_file": "KT_MINDSET40--01_blessenemies_40s__tt.mp4"
   },
   {
    "file": "KT_MINDSET40/01_noteasy_33s.mp4",
@@ -6624,7 +6628,7 @@
   {
    "file": "KT_ADVERSITY17/01_persistence_50s.mp4",
    "caption": "The one quality Rockefeller ranked above all others.\n\nKevin explains Rockefeller's view that no other quality is so essential to success of any kind as perseverance. It overcomes almost everything, even nature.\n\nHis challenge: when adversity shows up, do you quit or keep going, consistent and persistent? Kevin says success is a decision away, and once you make it, the whole universe comes to your aid.\n\nWhere in your life do you most need to keep going?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
-   "bytes": 14113739,
+   "bytes": 14097821,
    "status": {},
    "cta_kind": "question",
    "cta_keyword": "GOALS",
@@ -6634,10 +6638,12 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ADVERSITY17--01_persistence_50s__cover.jpg",
+   "cover": "KT_ADVERSITY17--01_persistence_50s__cover17.jpg",
    "cover_v": 4,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-03T11:55"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-03T11:55",
+   "cine_cover": 17,
+   "tiktok_file": "KT_ADVERSITY17--01_persistence_50s__tt.mp4"
   },
   {
    "file": "KT_BUSINESS4/01_prisonstory_45s.mp4",
@@ -6759,7 +6765,7 @@
   {
    "file": "KT_LUCK7/02_solarplexus_52s.mp4",
    "caption": "Your head and your heart aren't where this feeling lives.\n\nKevin says to put your attention in your solar plexus and ask what emotion is there. Is it contracted, like anger or fear? Neutral, like satisfied? Or positive, like happy, excited and inspired?\n\nHe calls it your emotional guidance system and says having access to it is the first step to being lucky.\n\nWhat emotion is there for you right now?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #luck #kevintrudeau",
-   "bytes": 22516230,
+   "bytes": 22384403,
    "status": {},
    "cta_kind": "question",
    "cta_keyword": "GOALS",
@@ -6769,10 +6775,12 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_LUCK7--02_solarplexus_52s__cover.jpg",
+   "cover": "KT_LUCK7--02_solarplexus_52s__cover17.jpg",
    "cover_v": 4,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-03T14:12"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-03T14:12",
+   "cine_cover": 17,
+   "tiktok_file": "KT_LUCK7--02_solarplexus_52s__tt.mp4"
   },
   {
    "file": "KT_MILLIONAIRE3/01_mouthmoney_50s.mp4",
@@ -6938,7 +6946,7 @@
   {
    "file": "KT_ADVERSITY19/01_tibetanmonks_58s.mp4",
    "caption": "What can a trained mind do in freezing cold?\n\nKevin describes photos of Tibetan monks meditating on snow in the Himalayas, doing the breath of fire. He says that within fifteen or twenty minutes the ice melts around them.\n\nHe also mentions Wim Hof, known as the Ice Man, who he says builds up heat in his body to handle freezing cold.\n\nIt is an example of how far training the mind may go.\n\nWhat do you think the mind is capable of?\n\nKevin's daily nutrition pick is in my highlights.\n\n#ad #mind #energy #kevintrudeau",
-   "bytes": 16164350,
+   "bytes": 15344158,
    "status": {},
    "cta_kind": "question",
    "cta_keyword": "GOALS",
@@ -6948,11 +6956,11 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ADVERSITY19--01_tibetanmonks_58s__cover14.jpg",
+   "cover": "KT_ADVERSITY19--01_tibetanmonks_58s__cover17.jpg",
    "cover_v": 4,
-   "cine_cover": 14,
+   "cine_cover": 17,
    "tiktok_file": "KT_ADVERSITY19--01_tibetanmonks_58s__tt.mp4",
-   "cine_v": 16,
+   "cine_v": 17,
    "scheduled_at": "2026-12-03T12:47"
   },
   {
@@ -7024,7 +7032,7 @@
   {
    "file": "KT_ATTITUDE5/02_stupidstatement_53s.mp4",
    "caption": "\"That's a stupid statement.\" That was Kevin's first reaction.\n\nHis mentors gave him one sentence: when your attitude's right, the facts don't count. He sat there with his notepad and thought that facts obviously count.\n\nBut the people in front of him were wealthy, calm and certain in a way he had never seen. He knew he was listening to the right people.\n\nWhen did you last dismiss an idea too fast?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
-   "bytes": 11984029,
+   "bytes": 11754771,
    "status": {},
    "cta_kind": "question",
    "cta_keyword": "GOALS",
@@ -7034,10 +7042,12 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ATTITUDE5--02_stupidstatement_53s__cover.jpg",
+   "cover": "KT_ATTITUDE5--02_stupidstatement_53s__cover17.jpg",
    "cover_v": 4,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-01T21:00"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-01T21:00",
+   "cine_cover": 17,
+   "tiktok_file": "KT_ATTITUDE5--02_stupidstatement_53s__tt.mp4"
   },
   {
    "file": "KT_BUSINESS5/01_commskills_34s.mp4",
@@ -7115,7 +7125,7 @@
   {
    "file": "KT_LETTINGGO5/01_letgomyth_41s.mp4",
    "caption": "Does everything really come once you let go? Kevin says no.\n\nKevin Trudeau respects the idea behind \"let go and let God\" and mentions his friend Wayne Dyer's advice to let things be. Then he pushes back with one line: if it is to be, it is up to me.\n\nHe says nothing just comes to you. You have to go get it, and the idea that everything arrives by magic once you release it is a myth.\n\nWhich do you lean on more, letting go or going after it?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
-   "bytes": 15661569,
+   "bytes": 14289097,
    "status": {},
    "cta_kind": "question",
    "cta_keyword": "GOALS",
@@ -7125,10 +7135,12 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_LETTINGGO5--01_letgomyth_41s__cover.jpg",
+   "cover": "KT_LETTINGGO5--01_letgomyth_41s__cover17.jpg",
    "cover_v": 4,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-02T14:08"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-02T14:08",
+   "cine_cover": 17,
+   "tiktok_file": "KT_LETTINGGO5--01_letgomyth_41s__tt.mp4"
   },
   {
    "file": "KT_LETTINGGO5/01_tirednotbored_38s.mp4",
@@ -7264,7 +7276,7 @@
   {
    "file": "KT_MANIFESTING12/02_feelbetter_46s.mp4",
    "caption": "Feeling good now doesn't mean a bottle of wine or a shopping spree.\n\nKevin Trudeau explains that quick fixes are only temporary and are not real good feeling. He says that at a low point, the goal isn't to feel great, it's to feel a little better.\n\nHe calls this a gradient: small steps up the scale, one at a time.\n\nWhen did you last aim for a little better instead of perfect?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #happiness #mind #kevintrudeau",
-   "bytes": 11778356,
+   "bytes": 14018280,
    "status": {},
    "cta_kind": "offer",
    "cta_keyword": "GOALS",
@@ -7274,15 +7286,17 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING12--02_feelbetter_46s__cover.jpg",
+   "cover": "KT_MANIFESTING12--02_feelbetter_46s__cover17.jpg",
    "cover_v": 4,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-03T06:54"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-03T06:54",
+   "cine_cover": 17,
+   "tiktok_file": "KT_MANIFESTING12--02_feelbetter_46s__tt.mp4"
   },
   {
    "file": "KT_MANIFESTING13/01_rightfrequency_35s.mp4",
    "caption": "You can want something badly and still never get it.\n\nKevin Trudeau says the key missing ingredient is to broadcast your desire in a certain way, on the right frequency. Wanting it hard is not enough.\n\nHe calls the sweet spot the billionaire brainwave, right between alpha and theta. In his view, that is where successful people put out their desires.\n\nHave you ever wanted something intensely and felt nothing happened?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #wealth #mindset #kevintrudeau",
-   "bytes": 16432772,
+   "bytes": 16426544,
    "status": {},
    "cta_kind": "offer",
    "cta_keyword": "GOALS",
@@ -7292,14 +7306,16 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING13--01_rightfrequency_35s__cover.jpg",
+   "cover": "KT_MANIFESTING13--01_rightfrequency_35s__cover17.jpg",
    "cover_v": 4,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-01T18:33"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-01T18:33",
+   "cine_cover": 17,
+   "tiktok_file": "KT_MANIFESTING13--01_rightfrequency_35s__tt.mp4"
   },
   {
    "file": "KT_MANIFESTING14/01_recipemushroom_55s.mp4",
-   "caption": "Good results start with instructions anyone can follow.\n\nKevin explains how chef Julia Child had housewives cook her recipe while she watched. Nobody got it right, and the problem was her instructions, not the cooks. One step said to saut\u00e9 mushrooms, and the cook covered the pan and steamed them.\n\nSo she rewrote it with detailed steps. Clear steps lead to clear results.\n\nWhere could a clearer step help you today?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
+   "caption": "Good results start with instructions anyone can follow.\n\nKevin explains how chef Julia Child had housewives cook her recipe while she watched. Nobody got it right, and the problem was her instructions, not the cooks. One step said to sauté mushrooms, and the cook covered the pan and steamed them.\n\nSo she rewrote it with detailed steps. Clear steps lead to clear results.\n\nWhere could a clearer step help you today?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
    "bytes": 15035026,
    "status": {
     "facebook": "posted",
@@ -7324,7 +7340,7 @@
     "facebook": "https://facebook.com/reel/1604846171672175/",
     "youtube": "https://youtube.com/shorts/hZeF4cfS3oU"
    },
-   "caption_at_post": "Good results start with instructions anyone can follow.\n\nKevin explains how chef Julia Child had housewives cook her recipe while she watched. Nobody got it right, and the problem was her instructions, not the cooks. One step said to saut\u00e9 mushrooms, and the cook covered the pan and steamed them.\n\nSo she rewrote it with detailed steps. Clear steps lead to clear results.\n\nWhere could a clearer step help you today?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
+   "caption_at_post": "Good results start with instructions anyone can follow.\n\nKevin explains how chef Julia Child had housewives cook her recipe while she watched. Nobody got it right, and the problem was her instructions, not the cooks. One step said to sauté mushrooms, and the cook covered the pan and steamed them.\n\nSo she rewrote it with detailed steps. Clear steps lead to clear results.\n\nWhere could a clearer step help you today?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
    "posted_at": "2026-11-30T18:40",
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/117"
   },
@@ -7409,7 +7425,7 @@
   {
    "file": "KT_MINDSET45/01_missingfirststep_46s.mp4",
    "caption": "Most people skip the first step of getting what they want.\n\nKevin Trudeau says the biggest mistake with the law of attraction is missing step one. It is not talked about in the books or the classes.\n\nHis point is that you must find the pain first. Ask yourself whether you truly need what you want, or only wish you had it. Most people only wish.\n\nWhat do you wish for that you do not truly need yet?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
-   "bytes": 17317846,
+   "bytes": 18044909,
    "status": {},
    "cta_kind": "question",
    "cta_keyword": "GOALS",
@@ -7419,10 +7435,12 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MINDSET45--01_missingfirststep_46s__cover.jpg",
+   "cover": "KT_MINDSET45--01_missingfirststep_46s__cover17.jpg",
    "cover_v": 4,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-02T12:54"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-02T12:54",
+   "cine_cover": 17,
+   "tiktok_file": "KT_MINDSET45--01_missingfirststep_46s__tt.mp4"
   },
   {
    "file": "KT_MONEY12/01_richsay_56s.mp4",
@@ -7524,7 +7542,7 @@
   {
    "file": "KT_SUCCESS33/02_richartifacts_41s.mp4",
    "caption": "Why rich families hold on to old heirlooms.\n\nKevin Trudeau shares his belief that wealthy people keep special items at home, such as old artwork or a family heirloom, because they feel the energy of lucky, successful owners stays in the item.\n\nIt is his personal view, not a promise of any result.\n\nStill, it raises a good question about the things we choose to surround ourselves with.\n\nWhat object in your home carries a story that matters to you?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #wealth #success #mindset #kevintrudeau",
-   "bytes": 14142776,
+   "bytes": 15646926,
    "status": {},
    "cta_kind": "offer",
    "cta_keyword": "GOALS",
@@ -7534,10 +7552,12 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_SUCCESS33--02_richartifacts_41s__cover.jpg",
+   "cover": "KT_SUCCESS33--02_richartifacts_41s__cover17.jpg",
    "cover_v": 4,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-03T16:08"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-03T16:08",
+   "cine_cover": 17,
+   "tiktok_file": "KT_SUCCESS33--02_richartifacts_41s__tt.mp4"
   },
   {
    "file": "KT_SUCCESS36/01_thinkbig_43s.mp4",
@@ -7720,7 +7740,7 @@
   {
    "file": "KT_ADVERSITY20/01_gameoflife_41s.mp4",
    "caption": "Pain is part of every goal worth chasing.\n\nKevin Trudeau says life is a game, and every game has pushback. Whether you want to grow, improve a relationship or earn more, there will be pain along the way.\n\nHe shares the Buddha's line: pain is inevitable, but suffering is optional. Successful people, he says, don't keep their focus on the problem.\n\nWhen did you last let pain talk you out of something you wanted?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
-   "bytes": 15668980,
+   "bytes": 16200813,
    "status": {},
    "cta_kind": "question",
    "t5_best": 4.1,
@@ -7728,12 +7748,14 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ADVERSITY20--01_gameoflife_41s__cover.jpg",
+   "cover": "KT_ADVERSITY20--01_gameoflife_41s__cover17.jpg",
    "cover_v": 4,
    "cta_keyword": "GOALS",
    "cta_variant": 23,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-03T09:37"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-03T09:37",
+   "cine_cover": 17,
+   "tiktok_file": "KT_ADVERSITY20--01_gameoflife_41s__tt.mp4"
   },
   {
    "file": "KT_ADVERSITY20/02_winnersfight_30s.mp4",
@@ -7883,7 +7905,7 @@
   {
    "file": "KT_DEBT3/01_coffeecandryer_60s.mp4",
    "caption": "They did not borrow for a clothes dryer. They saved for it.\n\nKevin Trudeau remembers when his parents decided to buy a new dryer. His father taped a label on an old coffee can, and the family dropped in nickels, dimes and quarters.\n\nKevin even shoveled snow to chip in. Six months later, the can held enough to pay for it.\n\nWhat is something you waited for, and enjoyed more because you did?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #habits #kevintrudeau",
-   "bytes": 13728964,
+   "bytes": 13477709,
    "status": {},
    "cta_kind": "question",
    "t5_best": 36.1,
@@ -7891,12 +7913,14 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_DEBT3--01_coffeecandryer_60s__cover.jpg",
+   "cover": "KT_DEBT3--01_coffeecandryer_60s__cover17.jpg",
    "cover_v": 4,
    "cta_keyword": "GOALS",
    "cta_variant": 9,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-02T15:36"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-02T15:36",
+   "cine_cover": 17,
+   "tiktok_file": "KT_DEBT3--01_coffeecandryer_60s__tt.mp4"
   },
   {
    "file": "KT_LETTINGGO6/01_fakinghappy_57s.mp4",
@@ -7948,12 +7972,14 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_LUCK9--01_dnaplanet_56s__cover.jpg",
+   "cover": "KT_LUCK9--01_dnaplanet_56s__cover17.jpg",
    "cover_v": 4,
    "cta_keyword": "GOALS",
    "cta_variant": 25,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-02T12:12"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-02T12:12",
+   "cine_cover": 17,
+   "tiktok_file": "KT_LUCK9--01_dnaplanet_56s__tt.mp4"
   },
   {
    "file": "KT_LUCK9/01_raffleknew_52s.mp4",
@@ -7996,12 +8022,14 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING15--01_juliachild_51s__cover.jpg",
+   "cover": "KT_MANIFESTING15--01_juliachild_51s__cover17.jpg",
    "cover_v": 4,
    "cta_keyword": "GOALS",
    "cta_variant": 10,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-02T19:57"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-02T19:57",
+   "cine_cover": 17,
+   "tiktok_file": "KT_MANIFESTING15--01_juliachild_51s__tt.mp4"
   },
   {
    "file": "KT_MANIFESTING16/01_heartattack_56s.mp4",
@@ -8045,7 +8073,7 @@
   {
    "file": "KT_MANIFESTING17/01_billionairemindwave_46s.mp4",
    "caption": "Rich people don't think the way you've been told to think.\n\nKevin Trudeau explains that when wealthy people were hooked up to brain monitors, their brains spent most of the time in two calm states, alpha and theta. They weren't stuck in the busy, analytical mode most of us live in all day.\n\nHe says the people who seem to manifest goals almost like magic share this pattern, especially when they are putting out a desire for something they want.\n\nWhen did you last feel calm and sure about something you wanted?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
-   "bytes": 16636186,
+   "bytes": 16865408,
    "status": {},
    "cta_kind": "question",
    "t5_best": 17.7,
@@ -8053,12 +8081,14 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING17--01_billionairemindwave_46s__cover.jpg",
+   "cover": "KT_MANIFESTING17--01_billionairemindwave_46s__cover17.jpg",
    "cover_v": 4,
    "cta_keyword": "GOALS",
    "cta_variant": 19,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-05T06:50"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-05T06:50",
+   "cine_cover": 17,
+   "tiktok_file": "KT_MANIFESTING17--01_billionairemindwave_46s__tt.mp4"
   },
   {
    "file": "KT_MANIFESTING17/01_brainbroadcastreceiver_34s.mp4",
@@ -8076,7 +8106,9 @@
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "cine_v": 16,
-   "scheduled_at": "2026-12-02T06:25"
+   "scheduled_at": "2026-12-02T06:25",
+   "done": true,
+   "dropped": "no clear point (5/10)"
   },
   {
    "file": "KT_MANIFESTING17/02_stairsnosebreath_53s.mp4",
@@ -8129,12 +8161,14 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MILLIONAIRE5--01_obsessionjourney_33s__cover.jpg",
+   "cover": "KT_MILLIONAIRE5--01_obsessionjourney_33s__cover17.jpg",
    "cover_v": 4,
    "cta_keyword": "GOALS",
    "cta_variant": 3,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-02T19:17"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-02T19:17",
+   "cine_cover": 17,
+   "tiktok_file": "KT_MILLIONAIRE5--01_obsessionjourney_33s__tt.mp4"
   },
   {
    "file": "KT_MILLIONAIRE5/02_voicebrain_49s.mp4",
@@ -8211,7 +8245,7 @@
   {
    "file": "KT_PERSISTENCE3/01_dreamaddslife_37s.mp4",
    "caption": "Shoot for the moon, even when dreams don't always come true.\n\nKevin explains that missing the moon still lands you among the stars. That is why he says you have to have a dream.\n\nHe says a dream gives life to your soul and, most of all, adds life to your years.\n\nWhat dream would get you out of bed tomorrow?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #happiness #goals #success",
-   "bytes": 14805469,
+   "bytes": 14681462,
    "status": {},
    "cta_kind": "question",
    "t5_best": 26.6,
@@ -8219,12 +8253,14 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_PERSISTENCE3--01_dreamaddslife_37s__cover.jpg",
+   "cover": "KT_PERSISTENCE3--01_dreamaddslife_37s__cover17.jpg",
    "cover_v": 4,
    "cta_keyword": "GOALS",
    "cta_variant": 1,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-02T09:27"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-02T09:27",
+   "cine_cover": 17,
+   "tiktok_file": "KT_PERSISTENCE3--01_dreamaddslife_37s__tt.mp4"
   },
   {
    "file": "KT_PERSISTENCE3/01_persistencecarbon_45s.mp4",
@@ -8304,7 +8340,7 @@
   {
    "file": "KT_READING5/01_magicbelieving_58s.mp4",
    "caption": "Broke performers, scraping by, and then they read one book.\n\nKevin Trudeau talks about The Science of Getting Rich, an older book that the movie The Secret was based on. He then tells of Hollywood performers who started out obscure and rarely got work, and who read The Magic of Believing.\n\nThey said it taught them to use their mind to create their reality. Kevin calls it a powerful book.\n\nWhat have you read that changed how you think?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #wealth #mindset #success",
-   "bytes": 17371507,
+   "bytes": 14661485,
    "status": {},
    "cta_kind": "offer",
    "t5_best": 15.4,
@@ -8312,17 +8348,19 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_READING5--01_magicbelieving_58s__cover.jpg",
+   "cover": "KT_READING5--01_magicbelieving_58s__cover17.jpg",
    "cover_v": 4,
    "cta_keyword": "GOALS",
    "cta_variant": 15,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-01T20:18"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-01T20:18",
+   "cine_cover": 17,
+   "tiktok_file": "KT_READING5--01_magicbelieving_58s__tt.mp4"
   },
   {
    "file": "KT_RELATIONSHIPS10/01_givefirst_42s.mp4",
    "caption": "Most people build a network asking what they can get. Kevin says that's backwards.\n\nKevin Trudeau explains that we often form relationships based on what others can give us. His answer is no.\n\nInstead, he says, approach people with the intention of what you can do for them. That is the act of giving, and he teaches that whatever you plant, you harvest.\n\nWhat can you do for someone this week?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #relationships #success #kevintrudeau",
-   "bytes": 14999420,
+   "bytes": 16127763,
    "status": {},
    "cta_kind": "offer",
    "t5_best": 7.4,
@@ -8330,12 +8368,14 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_RELATIONSHIPS10--01_givefirst_42s__cover.jpg",
+   "cover": "KT_RELATIONSHIPS10--01_givefirst_42s__cover17.jpg",
    "cover_v": 4,
    "cta_keyword": "GOALS",
    "cta_variant": 22,
-   "cine_v": 16,
-   "scheduled_at": "2026-12-03T08:09"
+   "cine_v": 17,
+   "scheduled_at": "2026-12-03T08:09",
+   "cine_cover": 17,
+   "tiktok_file": "KT_RELATIONSHIPS10--01_givefirst_42s__tt.mp4"
   },
   {
    "file": "KT_RELATIONSHIPS10/01_notaloneship_41s.mp4",
@@ -8425,7 +8465,9 @@
    "cta_keyword": "GOALS",
    "cta_variant": 7,
    "cine_v": 16,
-   "scheduled_at": "2026-12-02T21:59"
+   "scheduled_at": "2026-12-02T21:59",
+   "done": true,
+   "dropped": "no clear point (5/10)"
   },
   {
    "file": "KT_WEALTH22/01_dreamnotdelusion_63s.mp4",

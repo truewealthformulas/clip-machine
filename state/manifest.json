@@ -8136,7 +8136,13 @@
    "file": "KT_MONEY13/01_rollsroycejoe_59s.mp4",
    "caption": "Why successful people start small before they ever buy big.\n\nKevin Trudeau asked a Chicago car dealer named Joe if his first house was bought with cash. It wasn't. They lived in a small apartment and saved everything, then put half down on a first house, sold it, and paid cash for the second.\n\nKevin's lesson: successful people are willing to do what others won't.\n\nWhat would you give up for a few years to build something?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #money #kevintrudeau",
    "bytes": 15789923,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "t5_best": 45.8,
    "t5_from": null,
@@ -8150,7 +8156,17 @@
    "cine_cover": 15,
    "tiktok_file": "KT_MONEY13--01_rollsroycejoe_59s__tt.mp4",
    "cine_v": 16,
-   "scheduled_at": "2026-12-01T11:57"
+   "scheduled_at": "2026-12-01T11:57",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1864239518104599/",
+    "instagram": "https://www.instagram.com/reel/DgadtA4Bkl1/",
+    "youtube": "https://youtube.com/shorts/CwZHXtaD0R8"
+   },
+   "caption_at_post": "Why successful people start small before they ever buy big.\n\nKevin Trudeau asked a Chicago car dealer named Joe if his first house was bought with cash. It wasn't. They lived in a small apartment and saved everything, then put half down on a first house, sold it, and paid cash for the second.\n\nKevin's lesson: successful people are willing to do what others won't.\n\nWhat would you give up for a few years to build something?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #money #kevintrudeau",
+   "posted_at": "2026-12-01T12:01",
+   "done": true,
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/119"
   },
   {
    "file": "KT_PERSISTENCE3/01_dreamaddslife_37s.mp4",

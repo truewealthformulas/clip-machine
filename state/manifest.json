@@ -7297,7 +7297,13 @@
    "file": "KT_MANIFESTING13/01_rightfrequency_35s.mp4",
    "caption": "You can want something badly and still never get it.\n\nKevin Trudeau says the key missing ingredient is to broadcast your desire in a certain way, on the right frequency. Wanting it hard is not enough.\n\nHe calls the sweet spot the billionaire brainwave, right between alpha and theta. In his view, that is where successful people put out their desires.\n\nHave you ever wanted something intensely and felt nothing happened?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #wealth #mindset #kevintrudeau",
    "bytes": 16426544,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "offer",
    "cta_keyword": "GOALS",
    "cta_variant": 15,
@@ -7311,7 +7317,17 @@
    "cine_v": 17,
    "scheduled_at": "2026-12-01T18:33",
    "cine_cover": 17,
-   "tiktok_file": "KT_MANIFESTING13--01_rightfrequency_35s__tt.mp4"
+   "tiktok_file": "KT_MANIFESTING13--01_rightfrequency_35s__tt.mp4",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1140877865404280/",
+    "instagram": "https://www.instagram.com/reel/DgbL6pDuX0X/",
+    "youtube": "https://youtube.com/shorts/8RZY4Ob0SP0"
+   },
+   "caption_at_post": "You can want something badly and still never get it.\n\nKevin Trudeau says the key missing ingredient is to broadcast your desire in a certain way, on the right frequency. Wanting it hard is not enough.\n\nHe calls the sweet spot the billionaire brainwave, right between alpha and theta. In his view, that is where successful people put out their desires.\n\nHave you ever wanted something intensely and felt nothing happened?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #wealth #mindset #kevintrudeau",
+   "posted_at": "2026-12-01T18:44",
+   "done": true,
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/121"
   },
   {
    "file": "KT_MANIFESTING14/01_recipemushroom_55s.mp4",

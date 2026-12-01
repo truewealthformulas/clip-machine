@@ -7850,7 +7850,13 @@
    "file": "KT_ADVERSITY22/02_coldmind_47s.mp4",
    "caption": "Guards asked how he stayed calm. His answer: your mind.\n\nKevin Trudeau describes using a technique he knew while guards walked by and watched in amazement. One asked how he was doing it. Kevin's answer: you can train your mind to do anything.\n\nHe says he did not let the adversity control him. He took charge of it instead.\n\nWhat would change if you trained your mind the way you train your body?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #fear #kevintrudeau",
    "bytes": 15735527,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "offer",
    "t5_best": 7.1,
    "t5_from": null,
@@ -7862,7 +7868,17 @@
    "cta_keyword": "GOALS",
    "cta_variant": 24,
    "cine_v": 16,
-   "scheduled_at": "2026-12-01T15:51"
+   "scheduled_at": "2026-12-01T15:51",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1177046741441512/",
+    "instagram": "https://www.instagram.com/reel/Dga5WcbCk8P/",
+    "youtube": "https://youtube.com/shorts/0OJyuXxpIn0"
+   },
+   "caption_at_post": "Guards asked how he stayed calm. His answer: your mind.\n\nKevin Trudeau describes using a technique he knew while guards walked by and watched in amazement. One asked how he was doing it. Kevin's answer: you can train your mind to do anything.\n\nHe says he did not let the adversity control him. He took charge of it instead.\n\nWhat would change if you trained your mind the way you train your body?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #fear #kevintrudeau",
+   "posted_at": "2026-12-01T16:03",
+   "done": true,
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/120"
   },
   {
    "file": "KT_DEBT3/01_coffeecandryer_60s.mp4",

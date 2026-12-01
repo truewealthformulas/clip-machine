@@ -8351,7 +8351,13 @@
    "file": "KT_WEALTH22/01_dreamnotdelusion_63s.mp4",
    "caption": "You need a big dream. You also can't live in a dream world.\n\nKevin Trudeau explains that people with huge imaginations dream on a large scale. He points to Walt Disney, who was flat broke while he talked about building a whole city.\n\nHe says Disney could dream big, and that is very different from living in a fantasy. In Kevin's words, if you only dream and never act, you are delusional.\n\nWhere in your life do you dream big and still take real steps?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
    "bytes": 16783120,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "offer",
    "t5_best": 56.5,
    "t5_from": null,
@@ -8363,7 +8369,17 @@
    "cta_keyword": "GOALS",
    "cta_variant": 12,
    "cine_v": 16,
-   "scheduled_at": "2026-12-01T07:36"
+   "scheduled_at": "2026-12-01T07:36",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2044957236184459/",
+    "instagram": "https://www.instagram.com/reel/DgZ_tXpAB7c/",
+    "youtube": "https://youtube.com/shorts/fDhmrLp6c8Q"
+   },
+   "caption_at_post": "You need a big dream. You also can't live in a dream world.\n\nKevin Trudeau explains that people with huge imaginations dream on a large scale. He points to Walt Disney, who was flat broke while he talked about building a whole city.\n\nHe says Disney could dream big, and that is very different from living in a fantasy. In Kevin's words, if you only dream and never act, you are delusional.\n\nWhere in your life do you dream big and still take real steps?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
+   "posted_at": "2026-12-01T07:40",
+   "done": true,
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/118"
   },
   {
    "file": "KT_WEALTH23/01_losteverything_55s.mp4",

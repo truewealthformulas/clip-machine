@@ -46,7 +46,8 @@ LANG = os.environ.get("CINE_LANG", "en").strip().lower() or "en"
 # stock video, no key, licensed for use in videos. factory/assets/broll/videos.txt
 # lists hand-picked clips per theme; Pexels (if a key ever exists) is tried first.
 MIXKIT_LIST = os.path.join(HERE, "assets", "broll", "videos.txt")
-CINE_V = 16   # 16: TikTok back to 22-40 s, standalone opening.
+CINE_V = 17   # 17: redo - the short cuts of 26 Nov-1 Dec were refused (release full at 1,000 files).
+CINE_V_16 = 16     # 16: TikTok back to 22-40 s, standalone opening.
 CINE_V_15 = 15     # 15: TikTok copy keeps the opening (context), 35-65 s.
 CINE_V_14 = 14     # 14: @kevin_trudeau_student covers (B&W, red bar, caps + italic).
 CINE_V_13 = 13   # 13: TikTok copy 20-40 s + jump cuts.

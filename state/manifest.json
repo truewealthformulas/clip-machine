@@ -8016,7 +8016,13 @@
    "file": "KT_LUCK9/01_dnaplanet_56s.mp4",
    "caption": "A DNA experiment Kevin says shows everything is connected.\n\nKevin Trudeau describes research he believes was done by the US Army. A person's DNA was placed in a petri dish while the person watched disturbing images of war.\n\nThe researchers noticed the DNA in the person's body contracted. The DNA in the dish contracted too, even though it was not connected to the body.\n\nKevin presents this as support for the theory that everything is connected.\n\nWhat do you make of an idea like that?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mind #mindset #kevintrudeau",
    "bytes": 19119400,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "t5_best": 10.8,
    "t5_from": null,
@@ -8030,7 +8036,17 @@
    "cine_v": 17,
    "scheduled_at": "2026-12-02T12:12",
    "cine_cover": 17,
-   "tiktok_file": "KT_LUCK9--01_dnaplanet_56s__tt.mp4"
+   "tiktok_file": "KT_LUCK9--01_dnaplanet_56s__tt.mp4",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1413896857337987/",
+    "instagram": "https://www.instagram.com/reel/DgdFF1QBW4y/",
+    "youtube": "https://youtube.com/shorts/j61xvNCV_T0"
+   },
+   "caption_at_post": "A DNA experiment Kevin says shows everything is connected.\n\nKevin Trudeau describes research he believes was done by the US Army. A person's DNA was placed in a petri dish while the person watched disturbing images of war.\n\nThe researchers noticed the DNA in the person's body contracted. The DNA in the dish contracted too, even though it was not connected to the body.\n\nKevin presents this as support for the theory that everything is connected.\n\nWhat do you make of an idea like that?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mind #mindset #kevintrudeau",
+   "posted_at": "2026-12-02T12:25",
+   "done": true,
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/125"
   },
   {
    "file": "KT_LUCK9/01_raffleknew_52s.mp4",

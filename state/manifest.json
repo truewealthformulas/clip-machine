@@ -9460,7 +9460,10 @@
    "bytes": 15251911,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-03T19:08",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   },
   {
    "file": "KT_PRIORITIES8/01_onelistmistake_72s.mp4",
@@ -9468,7 +9471,10 @@
    "bytes": 22299372,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-02T21:59",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   },
   {
    "file": "KT_RELATIONSHIPS12/01_buildnetwork_37s.mp4",
@@ -9476,7 +9482,10 @@
    "bytes": 11875678,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-02T06:25",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_RELATIONSHIPS12/02_twominds_38s.mp4",
@@ -9484,7 +9493,10 @@
    "bytes": 12833484,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-05T08:25",
+   "cta_keyword": "GOALS",
+   "cta_variant": 3
   }
  ],
  "replan_v": 3

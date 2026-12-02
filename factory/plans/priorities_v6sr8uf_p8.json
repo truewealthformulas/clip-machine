@@ -1,0 +1,18 @@
+{
+ "source": "v6sr8uf.mp4",
+ "brand": "KT_PRIORITIES8",
+ "test": false,
+ "clips": [
+  {
+   "slug": "onelistmistake",
+   "in": 1589.9,
+   "out": 1643.7,
+   "hook": [
+    "The Habits Mistake",
+    "In To-Do Lists"
+   ],
+   "caption": "Writing everything on tomorrow's list is the mistake.\n\nKevin Trudeau says a common error is putting every task on one day's to-do list. You can't get it all done, so the day starts already behind.\n\nHis method is to ask whether a task really has to happen today. If it is not a priority, he checks his calendar and moves it to a day when he actually has room.\n\nThat way each day's list is something he can honestly finish.\n\nHow many things on your list today could honestly wait?\n\n#ad #habits #success #kevintrudeau",
+   "cta_kind": "question"
+  }
+ ]
+}

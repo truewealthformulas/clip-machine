@@ -8297,7 +8297,12 @@
    "file": "KT_PERSISTENCE3/01_dreamaddslife_37s.mp4",
    "caption": "Shoot for the moon, even when dreams don't always come true.\n\nKevin explains that missing the moon still lands you among the stars. That is why he says you have to have a dream.\n\nHe says a dream gives life to your soul and, most of all, adds life to your years.\n\nWhat dream would get you out of bed tomorrow?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #happiness #goals #success",
    "bytes": 14681462,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post",
+    "instagram": "held - Instagram spaced 2.5h apart while under review"
+   },
    "cta_kind": "question",
    "t5_best": 26.6,
    "t5_from": null,
@@ -8311,7 +8316,15 @@
    "cine_v": 17,
    "scheduled_at": "2026-12-02T09:27",
    "cine_cover": 17,
-   "tiktok_file": "KT_PERSISTENCE3--01_dreamaddslife_37s__tt.mp4"
+   "tiktok_file": "KT_PERSISTENCE3--01_dreamaddslife_37s__tt.mp4",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2990486708001400/",
+    "youtube": "https://youtube.com/shorts/leyehiUbRqM"
+   },
+   "caption_at_post": "Shoot for the moon, even when dreams don't always come true.\n\nKevin explains that missing the moon still lands you among the stars. That is why he says you have to have a dream.\n\nHe says a dream gives life to your soul and, most of all, adds life to your years.\n\nWhat dream would get you out of bed tomorrow?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #happiness #goals #success",
+   "posted_at": "2026-12-02T09:33",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/124"
   },
   {
    "file": "KT_PERSISTENCE3/01_persistencecarbon_45s.mp4",
@@ -9531,7 +9544,10 @@
    "bytes": 19769057,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-03T21:18",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   },
   {
    "file": "KT_MINDSET54/01_pigsinging_35s.mp4",
@@ -9539,7 +9555,10 @@
    "bytes": 9360736,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-03T20:50",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_MINDSET54/02_sevenyears_49s.mp4",
@@ -9547,7 +9566,10 @@
    "bytes": 14703157,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-06T07:39",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   }
  ],
  "replan_v": 3

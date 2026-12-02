@@ -7981,7 +7981,13 @@
    "file": "KT_DEBT3/01_coffeecandryer_60s.mp4",
    "caption": "They did not borrow for a clothes dryer. They saved for it.\n\nKevin Trudeau remembers when his parents decided to buy a new dryer. His father taped a label on an old coffee can, and the family dropped in nickels, dimes and quarters.\n\nKevin even shoveled snow to chip in. Six months later, the can held enough to pay for it.\n\nWhat is something you waited for, and enjoyed more because you did?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #habits #kevintrudeau",
    "bytes": 13477709,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "t5_best": 36.1,
    "t5_from": null,
@@ -7995,7 +8001,17 @@
    "cine_v": 17,
    "scheduled_at": "2026-12-02T15:36",
    "cine_cover": 17,
-   "tiktok_file": "KT_DEBT3--01_coffeecandryer_60s__tt.mp4"
+   "tiktok_file": "KT_DEBT3--01_coffeecandryer_60s__tt.mp4",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1726304579057897/",
+    "instagram": "https://www.instagram.com/reel/DgdcKOfPApJ/",
+    "youtube": "https://youtube.com/shorts/7lfIqtS0JhM"
+   },
+   "caption_at_post": "They did not borrow for a clothes dryer. They saved for it.\n\nKevin Trudeau remembers when his parents decided to buy a new dryer. His father taped a label on an old coffee can, and the family dropped in nickels, dimes and quarters.\n\nKevin even shoveled snow to chip in. Six months later, the can held enough to pay for it.\n\nWhat is something you waited for, and enjoyed more because you did?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #habits #kevintrudeau",
+   "posted_at": "2026-12-02T15:45",
+   "done": true,
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/126"
   },
   {
    "file": "KT_LETTINGGO6/01_fakinghappy_57s.mp4",

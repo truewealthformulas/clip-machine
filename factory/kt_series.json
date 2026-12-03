@@ -3283,7 +3283,8 @@
      "The Success Secret"
     ],
     "caption": "The one quality Rockefeller ranked above all others.\n\nKevin explains Rockefeller's view that no other quality is so essential to success of any kind as perseverance. It overcomes almost everything, even nature.\n\nHis challenge: when adversity shows up, do you quit or keep going, consistent and persistent? Kevin says success is a decision away, and once you make it, the whole universe comes to your aid.\n\nWhere in your life do you most need to keep going?\n\n#ad #success #habits #kevintrudeau",
-    "cta_kind": "question"
+    "cta_kind": "question",
+    "locked": true
    }
   ]
  },
@@ -3500,7 +3501,8 @@
      "Of Tibetan Monks"
     ],
     "caption": "What can a trained mind do in freezing cold?\n\nKevin describes photos of Tibetan monks meditating on snow in the Himalayas, doing the breath of fire. He says that within fifteen or twenty minutes the ice melts around them.\n\nHe also mentions Wim Hof, known as the Ice Man, who he says builds up heat in his body to handle freezing cold.\n\nIt is an example of how far training the mind may go.\n\nWhat do you think the mind is capable of?\n\n#ad #mind #energy #kevintrudeau",
-    "cta_kind": "question"
+    "cta_kind": "question",
+    "locked": true
    }
   ]
  },
@@ -3927,7 +3929,8 @@
      "Brings Pain"
     ],
     "caption": "Pain is part of every goal worth chasing.\n\nKevin Trudeau says life is a game, and every game has pushback. Whether you want to grow, improve a relationship or earn more, there will be pain along the way.\n\nHe shares the Buddha's line: pain is inevitable, but suffering is optional. Successful people, he says, don't keep their focus on the problem.\n\nWhen did you last let pain talk you out of something you wanted?\n\n#ad #mindset #success #kevintrudeau",
-    "cta_kind": "question"
+    "cta_kind": "question",
+    "locked": true
    },
    {
     "slug": "winnersfight",
@@ -5657,6 +5660,96 @@
      "Their Money"
     ],
     "caption": "A rich friend chose a cheap motel over a London suite.\n\nKevin Trudeau tells the story of booking the biggest suite in a famous London hotel and inviting a friend to meet him there. They had drinks and cigars in the lounge, and only then did the friend admit he was staying at a cheap motel down the street.\n\nWhen Kevin asked why, the answer was simple: he was saving his money. Kevin says that attitude is where wealth starts.\n\nWhere could you spend a little less today so you have more later?\n\n#ad #money #habits",
+    "cta_kind": "question"
+   }
+  ]
+ },
+ "adversity_v6hqxya_p8": {
+  "source": "v6hqxya.mp4",
+  "brand": "KT_ADVERSITY28",
+  "note": "",
+  "clips": [
+   {
+    "slug": "rockbottombuilds",
+    "in": 939.74,
+    "out": 981.75,
+    "hook": [
+     "Why Rock Bottom",
+     "Builds Success"
+    ],
+    "caption": "Why the worst moment can plant the seeds of a comeback.\n\nKevin explains the moment after he lost his business. Everything he had was tied up in it, and he could not even keep working in the field he was known for.\n\nHe felt the fear, the stress and the worry about what could happen. Still, he says every adversity holds the seeds of a greater benefit, and he made up his mind to turn it around.\n\nThat, in his words, is the idea of a winner.\n\nWhat has your hardest moment taught you?\n\n#ad #success #mindset #kevintrudeau",
+    "cta_kind": "question"
+   }
+  ]
+ },
+ "manifesting_v73yyiw_p8": {
+  "source": "v73yyiw.mp4",
+  "brand": "KT_MANIFESTING27",
+  "note": "",
+  "clips": [
+   {
+    "slug": "notjustmoney",
+    "in": 1690.26,
+    "out": 1733.87,
+    "hook": [
+     "What People Really Want",
+     "Isn't Money"
+    ],
+    "caption": "Behind most big goals, there's something money can't buy.\n\nKevin Trudeau says many people are really wishing to be more confident, a better communicator, loved or respected. Some want to feel attractive and be in a loving relationship.\n\nHe teaches that you can work toward almost anything you desire, within reason, as long as you can believe you can achieve it.\n\nWhat do you really want underneath the thing you say you want?\n\n#ad #love #confidence #kevintrudeau",
+    "cta_kind": "offer"
+   }
+  ]
+ },
+ "money_v77l7um_p2": {
+  "source": "v77l7um.mp4",
+  "brand": "KT_MONEY19",
+  "note": "",
+  "clips": [
+   {
+    "slug": "notgoodenough",
+    "in": 1325.8,
+    "out": 1369.03,
+    "hook": [
+     "What Blocks Your Money",
+     "Is Self-Worth"
+    ],
+    "caption": "Most people never say it out loud: I'm not good enough.\n\nKevin Trudeau lists the quiet beliefs that hold people back. I'm not smart enough. I don't have the right friends. I didn't come from the right family.\n\nHe says feeling worthy of success or of money is a mental state, and it makes all the difference in the world.\n\nWhich of those thoughts has followed you the longest?\n\n#ad #confidence #success #kevintrudeau",
+    "cta_kind": "offer"
+   }
+  ]
+ },
+ "success_v7aqp6u_p8": {
+  "source": "v7aqp6u.mp4",
+  "brand": "KT_SUCCESS60",
+  "note": "",
+  "clips": [
+   {
+    "slug": "thinkcircle",
+    "in": 125.86,
+    "out": 173.8,
+    "hook": [
+     "Why Your Circle Shapes",
+     "Your Mind"
+    ],
+    "caption": "You become what you think about most of the time.\n\nKevin Trudeau explains that a happy thought seems to pull things toward you, while a negative attitude pushes them away.\n\nHe adds that when you spend time around people, you start thinking like them, and as you think, that's what you become.\n\nWho are the people shaping your thinking right now?\n\n#ad #mindset #success #habits",
+    "cta_kind": "offer"
+   }
+  ]
+ },
+ "wealth_v78i2g6_p7": {
+  "source": "v78i2g6.mp4",
+  "brand": "KT_WEALTH46",
+  "note": "",
+  "clips": [
+   {
+    "slug": "richnature",
+    "in": 304.18,
+    "out": 359.83,
+    "hook": [
+     "Why Rich People",
+     "Walk In Nature"
+    ],
+    "caption": "Wealthy people throughout history shared one habit most of us skip.\n\nKevin Trudeau says they always went out into nature. Walking among trees and wind, he says, puts the left and right brain in sync.\n\nHe describes a sweet spot between two brainwave states, instead of the busy beta state he calls the poverty brainwave. Night sounds like crickets, he says, are harmonies no composer could write.\n\nWhen did you last stop to listen to the outdoors?\n\n#ad #habits #mindset #kevintrudeau",
     "cta_kind": "question"
    }
   ]

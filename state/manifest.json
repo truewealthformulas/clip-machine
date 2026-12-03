@@ -6809,7 +6809,12 @@
    "file": "KT_LUCK7/02_solarplexus_52s.mp4",
    "caption": "Your head and your heart aren't where this feeling lives.\n\nKevin says to put your attention in your solar plexus and ask what emotion is there. Is it contracted, like anger or fear? Neutral, like satisfied? Or positive, like happy, excited and inspired?\n\nHe calls it your emotional guidance system and says having access to it is the first step to being lucky.\n\nWhat emotion is there for you right now?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #luck #kevintrudeau",
    "bytes": 22384403,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post",
+    "instagram": "held - Instagram spaced 2.5h apart while under review"
+   },
    "cta_kind": "question",
    "cta_keyword": "GOALS",
    "cta_variant": 9,
@@ -6823,7 +6828,15 @@
    "cine_v": 17,
    "scheduled_at": "2026-12-03T14:12",
    "cine_cover": 17,
-   "tiktok_file": "KT_LUCK7--02_solarplexus_52s__tt.mp4"
+   "tiktok_file": "KT_LUCK7--02_solarplexus_52s__tt.mp4",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1722452876219599/",
+    "youtube": "https://youtube.com/shorts/ZHDEiZuf4H4"
+   },
+   "caption_at_post": "Your head and your heart aren't where this feeling lives.\n\nKevin says to put your attention in your solar plexus and ask what emotion is there. Is it contracted, like anger or fear? Neutral, like satisfied? Or positive, like happy, excited and inspired?\n\nHe calls it your emotional guidance system and says having access to it is the first step to being lucky.\n\nWhat emotion is there for you right now?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #luck #kevintrudeau",
+   "posted_at": "2026-12-03T14:13",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/132"
   },
   {
    "file": "KT_MILLIONAIRE3/01_mouthmoney_50s.mp4",
@@ -9881,7 +9894,10 @@
    "bytes": 14435077,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-04T14:17",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_MANIFESTING27/01_notjustmoney_44s.mp4",
@@ -9889,7 +9905,10 @@
    "bytes": 12870925,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-04T22:00",
+   "cta_keyword": "GOALS",
+   "cta_variant": 4
   },
   {
    "file": "KT_MONEY19/01_notgoodenough_43s.mp4",
@@ -9897,7 +9916,10 @@
    "bytes": 14306085,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-04T15:50",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   },
   {
    "file": "KT_SUCCESS60/01_thinkcircle_48s.mp4",
@@ -9905,7 +9927,10 @@
    "bytes": 17024824,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-04T21:09",
+   "cta_keyword": "GOALS",
+   "cta_variant": 3
   },
   {
    "file": "KT_WEALTH46/01_richnature_56s.mp4",
@@ -9913,7 +9938,10 @@
    "bytes": 20611682,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-04T19:26",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   }
  ],
  "replan_v": 3

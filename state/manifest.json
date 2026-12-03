@@ -8261,7 +8261,13 @@
    "file": "KT_MILLIONAIRE5/01_obsessionjourney_33s.mp4",
    "caption": "What if the people who win don't feel like they're working at all?\n\nKevin Trudeau says successful people are obsessed with their mission, their idea, their project. They eat, drink and sleep it.\n\nTo them it doesn't feel like work. It gives them joy, and they love the act of creating.\n\nWhen did you last lose track of time doing something you love?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "bytes": 13242173,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "t5_best": 9.5,
    "t5_from": null,
@@ -8275,7 +8281,17 @@
    "cine_v": 17,
    "scheduled_at": "2026-12-02T19:17",
    "cine_cover": 17,
-   "tiktok_file": "KT_MILLIONAIRE5--01_obsessionjourney_33s__tt.mp4"
+   "tiktok_file": "KT_MILLIONAIRE5--01_obsessionjourney_33s__tt.mp4",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/3068990436771108/",
+    "instagram": "https://www.instagram.com/reel/Dgd1sx9tkt_/",
+    "youtube": "https://youtube.com/shorts/ypAmq4RQtzg"
+   },
+   "caption_at_post": "What if the people who win don't feel like they're working at all?\n\nKevin Trudeau says successful people are obsessed with their mission, their idea, their project. They eat, drink and sleep it.\n\nTo them it doesn't feel like work. It gives them joy, and they love the act of creating.\n\nWhen did you last lose track of time doing something you love?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
+   "posted_at": "2026-12-02T19:28",
+   "done": true,
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/127"
   },
   {
    "file": "KT_MILLIONAIRE5/02_voicebrain_49s.mp4",

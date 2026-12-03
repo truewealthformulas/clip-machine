@@ -2,7 +2,7 @@
  "clips": [
   {
    "file": "KT_MIND/01_iamamillionaire_62s.mp4",
-   "caption": "Ad: Kevin Trudeau on the exact moment you've earned the right to say \"I am a millionaire\" \u2014 and why saying it before you believe it just keeps you stuck. Which stage are you on right now?",
+   "caption": "Ad: Kevin Trudeau on the exact moment you've earned the right to say \"I am a millionaire\" — and why saying it before you believe it just keeps you stuck. Which stage are you on right now?",
    "bytes": 42027239,
    "done": true,
    "status": {
@@ -22,7 +22,7 @@
     "instagram": "https://www.instagram.com/reel/DeQMrrQDAKe/",
     "youtube": "https://youtube.com/shorts/UGIy4qyf9vk"
    },
-   "caption_at_post": "Ad: Kevin Trudeau on the exact moment you've earned the right to say \"I am a millionaire\" \u2014 and why saying it before you believe it just keeps you stuck. Which stage are you on right now?",
+   "caption_at_post": "Ad: Kevin Trudeau on the exact moment you've earned the right to say \"I am a millionaire\" — and why saying it before you believe it just keeps you stuck. Which stage are you on right now?",
    "posted_at": "2026-10-08T20:16",
    "tt_extra": "dropped - no clear point (6/10)"
   },
@@ -127,7 +127,7 @@
     "facebook": "https://facebook.com/reel/1116887407455460/",
     "instagram": "https://www.instagram.com/reel/DeUGnxmAhbz/"
    },
-   "caption_at_post": "Ad: Kevin Trudeau on why the very first step toward a big goal isn't \"I want\" \u2014 it's a much smaller word. Would you actually say it out loud?",
+   "caption_at_post": "Ad: Kevin Trudeau on why the very first step toward a big goal isn't \"I want\" — it's a much smaller word. Would you actually say it out loud?",
    "posted_at": "2026-10-10T08:40",
    "style": "C1",
    "tt_extra": "dropped - no clear point (6/10)"
@@ -7388,7 +7388,7 @@
   },
   {
    "file": "KT_MANIFESTING14/01_recipemushroom_55s.mp4",
-   "caption": "Good results start with instructions anyone can follow.\n\nKevin explains how chef Julia Child had housewives cook her recipe while she watched. Nobody got it right, and the problem was her instructions, not the cooks. One step said to saut\u00e9 mushrooms, and the cook covered the pan and steamed them.\n\nSo she rewrote it with detailed steps. Clear steps lead to clear results.\n\nWhere could a clearer step help you today?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
+   "caption": "Good results start with instructions anyone can follow.\n\nKevin explains how chef Julia Child had housewives cook her recipe while she watched. Nobody got it right, and the problem was her instructions, not the cooks. One step said to sauté mushrooms, and the cook covered the pan and steamed them.\n\nSo she rewrote it with detailed steps. Clear steps lead to clear results.\n\nWhere could a clearer step help you today?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
    "bytes": 15035026,
    "status": {
     "facebook": "posted",
@@ -7413,7 +7413,7 @@
     "facebook": "https://facebook.com/reel/1604846171672175/",
     "youtube": "https://youtube.com/shorts/hZeF4cfS3oU"
    },
-   "caption_at_post": "Good results start with instructions anyone can follow.\n\nKevin explains how chef Julia Child had housewives cook her recipe while she watched. Nobody got it right, and the problem was her instructions, not the cooks. One step said to saut\u00e9 mushrooms, and the cook covered the pan and steamed them.\n\nSo she rewrote it with detailed steps. Clear steps lead to clear results.\n\nWhere could a clearer step help you today?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
+   "caption_at_post": "Good results start with instructions anyone can follow.\n\nKevin explains how chef Julia Child had housewives cook her recipe while she watched. Nobody got it right, and the problem was her instructions, not the cooks. One step said to sauté mushrooms, and the cook covered the pan and steamed them.\n\nSo she rewrote it with detailed steps. Clear steps lead to clear results.\n\nWhere could a clearer step help you today?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
    "posted_at": "2026-11-30T18:40",
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/117"
   },
@@ -9576,13 +9576,20 @@
   {
    "file": "KT_MONEY17/01_moneynotsource_40s.mp4",
    "caption": "Why wealthy people don't treat money as their source.\n\nKevin explains that, in his view, money is not where supply comes from. He describes the infinite universe as the source, and says people are creative beings who create money rather than wait for it.\n\nHe adds that with this mindset, ideas about business start to bubble up.\n\nDo you see yourself as someone who creates, or someone who waits?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #mindset #kevintrudeau",
-   "bytes": 15251911,
+   "bytes": 13040402,
    "done": false,
    "status": {},
    "cta_kind": "question",
    "scheduled_at": "2026-12-03T19:08",
    "cta_keyword": "GOALS",
-   "cta_variant": 2
+   "cta_variant": 2,
+   "t5_best": 19.4,
+   "t5_from": null,
+   "t5_v": 5,
+   "t5_zoom": 1.0,
+   "style": "T5",
+   "cover": "KT_MONEY17--01_moneynotsource_40s__cover.jpg",
+   "cover_v": 4
   },
   {
    "file": "KT_PRIORITIES8/01_onelistmistake_72s.mp4",
@@ -9637,46 +9644,74 @@
   {
    "file": "KT_RELATIONSHIPS12/02_twominds_38s.mp4",
    "caption": "One mind plus another is bigger than your old triggers.\n\nKevin Trudeau shares an axiom: one mind plus another mind is bigger than your bank. The bank, he explains, is the stored memories that can make us act with uncontrollable emotion.\n\nHis point is that to overcome those reactions you need another mind. That is why he says support groups, and a friend or two who meet with you regularly, are so critical.\n\nWho do you turn to when your emotions run the show?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #relationships #success",
-   "bytes": 12833484,
+   "bytes": 11765189,
    "done": false,
    "status": {},
    "cta_kind": "question",
    "scheduled_at": "2026-12-05T08:25",
    "cta_keyword": "GOALS",
-   "cta_variant": 3
+   "cta_variant": 3,
+   "t5_best": 27.8,
+   "t5_from": null,
+   "t5_v": 5,
+   "t5_zoom": 1.0,
+   "style": "T5",
+   "cover": "KT_RELATIONSHIPS12--02_twominds_38s__cover.jpg",
+   "cover_v": 4
   },
   {
    "file": "KT_MINDSET53/01_halfinchfromground_54s.mp4",
    "caption": "Holding on for dear life, a half inch off the ground.\n\nKevin Trudeau asks why we take things so personally and why other people's words still affect us. He describes a person hanging from a bar, sure a long fall is waiting below. Tension and fear take over every part of life.\n\nThen comes the twist. The person is only a half inch from the floor. When they let go, everything releases, and they see there was never a reason to hold on.\n\nWhat are you gripping that might not be holding you up at all?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #letgo",
-   "bytes": 19769057,
+   "bytes": 15665451,
    "done": false,
    "status": {},
    "cta_kind": "question",
    "scheduled_at": "2026-12-03T21:18",
    "cta_keyword": "GOALS",
-   "cta_variant": 1
+   "cta_variant": 1,
+   "t5_best": 23.8,
+   "t5_from": null,
+   "t5_v": 5,
+   "t5_zoom": 1.0,
+   "style": "T5",
+   "cover": "KT_MINDSET53--01_halfinchfromground_54s__cover.jpg",
+   "cover_v": 4
   },
   {
    "file": "KT_MINDSET54/01_pigsinging_35s.mp4",
    "caption": "Someone told Kevin: don't try to make a pig sing.\n\nKevin Trudeau was asked what he says to doubters. His answer is funny and blunt: a friend once told him that trying to convince a skeptic wastes your time and annoys the pig.\n\nSo he doesn't argue and doesn't take it personally. His point is that a doubter's opinion shapes the doubter's own life, not his.\n\nWho in your life have you been trying to convince for too long?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
-   "bytes": 9360736,
+   "bytes": 8837858,
    "done": false,
    "status": {},
    "cta_kind": "offer",
    "scheduled_at": "2026-12-03T20:50",
    "cta_keyword": "GOALS",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "t5_best": 3.9,
+   "t5_from": null,
+   "t5_v": 5,
+   "t5_zoom": 1.0,
+   "style": "T5",
+   "cover": "KT_MINDSET54--01_pigsinging_35s__cover.jpg",
+   "cover_v": 4
   },
   {
    "file": "KT_MINDSET54/02_sevenyears_49s.mp4",
    "caption": "Everyone said losing seven years was the worst thing that happened to him.\n\nKevin Trudeau says the opposite. He calls that stretch the greatest blessing of his life, because it gave him seven years of peace and quiet with no distractions.\n\nHe used the time to meditate, go inward, and write lesson after lesson. The book took more than five years to finish.\n\nHis point is that what looks like the worst moment can hold the quiet you never made time for.\n\nWhat hard season of your life turned out to give you something?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
-   "bytes": 14703157,
+   "bytes": 13217093,
    "done": false,
    "status": {},
    "cta_kind": "question",
    "scheduled_at": "2026-12-06T07:39",
    "cta_keyword": "GOALS",
-   "cta_variant": 2
+   "cta_variant": 2,
+   "t5_best": 3.2,
+   "t5_from": null,
+   "t5_v": 5,
+   "t5_zoom": 1.0,
+   "style": "T5",
+   "cover": "KT_MINDSET54--02_sevenyears_49s__cover.jpg",
+   "cover_v": 4
   }
  ],
  "replan_v": 3

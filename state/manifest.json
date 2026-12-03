@@ -6992,7 +6992,13 @@
    "file": "KT_ADVERSITY19/01_tibetanmonks_58s.mp4",
    "caption": "What can a trained mind do in freezing cold?\n\nKevin describes photos of Tibetan monks meditating on snow in the Himalayas, doing the breath of fire. He says that within fifteen or twenty minutes the ice melts around them.\n\nHe also mentions Wim Hof, known as the Ice Man, who he says builds up heat in his body to handle freezing cold.\n\nIt is an example of how far training the mind may go.\n\nWhat do you think the mind is capable of?\n\nKevin's daily nutrition pick is in my highlights.\n\n#ad #mind #energy #kevintrudeau",
    "bytes": 15344158,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "held - Tiktok spaced 2h apart"
+   },
    "cta_kind": "question",
    "cta_keyword": "GOALS",
    "cta_variant": 25,
@@ -7006,7 +7012,16 @@
    "cine_cover": 17,
    "tiktok_file": "KT_ADVERSITY19--01_tibetanmonks_58s__tt.mp4",
    "cine_v": 17,
-   "scheduled_at": "2026-12-03T12:47"
+   "scheduled_at": "2026-12-03T12:47",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1954433705922172/",
+    "instagram": "https://www.instagram.com/reel/Dgftzs1IbqU/",
+    "youtube": "https://youtube.com/shorts/LdXuw9HY_so"
+   },
+   "caption_at_post": "What can a trained mind do in freezing cold?\n\nKevin describes photos of Tibetan monks meditating on snow in the Himalayas, doing the breath of fire. He says that within fifteen or twenty minutes the ice melts around them.\n\nHe also mentions Wim Hof, known as the Ice Man, who he says builds up heat in his body to handle freezing cold.\n\nIt is an example of how far training the mind may go.\n\nWhat do you think the mind is capable of?\n\nKevin's daily nutrition pick is in my highlights.\n\n#ad #mind #energy #kevintrudeau",
+   "posted_at": "2026-12-03T12:57",
+   "done": true
   },
   {
    "file": "KT_ADVERSITY19/02_frankl_43s.mp4",

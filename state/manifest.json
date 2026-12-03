@@ -7334,7 +7334,13 @@
    "file": "KT_MANIFESTING12/02_feelbetter_46s.mp4",
    "caption": "Feeling good now doesn't mean a bottle of wine or a shopping spree.\n\nKevin Trudeau explains that quick fixes are only temporary and are not real good feeling. He says that at a low point, the goal isn't to feel great, it's to feel a little better.\n\nHe calls this a gradient: small steps up the scale, one at a time.\n\nWhen did you last aim for a little better instead of perfect?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #happiness #mind #kevintrudeau",
    "bytes": 14018280,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "offer",
    "cta_keyword": "GOALS",
    "cta_variant": 23,
@@ -7348,7 +7354,17 @@
    "cine_v": 17,
    "scheduled_at": "2026-12-03T06:54",
    "cine_cover": 17,
-   "tiktok_file": "KT_MANIFESTING12--02_feelbetter_46s__tt.mp4"
+   "tiktok_file": "KT_MANIFESTING12--02_feelbetter_46s__tt.mp4",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4644827935798427/",
+    "instagram": "https://www.instagram.com/reel/DgfF0XztCdw/",
+    "youtube": "https://youtube.com/shorts/trE6bTOVKJ4"
+   },
+   "caption_at_post": "Feeling good now doesn't mean a bottle of wine or a shopping spree.\n\nKevin Trudeau explains that quick fixes are only temporary and are not real good feeling. He says that at a low point, the goal isn't to feel great, it's to feel a little better.\n\nHe calls this a gradient: small steps up the scale, one at a time.\n\nWhen did you last aim for a little better instead of perfect?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #happiness #mind #kevintrudeau",
+   "posted_at": "2026-12-03T07:09",
+   "done": true,
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/129"
   },
   {
    "file": "KT_MANIFESTING13/01_rightfrequency_35s.mp4",

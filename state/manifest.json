@@ -7842,7 +7842,13 @@
    "file": "KT_ADVERSITY20/01_gameoflife_41s.mp4",
    "caption": "Pain is part of every goal worth chasing.\n\nKevin Trudeau says life is a game, and every game has pushback. Whether you want to grow, improve a relationship or earn more, there will be pain along the way.\n\nHe shares the Buddha's line: pain is inevitable, but suffering is optional. Successful people, he says, don't keep their focus on the problem.\n\nWhen did you last let pain talk you out of something you wanted?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
    "bytes": 16200813,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "t5_best": 4.1,
    "t5_from": null,
@@ -7856,7 +7862,17 @@
    "cine_v": 17,
    "scheduled_at": "2026-12-03T09:37",
    "cine_cover": 17,
-   "tiktok_file": "KT_ADVERSITY20--01_gameoflife_41s__tt.mp4"
+   "tiktok_file": "KT_ADVERSITY20--01_gameoflife_41s__tt.mp4",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1902564737853397/",
+    "instagram": "https://www.instagram.com/reel/DgfXsilJBb1/",
+    "youtube": "https://youtube.com/shorts/P4-szIAFyJA"
+   },
+   "caption_at_post": "Pain is part of every goal worth chasing.\n\nKevin Trudeau says life is a game, and every game has pushback. Whether you want to grow, improve a relationship or earn more, there will be pain along the way.\n\nHe shares the Buddha's line: pain is inevitable, but suffering is optional. Successful people, he says, don't keep their focus on the problem.\n\nWhen did you last let pain talk you out of something you wanted?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
+   "posted_at": "2026-12-03T09:45",
+   "done": true,
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/130"
   },
   {
    "file": "KT_ADVERSITY20/02_winnersfight_30s.mp4",

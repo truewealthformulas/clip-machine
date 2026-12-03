@@ -1,0 +1,29 @@
+{
+ "source": "v700gbc.mp4",
+ "brand": "KT_MARKETING",
+ "test": false,
+ "clips": [
+  {
+   "slug": "adssuck",
+   "in": 886.0,
+   "out": 938.9,
+   "hook": [
+    "Why Saturated Business",
+    "Is A Myth"
+   ],
+   "caption": "Everyone says the internet is saturated. Kevin heard it in 1989 too.\n\nBack then, people told Kevin Trudeau nobody could make money on TV infomercials. He looked at the ads that were running and saw a different problem. It wasn't the product or the pitch person. The ads were terrible.\n\nKevin says online is the same today. It is busy, but most people produce poor ads, and that is why they don't sell.\n\nWhat have you been told is impossible that might just be done badly?\n\n#ad #business #success #kevintrudeau",
+   "cta_kind": "question"
+  },
+  {
+   "slug": "findaneed",
+   "in": 2066.0,
+   "out": 2110.8,
+   "hook": [
+    "Why Your Business",
+    "Product Won't Sell"
+   ],
+   "caption": "The biggest business mistake is selling what you love, not what is needed.\n\nKevin Trudeau says people come asking how to sell a product they feel passionate about. His first question is different: what's the need?\n\nHe points to two old business rules. Find a need and fill it, or make a better mousetrap. Without one of those, he says, the product is never going to sell.\n\nWhat need around you is still waiting to be filled?\n\n#ad #business #success #kevintrudeau",
+   "cta_kind": "offer"
+  }
+ ]
+}

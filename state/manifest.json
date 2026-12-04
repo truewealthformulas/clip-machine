@@ -10135,8 +10135,14 @@
    "file": "KT_MONEY19/01_notgoodenough_43s.mp4",
    "caption": "Most people never say it out loud: I'm not good enough.\n\nKevin Trudeau lists the quiet beliefs that hold people back. I'm not smart enough. I don't have the right friends. I didn't come from the right family.\n\nHe says feeling worthy of success or of money is a mental state, and it makes all the difference in the world.\n\nWhich of those thoughts has followed you the longest?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #confidence #success #kevintrudeau",
    "bytes": 14240318,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "held - Tiktok spaced 2h apart"
+   },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-04T15:50",
    "cta_keyword": "GOALS",
@@ -10150,7 +10156,15 @@
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_MONEY19--01_notgoodenough_43s__tt.mp4",
-   "cine_v": 17
+   "cine_v": 17,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1063492386759313/",
+    "instagram": "https://www.instagram.com/reel/DgimyUcvyhh/",
+    "youtube": "https://youtube.com/shorts/JLi60zKKtMs"
+   },
+   "caption_at_post": "Most people never say it out loud: I'm not good enough.\n\nKevin Trudeau lists the quiet beliefs that hold people back. I'm not smart enough. I don't have the right friends. I didn't come from the right family.\n\nHe says feeling worthy of success or of money is a mental state, and it makes all the difference in the world.\n\nWhich of those thoughts has followed you the longest?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #confidence #success #kevintrudeau",
+   "posted_at": "2026-12-04T15:53"
   },
   {
    "file": "KT_SUCCESS60/01_thinkcircle_48s.mp4",
@@ -10200,7 +10214,10 @@
    "bytes": 11670763,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-05T12:12",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   },
   {
    "file": "KT_MONEY20/01_privateclubdish_49s.mp4",
@@ -10208,7 +10225,10 @@
    "bytes": 17815203,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-11T06:33",
+   "cta_keyword": "GOALS",
+   "cta_variant": 7
   },
   {
    "file": "KT_MONEY20/01_satellitedrawing_30s.mp4",
@@ -10216,7 +10236,10 @@
    "bytes": 8801331,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-05T10:33",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_MONEY20/02_nottradingcoins_39s.mp4",
@@ -10224,7 +10247,10 @@
    "bytes": 12661110,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-08T06:27",
+   "cta_keyword": "GOALS",
+   "cta_variant": 6
   },
   {
    "file": "KT_RELATIONSHIPS13/01_nobodydrainsyou_48s.mp4",
@@ -10232,7 +10258,10 @@
    "bytes": 16566179,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-05T16:28",
+   "cta_keyword": "GOALS",
+   "cta_variant": 4
   },
   {
    "file": "KT_SPIRITUAL/01_inheritedmoneyfear_35s.mp4",
@@ -10240,7 +10269,10 @@
    "bytes": 11434983,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-05T18:59",
+   "cta_keyword": "GOALS",
+   "cta_variant": 5
   },
   {
    "file": "KT_WEALTH47/01_idaonly_32s.mp4",
@@ -10248,7 +10280,10 @@
    "bytes": 8434020,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-05T12:20",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   },
   {
    "file": "KT_WEALTH48/01_nonamehouses_47s.mp4",
@@ -10256,7 +10291,10 @@
    "bytes": 15331586,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-05T13:38",
+   "cta_keyword": "GOALS",
+   "cta_variant": 3
   }
  ],
  "replan_v": 3

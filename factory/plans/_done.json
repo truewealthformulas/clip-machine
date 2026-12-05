@@ -47,6 +47,7 @@
  "credit_v79sijs",
  "crypto_v6zos3k",
  "crypto_v7j9ofw",
+ "crypto_v7j9ofw_p2",
  "debt_v79sijs",
  "debt_v79sijs_p3",
  "debt_v79sijs_p4",
@@ -155,6 +156,7 @@
  "money_v6t23wt_p5",
  "money_v6t23wt_p6",
  "money_v6t23wt_p7",
+ "money_v6t23wt_p9",
  "money_v6tylxb",
  "money_v6y4es4",
  "money_v6y4es4_p2",
@@ -211,6 +213,7 @@
  "success_v6tnhm7_p4",
  "success_v6tnhm7_p5",
  "success_v6tnhm7_p6",
+ "success_v6tnhm7_p9",
  "success_v6ulxgr",
  "success_v6w8h8e",
  "success_v6w8h8e_p3",
@@ -282,5 +285,6 @@
  "words_v7dqhzo_p2",
  "words_v7dqhzo_p3",
  "words_v7dqhzo_p4",
- "words_v7dqhzo_p5"
+ "words_v7dqhzo_p5",
+ "words_v7dqhzo_p6"
 ]

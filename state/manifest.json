@@ -10330,8 +10330,14 @@
    "file": "KT_MONEY20/01_satellitedrawing_30s.mp4",
    "caption": "Ten years before it launched, he saw the drawing.\n\nKevin Trudeau remembers being shown a sketch of a satellite dish on a rooftop a decade before DirecTV existed.\n\nHis point: hearing about an idea at the very beginning is a very different position from hearing about it once everyone knows. He calls it getting in at the beginning of the beginning.\n\nWhat is the last thing you wish you had heard about sooner?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #wealth #success #kevintrudeau",
    "bytes": 15248305,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-05T10:33",
    "cta_keyword": "GOALS",
@@ -10345,7 +10351,16 @@
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_MONEY20--01_satellitedrawing_30s__tt.mp4",
-   "cine_v": 17
+   "cine_v": 17,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1830459828158286/",
+    "instagram": "https://www.instagram.com/reel/DgkoSDxNan_/",
+    "youtube": "https://youtube.com/shorts/m9G378Ry-Ts"
+   },
+   "caption_at_post": "Ten years before it launched, he saw the drawing.\n\nKevin Trudeau remembers being shown a sketch of a satellite dish on a rooftop a decade before DirecTV existed.\n\nHis point: hearing about an idea at the very beginning is a very different position from hearing about it once everyone knows. He calls it getting in at the beginning of the beginning.\n\nWhat is the last thing you wish you had heard about sooner?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #wealth #success #kevintrudeau",
+   "posted_at": "2026-12-05T10:46",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/143"
   },
   {
    "file": "KT_MONEY20/02_nottradingcoins_39s.mp4",

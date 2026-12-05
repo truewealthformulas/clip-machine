@@ -10460,8 +10460,14 @@
    "file": "KT_WEALTH48/01_nonamehouses_47s.mp4",
    "caption": "Sitting in a high-energy room can leave you fully recharged.\n\nKevin Trudeau describes private houses with no name on the door. Sometimes five people were there, sometimes twenty, drinking, playing cards or just sitting quietly.\n\nHe says he did not even need to talk to anyone. In his words, the energy in the room felt like plugging into a power source, and he left all juiced up. He adds that this idea became the mastermind in Napoleon Hill's books.\n\nWho do you know that gives you energy just by being around them?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
    "bytes": 14616839,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "held - Tiktok spaced 2h apart"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-05T13:58",
    "cta_keyword": "GOALS",
@@ -10475,7 +10481,15 @@
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_WEALTH48--01_nonamehouses_47s__tt.mp4",
-   "cine_v": 17
+   "cine_v": 17,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1186524707369451/",
+    "instagram": "https://www.instagram.com/reel/Dgk_e30iqSE/",
+    "youtube": "https://youtube.com/shorts/-7Q2kw3kSz4"
+   },
+   "caption_at_post": "Sitting in a high-energy room can leave you fully recharged.\n\nKevin Trudeau describes private houses with no name on the door. Sometimes five people were there, sometimes twenty, drinking, playing cards or just sitting quietly.\n\nHe says he did not even need to talk to anyone. In his words, the energy in the room felt like plugging into a power source, and he left all juiced up. He adds that this idea became the mastermind in Napoleon Hill's books.\n\nWho do you know that gives you energy just by being around them?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
+   "posted_at": "2026-12-05T14:08"
   },
   {
    "file": "KT_LETTINGGO8/01_allowingstate_41s.mp4",

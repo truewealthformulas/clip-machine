@@ -10191,8 +10191,14 @@
    "file": "KT_WEALTH46/01_richnature_56s.mp4",
    "caption": "Wealthy people throughout history shared one habit most of us skip.\n\nKevin Trudeau says they always went out into nature. Walking among trees and wind, he says, puts the left and right brain in sync.\n\nHe describes a sweet spot between two brainwave states, instead of the busy beta state he calls the poverty brainwave. Night sounds like crickets, he says, are harmonies no composer could write.\n\nWhen did you last stop to listen to the outdoors?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #habits #mindset #kevintrudeau",
    "bytes": 16502362,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-04T19:26",
    "cta_keyword": "GOALS",
@@ -10206,7 +10212,16 @@
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_WEALTH46--01_richnature_56s__tt.mp4",
-   "cine_v": 17
+   "cine_v": 17,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2066805164033789/",
+    "instagram": "https://www.instagram.com/reel/Dgi_iVrKzQn/",
+    "youtube": "https://youtube.com/shorts/hRSi4Lnq5wo"
+   },
+   "caption_at_post": "Wealthy people throughout history shared one habit most of us skip.\n\nKevin Trudeau says they always went out into nature. Walking among trees and wind, he says, puts the left and right brain in sync.\n\nHe describes a sweet spot between two brainwave states, instead of the busy beta state he calls the poverty brainwave. Night sounds like crickets, he says, are harmonies no composer could write.\n\nWhen did you last stop to listen to the outdoors?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #habits #mindset #kevintrudeau",
+   "posted_at": "2026-12-04T19:31",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/140"
   },
   {
    "file": "KT_ADVERSITY29/01_everyonehasproblems_34s.mp4",

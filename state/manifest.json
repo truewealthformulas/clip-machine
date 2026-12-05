@@ -8299,7 +8299,13 @@
    "file": "KT_MANIFESTING17/01_billionairemindwave_46s.mp4",
    "caption": "Rich people don't think the way you've been told to think.\n\nKevin Trudeau explains that when wealthy people were hooked up to brain monitors, their brains spent most of the time in two calm states, alpha and theta. They weren't stuck in the busy, analytical mode most of us live in all day.\n\nHe says the people who seem to manifest goals almost like magic share this pattern, especially when they are putting out a desire for something they want.\n\nWhen did you last feel calm and sure about something you wanted?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "bytes": 16865408,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "t5_best": 17.7,
    "t5_from": null,
@@ -8313,7 +8319,17 @@
    "cine_v": 17,
    "scheduled_at": "2026-12-05T06:50",
    "cine_cover": 17,
-   "tiktok_file": "KT_MANIFESTING17--01_billionairemindwave_46s__tt.mp4"
+   "tiktok_file": "KT_MANIFESTING17--01_billionairemindwave_46s__tt.mp4",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2257595144803774/",
+    "instagram": "https://www.instagram.com/reel/DgkPhl3hCHX/",
+    "youtube": "https://youtube.com/shorts/zx2XdbO7QSQ"
+   },
+   "caption_at_post": "Rich people don't think the way you've been told to think.\n\nKevin Trudeau explains that when wealthy people were hooked up to brain monitors, their brains spent most of the time in two calm states, alpha and theta. They weren't stuck in the busy, analytical mode most of us live in all day.\n\nHe says the people who seem to manifest goals almost like magic share this pattern, especially when they are putting out a desire for something they want.\n\nWhen did you last feel calm and sure about something you wanted?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
+   "posted_at": "2026-12-05T07:09",
+   "done": true,
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/142"
   },
   {
    "file": "KT_MANIFESTING17/01_brainbroadcastreceiver_34s.mp4",

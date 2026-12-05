@@ -10594,7 +10594,10 @@
    "bytes": 13674632,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-06T13:19",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   },
   {
    "file": "KT_MONEY23/01_belowmeans_46s.mp4",
@@ -10602,7 +10605,10 @@
    "bytes": 18710819,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-06T12:36",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   },
   {
    "file": "KT_WORDS8/01_icansaytwice_37s.mp4",
@@ -10610,7 +10616,10 @@
    "bytes": 15794465,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-06T11:48",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_WORDS8/01_wordscreateforce_74s.mp4",
@@ -10618,7 +10627,10 @@
    "bytes": 29366288,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-09T07:15",
+   "cta_keyword": "GOALS",
+   "cta_variant": 3
   }
  ],
  "replan_v": 3

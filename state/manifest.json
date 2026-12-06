@@ -10433,8 +10433,14 @@
    "file": "KT_SPIRITUAL/01_inheritedmoneyfear_35s.mp4",
    "caption": "What if your fear around money isn't even yours?\n\nKevin Trudeau says a belief about money held by a parent, grandparent or great-great-grandparent could still be sitting in you today.\n\nHe calls it a counter intention: a hidden belief that, in his words, runs around the clock and works against what you say you want.\n\nWhere did your first beliefs about money come from?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #mindset #kevintrudeau",
    "bytes": 13047923,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "uploaded but TikTok still processing after ~40s - last status PROCESSING_UPLOAD"
+   },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-05T18:59",
    "cta_keyword": "GOALS",
@@ -10448,7 +10454,16 @@
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_SPIRITUAL--01_inheritedmoneyfear_35s__tt.mp4",
-   "cine_v": 17
+   "cine_v": 17,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1624010915663461/",
+    "instagram": "https://www.instagram.com/reel/DgliJ-VJYq6/",
+    "youtube": "https://youtube.com/shorts/3aqcH_lh9nY"
+   },
+   "caption_at_post": "What if your fear around money isn't even yours?\n\nKevin Trudeau says a belief about money held by a parent, grandparent or great-great-grandparent could still be sitting in you today.\n\nHe calls it a counter intention: a hidden belief that, in his words, runs around the clock and works against what you say you want.\n\nWhere did your first beliefs about money come from?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #mindset #kevintrudeau",
+   "posted_at": "2026-12-05T19:12",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/146"
   },
   {
    "file": "KT_WEALTH47/01_idaonly_32s.mp4",
@@ -10651,7 +10666,10 @@
    "bytes": 12152030,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-06T15:53",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_READING7/01_gogetterbook_44s.mp4",
@@ -10659,7 +10677,10 @@
    "bytes": 17695146,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-06T20:29",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   },
   {
    "file": "KT_TEACHABILITY5/01_listenwho_58s.mp4",
@@ -10667,7 +10688,10 @@
    "bytes": 19724299,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-06T19:12",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   }
  ],
  "replan_v": 3

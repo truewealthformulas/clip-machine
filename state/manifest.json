@@ -10659,8 +10659,14 @@
    "file": "KT_WEALTH49/01_followleader_46s.mp4",
    "caption": "Sometimes the smartest move is to follow the right person.\n\nKevin explains how he worked with a top stock picker in Australia who told him what to buy and when to sell.\n\nThe man knew the people in every industry and used public information most people never reach. Kevin says he did none of the research himself. He trusted the leader and followed the plan, and did the same with Charlie Munger.\n\nHis lesson: learning from someone far ahead of you can be a shortcut.\n\nWho is a leader you would follow?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #wealth #kevintrudeau",
    "bytes": 11284319,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-06T10:33",
    "cta_keyword": "GOALS",
@@ -10674,7 +10680,16 @@
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_WEALTH49--01_followleader_46s__tt.mp4",
-   "cine_v": 17
+   "cine_v": 17,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1449002617440185/",
+    "instagram": "https://www.instagram.com/reel/DgnMR55o5o1/",
+    "youtube": "https://youtube.com/shorts/1tLGjVxhFC8"
+   },
+   "caption_at_post": "Sometimes the smartest move is to follow the right person.\n\nKevin explains how he worked with a top stock picker in Australia who told him what to buy and when to sell.\n\nThe man knew the people in every industry and used public information most people never reach. Kevin says he did none of the research himself. He trusted the leader and followed the plan, and did the same with Charlie Munger.\n\nHis lesson: learning from someone far ahead of you can be a shortcut.\n\nWho is a leader you would follow?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #wealth #kevintrudeau",
+   "posted_at": "2026-12-06T10:39",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/148"
   },
   {
    "file": "KT_CRYPTO3/01_horseandrider_54s.mp4",

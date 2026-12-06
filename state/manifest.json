@@ -9878,8 +9878,14 @@
    "file": "KT_MINDSET54/02_sevenyears_49s.mp4",
    "caption": "Everyone said losing seven years was the worst thing that happened to him.\n\nKevin Trudeau says the opposite. He calls that stretch the greatest blessing of his life, because it gave him seven years of peace and quiet with no distractions.\n\nHe used the time to meditate, go inward, and write lesson after lesson. The book took more than five years to finish.\n\nHis point is that what looks like the worst moment can hold the quiet you never made time for.\n\nWhat hard season of your life turned out to give you something?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
    "bytes": 16389187,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-06T07:39",
    "cta_keyword": "GOALS",
@@ -9893,7 +9899,16 @@
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_MINDSET54--02_sevenyears_49s__tt.mp4",
-   "cine_v": 17
+   "cine_v": 17,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1091442387250370/",
+    "instagram": "https://www.instagram.com/reel/Dgm4nHLArKQ/",
+    "youtube": "https://youtube.com/shorts/JgLmfticRsc"
+   },
+   "caption_at_post": "Everyone said losing seven years was the worst thing that happened to him.\n\nKevin Trudeau says the opposite. He calls that stretch the greatest blessing of his life, because it gave him seven years of peace and quiet with no distractions.\n\nHe used the time to meditate, go inward, and write lesson after lesson. The book took more than five years to finish.\n\nHis point is that what looks like the worst moment can hold the quiet you never made time for.\n\nWhat hard season of your life turned out to give you something?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
+   "posted_at": "2026-12-06T07:47",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/147"
   },
   {
    "file": "KT_MANIFESTING24/01_missingwealthfrequency_53s.mp4",

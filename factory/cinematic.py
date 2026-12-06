@@ -46,7 +46,8 @@ LANG = os.environ.get("CINE_LANG", "en").strip().lower() or "en"
 # stock video, no key, licensed for use in videos. factory/assets/broll/videos.txt
 # lists hand-picked clips per theme; Pexels (if a key ever exists) is tried first.
 MIXKIT_LIST = os.path.join(HERE, "assets", "broll", "videos.txt")
-CINE_V = 17   # 17: redo - the short cuts of 26 Nov-1 Dec were refused (release full at 1,000 files).
+CINE_V = 18   # 18: YouTube copy in the editorial look (the formula of the best Shorts).
+CINE_V_17 = 17     # 17: redo - the short cuts of 26 Nov-1 Dec were refused (release full at 1,000 files).
 CINE_V_16 = 16     # 16: TikTok back to 22-40 s, standalone opening.
 CINE_V_15 = 15     # 15: TikTok copy keeps the opening (context), 35-65 s.
 CINE_V_14 = 14     # 14: @kevin_trudeau_student covers (B&W, red bar, caps + italic).
@@ -949,7 +950,17 @@ PW_MIN = float(os.environ.get("POINT_MIN_S", "62"))
 PW_MAX = float(os.environ.get("POINT_MAX_S", "85"))
 
 
+_TT_MEMO = {}
+
+
 def tt_short(phrases):
+    key = tuple((round(a, 2), round(b, 2), t) for a, b, t in phrases or [])
+    if key not in _TT_MEMO:
+        _TT_MEMO[key] = _tt_short(phrases)
+    return _TT_MEMO[key]
+
+
+def _tt_short(phrases):
     """SHORT FOR TIKTOK (17 Nov 2026: TikTok stuck under 185 views since the
     clips grew to 55-75 s). TikTok pushes what people watch to the end, so its
     copy keeps only the strongest 20-40 s that still make the point - Claude
@@ -1074,6 +1085,24 @@ def cmd_one(f):
             print(f"  tiktok copy failed ({type(e).__name__}: {e})", flush=True)
         finally:
             FORCE_LOOK[0] = None
+    # YOUTUBE COPY (6 Dec 2026, the owner: "focus on the video with the most
+    # views and repeat the formula"). The best Shorts (604, 492, 300 views) were
+    # the EDITORIAL look - the frame on a blurred background, the headline card
+    # and word-by-word captions - at 35-45 s. Since 2 Dec YouTube got the
+    # full-screen TikTok cut and views went to 0. YouTube now gets the
+    # editorial look, cut to the same short window as TikTok.
+    if os.environ.get("CINE_YT", "1") == "1":
+        try:
+            w = tt_short(phrases)
+            if w:
+                a, b = w
+                s0, s1 = max(0.0, phrases[a][0] - 0.15), phrases[b][1] + 0.35
+                ph2 = [(x - s0, y - s0, t) for x, y, t in phrases[a:b + 1]]
+                render(src, t_in + s0, t_in + s1, hook, ph2, os.path.join(OUT, "CINEYT__" + asset),
+                       clip["slug"] + "yt", None)
+                print(f"  youtube copy: editorial {s1 - s0:.1f}s", flush=True)
+        except Exception as e:
+            print(f"  youtube copy failed ({type(e).__name__}: {e})", flush=True)
     b = sum(y - x for x, y, k, _ in segs if k == "B")
     print(f"cinematic {f}: {len(segs)} shots, footage {b:.1f}s of {t_out - t_in:.1f}s")
 
@@ -1144,6 +1173,14 @@ def cmd_commit(d):
             if subprocess.run(["gh", "release", "upload", "media", tup, "-R", REPO, "--clobber"]).returncode == 0:
                 c["tiktok_file"] = tname
             os.remove(tup)
+        yt = os.path.join(os.path.dirname(p), "CINEYT__" + asset)
+        if os.path.exists(yt):
+            yname = asset.replace(".mp4", "__yt.mp4")
+            yup = os.path.join("/tmp", yname)
+            shutil.copy(yt, yup)
+            if subprocess.run(["gh", "release", "upload", "media", yup, "-R", REPO, "--clobber"]).returncode == 0:
+                c["yt_file"] = yname
+            os.remove(yup)
         # restyle must leave it alone: it is finished in its own style
         c["style"], c["t5_v"], c["cine_v"] = R.STYLE, R.T5_V, CINE_V
         if c.pop("dropped", None):

@@ -10562,7 +10562,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-05T21:43",
+   "scheduled_at": "2026-12-05T22:35",
    "cta_keyword": "GOALS",
    "cta_variant": 2,
    "t5_best": 46.9,
@@ -10581,7 +10581,12 @@
    "caption": "Why a few good messages, repeated often, can shape your mindset.\n\nKevin Trudeau explains the second habit of Ray Kroc: spaced repetition. Ray did not listen to thousands of recordings. He played a few, over and over.\n\nKevin says Ray used it to overcome the negative messages he heard from family, friends and neighbors, who kept telling him he could not do it.\n\nWhich message do you hear most often in your own mind?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #habits #kevintrudeau",
    "bytes": 13083981,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "youtube": "posted",
+    "tiktok": "held - Tiktok spaced 2h apart",
+    "instagram": "held - Instagram limited to 4 a day while under review"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-05T21:42",
    "cta_keyword": "GOALS",
@@ -10595,7 +10600,14 @@
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_SUCCESS62--01_spacedrepetition_55s__tt.mp4",
-   "cine_v": 17
+   "cine_v": 17,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1487322010198000/",
+    "youtube": "https://youtube.com/shorts/67f2owOn6XE"
+   },
+   "caption_at_post": "Why a few good messages, repeated often, can shape your mindset.\n\nKevin Trudeau explains the second habit of Ray Kroc: spaced repetition. Ray did not listen to thousands of recordings. He played a few, over and over.\n\nKevin says Ray used it to overcome the negative messages he heard from family, friends and neighbors, who kept telling him he could not do it.\n\nWhich message do you hear most often in your own mind?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #habits #kevintrudeau",
+   "posted_at": "2026-12-05T21:50"
   },
   {
    "file": "KT_WEALTH49/01_followleader_46s.mp4",

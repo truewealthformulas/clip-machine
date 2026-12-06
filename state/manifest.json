@@ -2,7 +2,7 @@
  "clips": [
   {
    "file": "KT_MIND/01_iamamillionaire_62s.mp4",
-   "caption": "Ad: Kevin Trudeau on the exact moment you've earned the right to say \"I am a millionaire\" \u2014 and why saying it before you believe it just keeps you stuck. Which stage are you on right now?",
+   "caption": "Ad: Kevin Trudeau on the exact moment you've earned the right to say \"I am a millionaire\" — and why saying it before you believe it just keeps you stuck. Which stage are you on right now?",
    "bytes": 42027239,
    "done": true,
    "status": {
@@ -22,7 +22,7 @@
     "instagram": "https://www.instagram.com/reel/DeQMrrQDAKe/",
     "youtube": "https://youtube.com/shorts/UGIy4qyf9vk"
    },
-   "caption_at_post": "Ad: Kevin Trudeau on the exact moment you've earned the right to say \"I am a millionaire\" \u2014 and why saying it before you believe it just keeps you stuck. Which stage are you on right now?",
+   "caption_at_post": "Ad: Kevin Trudeau on the exact moment you've earned the right to say \"I am a millionaire\" — and why saying it before you believe it just keeps you stuck. Which stage are you on right now?",
    "posted_at": "2026-10-08T20:16",
    "tt_extra": "dropped - no clear point (6/10)"
   },
@@ -127,7 +127,7 @@
     "facebook": "https://facebook.com/reel/1116887407455460/",
     "instagram": "https://www.instagram.com/reel/DeUGnxmAhbz/"
    },
-   "caption_at_post": "Ad: Kevin Trudeau on why the very first step toward a big goal isn't \"I want\" \u2014 it's a much smaller word. Would you actually say it out loud?",
+   "caption_at_post": "Ad: Kevin Trudeau on why the very first step toward a big goal isn't \"I want\" — it's a much smaller word. Would you actually say it out loud?",
    "posted_at": "2026-10-10T08:40",
    "style": "C1",
    "tt_extra": "dropped - no clear point (6/10)"
@@ -7449,7 +7449,7 @@
   },
   {
    "file": "KT_MANIFESTING14/01_recipemushroom_55s.mp4",
-   "caption": "Good results start with instructions anyone can follow.\n\nKevin explains how chef Julia Child had housewives cook her recipe while she watched. Nobody got it right, and the problem was her instructions, not the cooks. One step said to saut\u00e9 mushrooms, and the cook covered the pan and steamed them.\n\nSo she rewrote it with detailed steps. Clear steps lead to clear results.\n\nWhere could a clearer step help you today?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
+   "caption": "Good results start with instructions anyone can follow.\n\nKevin explains how chef Julia Child had housewives cook her recipe while she watched. Nobody got it right, and the problem was her instructions, not the cooks. One step said to sauté mushrooms, and the cook covered the pan and steamed them.\n\nSo she rewrote it with detailed steps. Clear steps lead to clear results.\n\nWhere could a clearer step help you today?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
    "bytes": 15035026,
    "status": {
     "facebook": "posted",
@@ -7474,7 +7474,7 @@
     "facebook": "https://facebook.com/reel/1604846171672175/",
     "youtube": "https://youtube.com/shorts/hZeF4cfS3oU"
    },
-   "caption_at_post": "Good results start with instructions anyone can follow.\n\nKevin explains how chef Julia Child had housewives cook her recipe while she watched. Nobody got it right, and the problem was her instructions, not the cooks. One step said to saut\u00e9 mushrooms, and the cook covered the pan and steamed them.\n\nSo she rewrote it with detailed steps. Clear steps lead to clear results.\n\nWhere could a clearer step help you today?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
+   "caption_at_post": "Good results start with instructions anyone can follow.\n\nKevin explains how chef Julia Child had housewives cook her recipe while she watched. Nobody got it right, and the problem was her instructions, not the cooks. One step said to sauté mushrooms, and the cook covered the pan and steamed them.\n\nSo she rewrote it with detailed steps. Clear steps lead to clear results.\n\nWhere could a clearer step help you today?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
    "posted_at": "2026-11-30T18:40",
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/117"
   },
@@ -10433,13 +10433,12 @@
    "file": "KT_SPIRITUAL/01_inheritedmoneyfear_35s.mp4",
    "caption": "What if your fear around money isn't even yours?\n\nKevin Trudeau says a belief about money held by a parent, grandparent or great-great-grandparent could still be sitting in you today.\n\nHe calls it a counter intention: a hidden belief that, in his words, runs around the clock and works against what you say you want.\n\nWhere did your first beliefs about money come from?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #mindset #kevintrudeau",
    "bytes": 13047923,
-   "done": true,
+   "done": false,
    "status": {
     "facebook": "posted",
     "instagram": "posted",
     "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
-    "youtube": "posted",
-    "tiktok": "uploaded but TikTok still processing after ~40s - last status PROCESSING_UPLOAD"
+    "youtube": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-05T18:59",
@@ -10463,7 +10462,13 @@
    },
    "caption_at_post": "What if your fear around money isn't even yours?\n\nKevin Trudeau says a belief about money held by a parent, grandparent or great-great-grandparent could still be sitting in you today.\n\nHe calls it a counter intention: a hidden belief that, in his words, runs around the clock and works against what you say you want.\n\nWhere did your first beliefs about money come from?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #mindset #kevintrudeau",
    "posted_at": "2026-12-05T19:12",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/146"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/146",
+   "retry_only": [
+    "tiktok"
+   ],
+   "agent_retried": [
+    "tiktok"
+   ]
   },
   {
    "file": "KT_WEALTH47/01_idaonly_32s.mp4",
@@ -10618,7 +10623,7 @@
   },
   {
    "file": "KT_CRYPTO3/01_horseandrider_54s.mp4",
-   "caption": "The financials were fine. The company still wasn't a winner.\n\nKevin Trudeau tells of a flight home with a billionaire friend after visiting a company. Kevin wanted to talk numbers and the market. His friend said that wasn't the most relevant thing.\n\nWhat mattered was whether the people running it could actually pull it off. Right horse, wrong rider, and it won't work.\n\nWhen did you last judge a situation by the people and not just the facts?\n\n#ad #business #success #mindset",
+   "caption": "The financials were fine. The company still wasn't a winner.\n\nKevin Trudeau tells of a flight home with a billionaire friend after visiting a company. Kevin wanted to talk numbers and the market. His friend said that wasn't the most relevant thing.\n\nWhat mattered was whether the people running it could actually pull it off. Right horse, wrong rider, and it won't work.\n\nWhen did you last judge a situation by the people and not just the facts?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #business #success #mindset",
    "bytes": 13674632,
    "done": false,
    "status": {},
@@ -10629,7 +10634,7 @@
   },
   {
    "file": "KT_MONEY23/01_belowmeans_46s.mp4",
-   "caption": "Why living below your means beats living within them\n\nKevin Trudeau explains a simple monthly habit. Take your paycheck after taxes, whatever the number, and spend at least 30% less than what comes in.\n\nWhen people say prices are too high, Kevin's answer is blunt: the problem is spending too much. He says to live below your means, period.\n\nHis test for a purchase: with the exception of a car or a house, if you can't pay cash for something, you can't afford it. So start saving.\n\nWhich do you do more often, spend first or save first?\n\n#ad #money #habits #kevintrudeau",
+   "caption": "Why living below your means beats living within them\n\nKevin Trudeau explains a simple monthly habit. Take your paycheck after taxes, whatever the number, and spend at least 30% less than what comes in.\n\nWhen people say prices are too high, Kevin's answer is blunt: the problem is spending too much. He says to live below your means, period.\n\nHis test for a purchase: with the exception of a car or a house, if you can't pay cash for something, you can't afford it. So start saving.\n\nWhich do you do more often, spend first or save first?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #habits #kevintrudeau",
    "bytes": 18710819,
    "done": false,
    "status": {},
@@ -10640,7 +10645,7 @@
   },
   {
    "file": "KT_WORDS8/01_icansaytwice_37s.mp4",
-   "caption": "There is a moment when 'I can' stops feeling like a lie.\n\nKevin Trudeau says to keep saying it. 'I actually can. I have what it takes.' It may take a few days, a week or a month, but he says it will click.\n\nWhen it does, the statement lines up with who you are. It feels right and resonates as true.\n\nHe says that is the sign you are ready for the next step.\n\nWhen did you last say 'I can' and actually mean it?\n\n#ad #confidence #mindset #kevintrudeau",
+   "caption": "There is a moment when 'I can' stops feeling like a lie.\n\nKevin Trudeau says to keep saying it. 'I actually can. I have what it takes.' It may take a few days, a week or a month, but he says it will click.\n\nWhen it does, the statement lines up with who you are. It feels right and resonates as true.\n\nHe says that is the sign you are ready for the next step.\n\nWhen did you last say 'I can' and actually mean it?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #confidence #mindset #kevintrudeau",
    "bytes": 15794465,
    "done": false,
    "status": {},
@@ -10651,7 +10656,7 @@
   },
   {
    "file": "KT_WORDS8/01_wordscreateforce_74s.mp4",
-   "caption": "You hear how winners talk. Do you ever hear how losers talk?\n\nKevin Trudeau says your words are awesomely powerful. What you say is what you get, because the tongue is a creative force.\n\nHe tells you to watch how wealthy people and champions speak. Then listen to people who lose all the time. Notice the phrases they use, the pacing and the volume. Is the voice flat, or does it rise and fall?\n\nHis point is that you copy the speech patterns you listen to, often without noticing.\n\nWho do you listen to most, and how do they talk?\n\n#ad #success #mindset #kevintrudeau",
+   "caption": "You hear how winners talk. Do you ever hear how losers talk?\n\nKevin Trudeau says your words are awesomely powerful. What you say is what you get, because the tongue is a creative force.\n\nHe tells you to watch how wealthy people and champions speak. Then listen to people who lose all the time. Notice the phrases they use, the pacing and the volume. Is the voice flat, or does it rise and fall?\n\nHis point is that you copy the speech patterns you listen to, often without noticing.\n\nWho do you listen to most, and how do they talk?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "bytes": 29366288,
    "done": false,
    "status": {},
@@ -10662,7 +10667,7 @@
   },
   {
    "file": "KT_MANIFESTING28/01_liberacebroke_36s.mp4",
-   "caption": "How one old magazine ad tells a story about belief.\n\nKevin Trudeau shows a full-page ad from the early 70s in which Liberace says he was broke when he read The Magic of Believing. In the ad, Liberace says the book helped him get what he wanted in life.\n\nKevin calls it an excellent book and says it shows the power of belief. This is one story from one ad, not a promise of results for anyone.\n\nWhich book has shaped how you think?\n\n#ad #success #mindset #kevintrudeau",
+   "caption": "How one old magazine ad tells a story about belief.\n\nKevin Trudeau shows a full-page ad from the early 70s in which Liberace says he was broke when he read The Magic of Believing. In the ad, Liberace says the book helped him get what he wanted in life.\n\nKevin calls it an excellent book and says it shows the power of belief. This is one story from one ad, not a promise of results for anyone.\n\nWhich book has shaped how you think?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "bytes": 12152030,
    "done": false,
    "status": {},
@@ -10673,7 +10678,7 @@
   },
   {
    "file": "KT_READING7/01_gogetterbook_44s.mp4",
-   "caption": "How one small book teaches the go-getter mindset.\n\nKevin Trudeau recommends The Go-Getter, a short story about a man sent to find something that seems nearly impossible. Because he is a go-getter, he finds it.\n\nKevin says reading the story shows you what being a go-getter really means. He points to Elon Musk, who spends an hour a day reading and learning.\n\nWhat is one mission you gave up on too early?\n\n#ad #success #habits #kevintrudeau",
+   "caption": "How one small book teaches the go-getter mindset.\n\nKevin Trudeau recommends The Go-Getter, a short story about a man sent to find something that seems nearly impossible. Because he is a go-getter, he finds it.\n\nKevin says reading the story shows you what being a go-getter really means. He points to Elon Musk, who spends an hour a day reading and learning.\n\nWhat is one mission you gave up on too early?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
    "bytes": 17695146,
    "done": false,
    "status": {},
@@ -10684,7 +10689,7 @@
   },
   {
    "file": "KT_TEACHABILITY5/01_listenwho_58s.mp4",
-   "caption": "Two success secrets most people wave off with a quick yeah.\n\nKevin Trudeau explains that the first one is who you listen to. Not someone who only knows about success, but someone who has what you want, has been where you are, and has a track record.\n\nThe second is how teachable you are: a high willingness to learn and to accept change. Kevin says both are more foundational than most people realize.\n\nWhich one do you need to work on more?\n\n#ad #success #mindset #kevintrudeau",
+   "caption": "Two success secrets most people wave off with a quick yeah.\n\nKevin Trudeau explains that the first one is who you listen to. Not someone who only knows about success, but someone who has what you want, has been where you are, and has a track record.\n\nThe second is how teachable you are: a high willingness to learn and to accept change. Kevin says both are more foundational than most people realize.\n\nWhich one do you need to work on more?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "bytes": 19724299,
    "done": false,
    "status": {},

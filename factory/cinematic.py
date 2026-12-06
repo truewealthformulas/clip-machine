@@ -46,7 +46,8 @@ LANG = os.environ.get("CINE_LANG", "en").strip().lower() or "en"
 # stock video, no key, licensed for use in videos. factory/assets/broll/videos.txt
 # lists hand-picked clips per theme; Pexels (if a key ever exists) is tried first.
 MIXKIT_LIST = os.path.join(HERE, "assets", "broll", "videos.txt")
-CINE_V = 18   # 18: YouTube copy in the editorial look (the formula of the best Shorts).
+CINE_V = 19   # 19: YouTube copy in the T5 look (blurred fill, headline opening, end card).
+CINE_V_18 = 18     # 18: YouTube copy in the editorial look (the formula of the best Shorts).
 CINE_V_17 = 17     # 17: redo - the short cuts of 26 Nov-1 Dec were refused (release full at 1,000 files).
 CINE_V_16 = 16     # 16: TikTok back to 22-40 s, standalone opening.
 CINE_V_15 = 15     # 15: TikTok copy keeps the opening (context), 35-65 s.
@@ -1012,6 +1013,37 @@ def render_tiktok(src, t_in, t_out, hook, phrases, segs, dst, seed):
     return TC.render_tt(src, t_in, t_out, hook, phrases, segs, dst, emphasis)
 
 
+def yt_t5(raw, hook, dst):
+    """The T5 look of the best Shorts (604 / 492 / 300 views): Kevin's band on
+    a blurred, darkened copy of itself (no black bars), Kevin's best 3 s with
+    the headline as the opening, the headline kept on top, the end card."""
+    from PIL import Image
+    import numpy as np
+    tmp = tempfile.mkdtemp()
+    fr = os.path.join(tmp, "f.png")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", "5", "-i", raw, "-frames:v", "1", fr], check=True)
+    a = np.asarray(Image.open(fr).convert("L")).astype(float)
+    rows = np.where(a.mean(1) > 14)[0]
+    y0, y1 = (int(rows[0]) // 2 * 2, int(rows[-1]) // 2 * 2) if len(rows) else (0, 1920)
+    h = max(2, y1 - y0)
+    filled = os.path.join(tmp, "filled.mp4")
+    if h < 1800:
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", raw, "-filter_complex",
+                        f"[0:v]crop=1080:{h}:0:{y0},setsar=1,split[a][b];"
+                        f"[a]scale=-2:1920,crop=1080:1920,boxblur=40:2,eq=brightness=-0.18:saturation=0.8,setsar=1[bg];"
+                        f"[bg][b]overlay=0:(H-h)/2,format=yuv420p[v]",
+                        "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
+                        "-c:a", "copy", filled], check=True)
+    else:
+        shutil.copy(raw, filled)
+    try:
+        R.restyle_t5k(filled, hook, dst, prior=None)
+    except Exception as e:
+        print(f"  t5 wrap failed ({type(e).__name__}: {e}) - blurred cut only", flush=True)
+        shutil.copy(filled, dst)
+    shutil.rmtree(tmp, ignore_errors=True)
+
+
 def cmd_one(f):
     os.makedirs(OUT, exist_ok=True)
     sys.path.insert(0, K)
@@ -1098,9 +1130,11 @@ def cmd_one(f):
                 a, b = w
                 s0, s1 = max(0.0, phrases[a][0] - 0.15), phrases[b][1] + 0.35
                 ph2 = [(x - s0, y - s0, t) for x, y, t in phrases[a:b + 1]]
-                render(src, t_in + s0, t_in + s1, hook, ph2, os.path.join(OUT, "CINEYT__" + asset),
-                       clip["slug"] + "yt", None)
-                print(f"  youtube copy: editorial {s1 - s0:.1f}s", flush=True)
+                raw = os.path.join(OUT, "ytraw__" + asset)
+                render(src, t_in + s0, t_in + s1, hook, ph2, raw, clip["slug"] + "yt", None)
+                yt_t5(raw, hook, os.path.join(OUT, "CINEYT__" + asset))
+                os.remove(raw)
+                print(f"  youtube copy: T5 {s1 - s0:.1f}s", flush=True)
         except Exception as e:
             print(f"  youtube copy failed ({type(e).__name__}: {e})", flush=True)
     b = sum(y - x for x, y, k, _ in segs if k == "B")

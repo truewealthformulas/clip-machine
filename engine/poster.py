@@ -810,7 +810,9 @@ def youtube(path, caption, public_url, clip=None):
         # Facebook - over 60 s Content ID blocks or buries Shorts (see above).
         # YouTube now gets the short 22-40 s cut made for TikTok; Facebook
         # keeps the long one.
-        alt = (clip or {}).get("tiktok_file")
+        # 6 Dec 2026: the editorial short (yt_file) first - the look of the best
+        # Shorts; the TikTok full-screen cut only when there is none.
+        alt = (clip or {}).get("yt_file") or (clip or {}).get("tiktok_file")
         if alt and public_url and "/" in public_url:
             try:
                 rr = requests.get(public_url.rsplit("/", 1)[0] + "/" + alt, timeout=180)

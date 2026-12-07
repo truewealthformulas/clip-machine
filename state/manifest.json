@@ -10877,8 +10877,14 @@
    "file": "KT_TEACHABILITY5/01_listenwho_58s.mp4",
    "caption": "Two success secrets most people wave off with a quick yeah.\n\nKevin Trudeau explains that the first one is who you listen to. Not someone who only knows about success, but someone who has what you want, has been where you are, and has a track record.\n\nThe second is how teachable you are: a high willingness to learn and to accept change. Kevin says both are more foundational than most people realize.\n\nWhich one do you need to work on more?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "bytes": 10977414,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-06T19:12",
    "cta_keyword": "GOALS",
@@ -10893,7 +10899,16 @@
    "cine_cover": 19,
    "tiktok_file": "KT_TEACHABILITY5--01_listenwho_58s__tt.mp4",
    "cine_v": 19,
-   "yt_file": "KT_TEACHABILITY5--01_listenwho_58s__yt.mp4"
+   "yt_file": "KT_TEACHABILITY5--01_listenwho_58s__yt.mp4",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1128988439894667/",
+    "instagram": "https://www.instagram.com/reel/DgoIHSKCgzM/",
+    "youtube": "https://youtube.com/shorts/jR3Wcz_pgRk"
+   },
+   "caption_at_post": "Two success secrets most people wave off with a quick yeah.\n\nKevin Trudeau explains that the first one is who you listen to. Not someone who only knows about success, but someone who has what you want, has been where you are, and has a track record.\n\nThe second is how teachable you are: a high willingness to learn and to accept change. Kevin says both are more foundational than most people realize.\n\nWhich one do you need to work on more?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
+   "posted_at": "2026-12-06T19:21",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/152"
   },
   {
    "file": "KT_ADVERSITY30/01_tarmacfear_56s.mp4",

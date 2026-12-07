@@ -280,6 +280,9 @@ def main():
                 done = [c.get("posted_at") or "" for c in board
                         if str((c.get("status") or {}).get(plat) or "").lower().startswith(ok_word)
                         and (c.get("posted_at") or "").startswith(today)]
+                if plat == "tiktok":   # 7 Dec: backlog fills count toward the TikTok cap
+                    done += [str(c.get("tt_extra_at")) for c in board
+                             if c.get("tt_extra") == "sent" and str(c.get("tt_extra_at") or "").startswith(today)]
                 last = max(done) if done else ""
                 mins = ((now.replace(tzinfo=None) - datetime.strptime(last[:16], "%Y-%m-%dT%H:%M"))
                         .total_seconds() / 60) if last else 1e9

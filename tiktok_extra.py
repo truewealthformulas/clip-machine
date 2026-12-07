@@ -22,6 +22,11 @@ SLOTS = [s for s in os.environ.get("TT_EXTRA_SLOTS", "11:45,12:30,13:45,20:30,21
 LATE_MIN = 90      # a slot older than this is skipped, not posted late
 
 
+def datetime_parse(v):
+    from datetime import datetime
+    return datetime.strptime(str(v)[:16], "%Y-%m-%dT%H:%M")
+
+
 def log(m):
     print(f"[{time.strftime('%H:%M:%S')}] tiktok-extra: {m}", flush=True)
 
@@ -40,12 +45,45 @@ def main():
     due = [s for s in SLOTS if s <= hm and
            (now - now.replace(hour=int(s[:2]), minute=int(s[3:]), second=0)).total_seconds() / 60 <= LATE_MIN]
     sent = [c for c in man["clips"] if str(c.get("tt_extra_at") or "").startswith(today)]
-    done_slots = {c.get("tt_extra_slot") for c in sent}
-    todo = [s for s in due if s not in done_slots]
-    if not todo:
-        log(f"nothing due ({len(sent)} sent today)")
-        return 0
-    slot = todo[-1]
+    if SLOTS:
+        done_slots = {c.get("tt_extra_slot") for c in sent}
+        todo = [s for s in due if s not in done_slots]
+        if not todo:
+            log(f"nothing due ({len(sent)} sent today)")
+            return 0
+        slot = todo[-1]
+    else:
+        # FILL MODE (7 Dec 2026, the owner chose "TikTok uses the backlog"): with
+        # no fixed slots, top TikTok up to TT_PER_DAY a day from the backlog,
+        # TT_MIN_GAP_H apart, counting the main queue's TikTok drafts too, and
+        # never in quiet hours.
+        qf, qt = int(os.environ.get("KT_QUIET_FROM", "23")), int(os.environ.get("KT_QUIET_TO", "7"))
+        if (now.hour >= qf or now.hour < qt) if qf > qt else (qf <= now.hour < qt):
+            log("quiet hours - no fill")
+            return 0
+        cap = int(os.environ.get("TT_PER_DAY", "7") or 0)
+        gap_h = float(os.environ.get("TT_MIN_GAP_H", "2"))
+        times = [str(c.get("tt_extra_at")) for c in sent if str(c.get("tt_extra")) == "sent"]
+        times += [str(c.get("posted_at") or "") for c in man["clips"]
+                  if str((c.get("status") or {}).get("tiktok") or "").lower().startswith(("posted", "in your tiktok inbox"))
+                  and str(c.get("posted_at") or "").startswith(today) and not c.get("tt_extra_at")]
+        if len(times) >= cap:
+            log(f"TikTok already has {len(times)}/{cap} today")
+            return 0
+        if times:
+            from datetime import datetime
+            mins = (now - datetime.strptime(max(times)[:16], "%Y-%m-%dT%H:%M")).total_seconds() / 60
+            if mins < gap_h * 60:
+                log(f"last TikTok {mins:.0f} min ago - waiting for the {gap_h} h gap")
+                return 0
+        # leave room for a main-queue clip due within the next hour
+        soon = [c for c in man["clips"] if not c.get("posted_at") and not c.get("done")
+                and str(c.get("scheduled_at") or "")[:10] == today
+                and 0 <= (datetime_parse(c["scheduled_at"]) - now).total_seconds() / 60 <= 60]
+        if soon:
+            log(f"main queue has {soon[0]['file']} due soon - no fill")
+            return 0
+        slot = "fill " + hm
     ready = [c for c in man["clips"] if c.get("tt_extra") == "ready" and c.get("tiktok_file")]
     if not ready:
         log("backlog empty - nothing ready to send")

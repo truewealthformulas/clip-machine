@@ -288,7 +288,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '2026101120522651EA3E3A8E5CEAAA644C'}"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-10-11T16:34",
@@ -304,7 +304,10 @@
    "caption_at_post": "Is there only one person on the planet meant for you? Look at the odds.\n\nKevin gives a straight answer on the soulmate question.\n\nBelieving there is exactly one person out of billions is a stretch. He compares it to asking whether any other planet could support life.\n\nThere are likely many people you could connect with deeply, and that changes how you look for someone.\n\nDo you believe in the one, or in many?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #relationships #love #kevintrudeau",
    "posted_at": "2026-10-11T16:52",
    "tiktok_file": "KT_RELATIONSHIPS--02_soulmate_57s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-07T20:11",
+   "tt_extra_slot": "fill 20:11",
+   "tt_note": "old"
   },
   {
    "file": "KT_CREDIT/01_chargecardhistory_54s.mp4",

@@ -10985,7 +10985,10 @@
    "bytes": 15659484,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-08T09:05",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_MANIFESTING29/01_breathhabit_46s.mp4",
@@ -10993,7 +10996,10 @@
    "bytes": 15103288,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-08T10:28",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   }
  ],
  "replan_v": 3

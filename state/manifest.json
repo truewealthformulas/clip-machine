@@ -10946,8 +10946,14 @@
    "file": "KT_ATTITUDE8/01_drillonehole_44s.mp4",
    "caption": "One idea explored deeply can be worth more than ten.\n\nKevin Trudeau recalls his mentors telling him to stay with one concept. Their picture was that he was sitting on top of a huge oil reserve, so there was no need to go left, go right, or look for another hole.\n\nThe instruction was to drill down deep and fully understand that one concept. They did not allow questions. He had to look within and test the truth through his own experience.\n\nWhere do you jump to the next thing too early?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #wealth #mindset",
    "bytes": 13015316,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-07T21:44",
    "cta_keyword": "GOALS",
@@ -10962,7 +10968,16 @@
    "cine_cover": 19,
    "tiktok_file": "KT_ATTITUDE8--01_drillonehole_44s__tt.mp4",
    "yt_file": "KT_ATTITUDE8--01_drillonehole_44s__yt.mp4",
-   "cine_v": 19
+   "cine_v": 19,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/3353983354992310/",
+    "instagram": "https://www.instagram.com/reel/Dgq-csVBsIe/",
+    "youtube": "https://youtube.com/shorts/2lvj4EGo_ng"
+   },
+   "caption_at_post": "One idea explored deeply can be worth more than ten.\n\nKevin Trudeau recalls his mentors telling him to stay with one concept. Their picture was that he was sitting on top of a huge oil reserve, so there was no need to go left, go right, or look for another hole.\n\nThe instruction was to drill down deep and fully understand that one concept. They did not allow questions. He had to look within and test the truth through his own experience.\n\nWhere do you jump to the next thing too early?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #wealth #mindset",
+   "posted_at": "2026-12-07T21:55",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/153"
   }
  ],
  "replan_v": 3

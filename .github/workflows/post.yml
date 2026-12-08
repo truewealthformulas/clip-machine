@@ -281,5 +281,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           sleep 600
-          gh workflow run post.yml -R "$GITHUB_REPOSITORY" -f dry_run=false
+          # 8 Dec: one failed dispatch broke the chain for 9 h - retry it.
+          for i in 1 2 3 4 5 6; do
+            gh workflow run post.yml -R "$GITHUB_REPOSITORY" -f dry_run=false && exit 0
+            echo "dispatch failed (try $i) - retrying"; sleep 30
+          done
+          exit 1
 

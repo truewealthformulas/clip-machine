@@ -10419,8 +10419,14 @@
    "file": "KT_MONEY20/02_nottradingcoins_39s.mp4",
    "caption": "Why do the wealthy look at technology instead of coins?\n\nKevin Trudeau says the wealthy people he knows do not trade coins. They look at the technology behind them and at what is planned for it.\n\nHe says that information is in the public domain but hard to find, which is why he stresses having the right network. This is his view, not advice.\n\nDo you do the homework before you act on a hunch?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #rich #kevintrudeau",
    "bytes": 12731265,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-08T06:27",
    "cta_keyword": "GOALS",
@@ -10435,7 +10441,16 @@
    "cine_cover": 19,
    "tiktok_file": "KT_MONEY20--02_nottradingcoins_39s__tt.mp4",
    "cine_v": 19,
-   "yt_file": "KT_MONEY20--02_nottradingcoins_39s__yt.mp4"
+   "yt_file": "KT_MONEY20--02_nottradingcoins_39s__yt.mp4",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1835303767522782/",
+    "instagram": "https://www.instagram.com/reel/Dgr9rpIB82K/",
+    "youtube": "https://youtube.com/shorts/Gobzy8LeLHU"
+   },
+   "caption_at_post": "Why do the wealthy look at technology instead of coins?\n\nKevin Trudeau says the wealthy people he knows do not trade coins. They look at the technology behind them and at what is planned for it.\n\nHe says that information is in the public domain but hard to find, which is why he stresses having the right network. This is his view, not advice.\n\nDo you do the homework before you act on a hunch?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #rich #kevintrudeau",
+   "posted_at": "2026-12-08T07:07",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/154"
   },
   {
    "file": "KT_RELATIONSHIPS13/01_nobodydrainsyou_48s.mp4",

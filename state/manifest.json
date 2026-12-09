@@ -377,7 +377,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202610122335313173380271E3A353FD8D'}"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-10-12T19:20",
@@ -393,7 +393,10 @@
    "caption_at_post": "Paying on time may not be enough for your credit score. Here's why.\n\nMost of us think the due date is all that matters. Kevin explains the card company usually reports your balance to the credit agencies 10 to 15 days before that date.\n\nHis advice: ask your card company when they report, and pay the balance before that day.\n\nA small timing change he calls the magic secret.\n\nDid you know your report date and your due date can be different?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #credit #creditscore #kevintrudeau",
    "posted_at": "2026-10-12T19:35",
    "tiktok_file": "KT_CREDIT--01_reportingdate_50s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-08T19:36",
+   "tt_extra_slot": "fill 19:36",
+   "tt_note": "old"
   },
   {
    "file": "KT_CREDIT/01_strongcreditfile_47s.mp4",

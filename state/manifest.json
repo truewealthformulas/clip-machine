@@ -528,7 +528,7 @@
     "instagram": "posted",
     "instagram_story": "story rejected - likely over the 60s story cap; no 59s cut was available for this clip",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261013122010A1E43F8957C3EA6BFB70'}"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-10-13T08:02",
@@ -544,7 +544,10 @@
    "caption_at_post": "The biggest mistake people make in hard times starts with one word.\n\nKevin says it's calling it adversity in the first place. It is simply a situation, and nobody else makes you feel a certain way.\n\nHe shares the story of Viktor Frankl, who said others could control everything around him, but not his thoughts.\n\nThe lesson: you choose what you think, and what you think shapes how you feel.\n\nWhere in your life could you choose your thoughts on purpose?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #kevintrudeau",
    "posted_at": "2026-10-13T08:20",
    "tiktok_file": "KT_MINDSET4--02_choosefeel_61s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-09T10:35",
+   "tt_extra_slot": "fill 10:35",
+   "tt_note": "old"
   },
   {
    "file": "KT_MINDSET5/01_caddyrich_52s.mp4",

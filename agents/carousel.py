@@ -383,6 +383,90 @@ def render_photo(c, photos, out_dir):
     return out
 
 
+# ---------------------------------------------------------------- PAIN CAROUSELS
+# 9 Dec 2026, the owner: "finding pain" in people, then the last slide sells the
+# book Your Wish Is Your Command. Each slide asks one honest question about a
+# real struggle; the last slide names the book. No promises of money, health
+# results or cures - the questions ask, the book slide only says what it is.
+PAINS = [
+    ("money", "Do you have money problems?"),
+    ("relationships", "Are your relationships a struggle?"),
+    ("more", "Do you feel there's more to life?"),
+    ("health", "Do you want to take better care of your health?"),
+    ("feel", "Do you want to feel better every day?"),
+]
+BOOK = os.environ.get("BOOK_TITLE", "Your Wish Is Your Command")
+
+
+def write_pain(rng):
+    sysmsg = ("You write ORIGINAL Instagram carousels for The Success Club, a self-improvement page that "
+              "recommends Kevin Trudeau's book 'Your Wish Is Your Command'. Warm, direct, plain words, "
+              "second person. NEVER promise or imply results: no money, income, health, healing or cure "
+              "claims, no 'this book will fix'. You only name the feeling honestly. Return JSON only.")
+    pains = "\n".join(f"- {k}: {q}" for k, q in PAINS)
+    user = ("Write a 'finding the pain' carousel. Cover: kicker (2-3 words, e.g. 'BE HONEST'), title "
+            "(a short question, max 7 words, that stops the scroll), subtitle (max 14 words). Then one slide "
+            "per pain below, in this order: 'q' = the question (you may reword it slightly, max 9 words) and "
+            "'body' = 2 short sentences (max 30 words) describing how that struggle feels day to day, so the "
+            "reader thinks 'that's me' - no advice, no promise.\n" + pains + "\n"
+            "Then caption: 3-4 sentences, opens with a question, names the feelings, says Kevin Trudeau "
+            "wrote '" + BOOK + "' about how he thinks about getting what you want in life (no promises), "
+            "asks readers to comment which question hit home, then 4 relevant hashtags.\n"
+            'Reply: {"kicker":"","title":"","subtitle":"","pains":[{"q":"","body":""}],"caption":""}')
+    c = AC.ask_json(sysmsg, user, max_tokens=2000)
+    if len(c.get("pains") or []) < 4:
+        raise RuntimeError("pain carousel came back without enough slides")
+    return c
+
+
+def render_pain(c, out_dir, seed):
+    theme = THEMES[seed % len(THEMES)]
+    bg, acc, soft = theme
+    pains = c["pains"][:5]
+    tot = len(pains) + 2
+    os.makedirs(out_dir, exist_ok=True)
+    ims = []
+    im, d = canvas(theme, seed)
+    d.text((100, 300), "  ".join(c["kicker"].upper()), font=SANS(28, 700), fill=soft)
+    d.line((100, 360, 300, 360), fill=acc, width=4)
+    f = fit(d, c["title"], SER, 150, 880, 3)
+    y = block(d, c["title"], f, 400, acc, gap=1.08, x=92)
+    block(d, c["subtitle"], SANS(42, 500), y + 50, (240, 240, 240))
+    d.text((W - 100 - d.textlength("Swipe  →", font=SANS(34, 700)), 1230), "Swipe  →", font=SANS(34, 700), fill=acc)
+    d.text((100, 1230), HANDLE, font=SANS(30, 600), fill=soft)
+    ims.append(im)
+    for i, p in enumerate(pains):
+        im, d = canvas(theme, seed + i + 1)
+        d.text((90, 170), "?", font=SER(300), fill=acc)
+        d.line((100, 560, 260, 560), fill=acc, width=4)
+        fh = fit(d, p["q"], SER, 104, 880, 4)
+        y = block(d, p["q"], fh, 600, (245, 245, 245), gap=1.12)
+        block(d, p["body"], SANS(42, 500), y + 40, soft, gap=1.4)
+        footer(d, i + 2, tot, theme)
+        ims.append(im)
+    # the book
+    im, d = canvas(theme, seed + 10)
+    t = "  ".join("IF ANY OF THESE IS YOU")
+    d.text(((W - d.textlength(t, font=SANS(30, 700))) / 2, 300), t, font=SANS(30, 700), fill=soft)
+    d.line((W / 2 - 120, 360, W / 2 + 120, 360), fill=acc, width=4)
+    y = 410
+    for line in ["Your Wish Is", "Your Command"]:
+        fl = SER(118)
+        d.text(((W - d.textlength(line, font=fl)) / 2, y), line, font=fl, fill=acc)
+        y += 150
+    block(d, "The book by Kevin Trudeau", SANS(42, 600), y + 30, (240, 240, 240), center=True)
+    block(d, "Get the book → link in my bio", BLACK(54), y + 170, (255, 255, 255), center=True)
+    block(d, "Share it with someone who needs it today.", SANS(34, 500), y + 300, soft, center=True)
+    footer(d, tot, tot, theme)
+    ims.append(im)
+    out = []
+    for i, im in enumerate(ims):
+        p = os.path.join(out_dir, f"s{i + 1}.jpg")
+        im.save(p, "JPEG", quality=92)
+        out.append(p)
+    return out
+
+
 def pick_source(state):
     man = json.load(open(MAN))
     used = {x["file"] for x in state.get("posts", [])}
@@ -524,14 +608,14 @@ def main():
         n = 2 if PHOTO_SLIDES <= 2 else len(c["quotes"]) + 2
         paths = render_photo(c, pick_photos(state, n, rng), f"/tmp/carousel/{slug}")
     else:
-        clip = pick_source(state)
-        if not clip:
-            AC.log("carousel: no source left")
-            return 0
-        c = write(clip)
-        slug = re.sub(r"[^a-z0-9]+", "-", c["title"].lower()).strip("-")[:40] + time.strftime("-%m%d%H")
-        paths = render(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600)
-    caption = c["caption"].strip() + "\n\n" + CLUB + "\n\n🎬 Watch the full video free on Kevin’s YouTube → link in my bio ⬆️"
+        c = write_pain(rng)   # 9 Dec 2026: text carousels are "finding pain" + the book
+        clip = {"file": "pain:" + time.strftime("%Y%m%d%H")}
+        slug = "pain-" + re.sub(r"[^a-z0-9]+", "-", c["title"].lower()).strip("-")[:34] + time.strftime("-%m%d%H")
+        paths = render_pain(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600)
+    if photo:
+        caption = c["caption"].strip() + "\n\n" + CLUB + "\n\n🎬 Watch the full video free on Kevin’s YouTube → link in my bio ⬆️"
+    else:   # a sales post: say so (#ad), link in bio
+        caption = (c["caption"].strip() + "\n\n📖 " + BOOK + " by Kevin Trudeau → link in my bio ⬆️\n\n#ad")
     try:  # 20 Nov 2026: one line from the audiobook too
         sys.path.insert(0, os.path.join(ROOT, "engine"))
         from poster import with_book

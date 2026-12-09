@@ -32,7 +32,9 @@ CAP_MIN, CAP_MAX = 250, 1200
 MAX_TAGS = 5            # including #ad
 
 DIRECT = re.compile(r"^(how|why|what|when|where|which|the|a|an|one|two|three|four|"
-                    r"five|six|seven|eight|nine|ten)\b", re.I)
+                    r"five|six|seven|eight|nine|ten|"
+                    # 9 Dec 2026: big-promise hooks ("Manifest Anything", "Think Like A Billionaire")
+                    r"manifest|think|attract|build|master|unlock|get|use|learn|kevin'?s)\b", re.I)
 NUMBER = re.compile(r"[\d$%]")
 # BOLD-CLAIM HOOKS (28 Oct 2026, from TikTok analytics: "Mortgages Are a Scam (Do
 # This Instead)" and "What's Blocking Your Path to Wealth?" were our top videos).
@@ -51,7 +53,8 @@ KEYWORDS = re.compile(r"\b(money|rich|richer|wealth|wealthy|success|successful|m
                       r"credit|debt|income|business|boss|mind|mindset|brain|habits?|secrets?|"
                       r"love|relationships?|marriage|partner|health|healthy|energy|happy|happiness|"
                       r"freedom|power|confidence|goals?|fear|winners?|wish(es)?|nutrition|"
-                      r"mortgages?|paychecks?|banks?|taxes|savings?|retirement|invest(ing|ors?)?|loans?|broke)\b", re.I)
+                      r"mortgages?|paychecks?|banks?|taxes|savings?|retirement|invest(ing|ors?)?|loans?|broke|"
+                      r"manifest(ing|ation)?|anything|billionaires?|universe|rules?|subconscious|attract(ion)?|elite)\b", re.I)
 
 BANNED = [
     # income / results promises

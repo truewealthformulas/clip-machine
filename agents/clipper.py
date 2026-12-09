@@ -96,6 +96,14 @@ Follow the rulebook exactly. Above all:
     Explains". A "(Do This Instead)"-style payoff is good when the clip gives it.
   * ONLY what Kevin actually says in that clip - the hook may sharpen his words,
     never invent a claim, never promise the viewer money or income.
+- NEW HOOK STYLE (9 Dec 2026, owner approved; copied from the Kevin fan page whose
+  reels reach 284k-672k views): a BIG PROMISE in 2-6 words, often with a number or a
+  time, or a curiosity word (secret, rule, revealed). Shorter is better - one strong
+  idea the viewer wants. Examples: "Manifest Anything", "How To Think Like A
+  Billionaire", "Kevin's 3-Step Money Rule", "How The Mind Works In 60 Sec", "The
+  Secret Rule Of The Wealthy", "Attract Money In 4 Steps". Still ONLY what Kevin says
+  in the clip; never an income promise ("$100,000 a week, no work" is banned), never
+  fake urgency.
 - hooks: max 6 words (plus an optional short "(Do This Instead)"), max 2 lines,
   Title Case. A bold statement may start with any word; a question starts with
   How/Why/What/When. No full stop. Never a riddle. EVERY hook carries one high-interest word:

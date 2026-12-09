@@ -439,7 +439,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '2026101123515108E56C9B4E3C7FA9255B'}"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-10-11T19:46",
@@ -455,7 +455,10 @@
    "caption_at_post": "\"Live within your means\" is advice Kevin says isn't enough.\n\nYou have to live below your means.\n\nHe points to how his father's generation handled money. Housing was a small share of income, and cars weren't financed. They paid cash, and until they could, they went without.\n\nAn old habit, and Kevin says it's still a strong one.\n\nWhat's one expense you could trim to live below your means?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #mindset #kevintrudeau",
    "posted_at": "2026-10-11T19:51",
    "tiktok_file": "KT_CREDIT--02_belowmeans_33s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-08T22:49",
+   "tt_extra_slot": "fill 22:49",
+   "tt_note": "old"
   },
   {
    "file": "KT_CREDIT/02_chargevscredit_53s.mp4",

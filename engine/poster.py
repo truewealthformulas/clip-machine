@@ -560,6 +560,11 @@ def ig_clean(caption):
     if kws:
         first = f"{first.rstrip('.')} | Kevin Trudeau on {' & '.join(kws[:2])}"
     out = [first] + (["", question] if question else [])
+    # 9 Dec 2026, the owner: comment-to-DM like the big Kevin fan page. The ask
+    # sits in the caption with NO link; agents/ig_replies.py sends the link by DM.
+    kw = os.environ.get("IG_DM_KW", "BOOK").strip()
+    if kw:
+        out += ["", f"\U0001F4D6 Comment {kw} and I\u2019ll send you Kevin\u2019s free e-book"]
     return "\n".join(out + ([""," ".join(tags)] if tags else []))
 
 

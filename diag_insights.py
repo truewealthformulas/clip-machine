@@ -18,6 +18,16 @@ V = os.environ.get("IG_API_VERSION", "v21.0")
 ig = os.environ["IG_USER_ID"]
 tok = os.environ["IG_ACCESS_TOKEN"]
 
+# 9 Dec 2026: can this login send DMs (comment-keyword -> private reply)?
+# Prints only permission names and error text - never the token.
+pm = requests.get(f"https://graph.facebook.com/{V}/me/permissions", timeout=T,
+                  params={"access_token": tok}).json()
+print("permissions:", sorted(p["permission"] for p in pm.get("data", []) if p.get("status") == "granted")
+      or json.dumps(pm.get("error", pm))[:300])
+cv = requests.get(f"https://graph.facebook.com/{V}/{ig}/conversations", timeout=T,
+                  params={"platform": "instagram", "limit": 1, "access_token": tok}).json()
+print("can read DMs (conversations):", "yes" if "data" in cv else json.dumps(cv.get("error", cv))[:300], "\n")
+
 d = requests.get(f"https://graph.facebook.com/{V}/{ig}/media", timeout=T,
                  params={"fields": "id,media_product_type", "limit": 5,
                          "access_token": tok}).json()

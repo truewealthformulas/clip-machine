@@ -1,0 +1,61 @@
+# The AI reactor (9 Dec 2026, the owner: "the other guy moves, looks real" - like
+# the big Kevin fan page). FREE route: LivePortrait (open source, CPU on the
+# GitHub runner) animates our fictional man's photo with the head motion and
+# blinks of a driving video - no lips, he listens. Test renders go to the media
+# release as REACTORTEST--*.mp4. Photos: factory/reactor/*.jpg|png.
+name: reactor
+on:
+  workflow_dispatch:
+    inputs:
+      seconds:
+        description: "Length of each test clip (s)"
+        default: "8"
+permissions:
+  contents: write
+jobs:
+  animate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.10" }
+      - name: Install LivePortrait (CPU)
+        run: |
+          git clone -q --depth 1 https://github.com/KwaiVGI/LivePortrait lp
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          grep -v -i "gradio" lp/requirements_base.txt > /tmp/req.txt
+          pip install -q -r /tmp/req.txt onnxruntime "huggingface_hub[cli]"
+          huggingface-cli download KlingTeam/LivePortrait --local-dir lp/pretrained_weights --exclude "*.git*" "README.md" "docs"
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - name: Driving videos (listening motion)
+        run: |
+          S=${{ inputs.seconds }}
+          mkdir -p /tmp/drv
+          ffmpeg -loglevel error -y -i lp/assets/examples/driving/d6.mp4 -t $S -an /tmp/drv/d6.mp4
+          ffmpeg -loglevel error -y -i lp/assets/examples/driving/d0.mp4 -t $S -an /tmp/drv/d0.mp4
+          curl -sSLf -o /tmp/k.mp4 https://github.com/truewealthformulas/clip-machine/releases/download/media/KT_CREDIT--02_belowmeans_33s__tt.mp4
+          ffmpeg -loglevel error -y -ss 4 -i /tmp/k.mp4 -t $S -an -vf "crop=900:900:90:250,scale=512:512" /tmp/drv/kevin.mp4
+      - name: Animate
+        run: |
+          mkdir -p out
+          cd lp
+          for s in ../factory/reactor/*.jpg ../factory/reactor/*.jpeg ../factory/reactor/*.png; do
+            [ -f "$s" ] || continue
+            for d in d6 kevin; do
+              region=all; [ "$d" = kevin ] && region=pose
+              timeout 3000 python inference.py -s "$s" -d /tmp/drv/$d.mp4 -o ../out/ --flag_force_cpu \
+                --animation_region $region --flag_crop_driving_video || echo "FAILED $s $d"
+            done
+          done
+          ls -la ../out || true
+      - name: Upload test clips
+        if: always()
+        run: |
+          for f in out/*.mp4; do
+            case "$f" in *concat*) continue;; esac
+            n="REACTORTEST--$(basename "$f" | tr ' ' '_')"
+            cp "$f" "/tmp/$n" && gh release upload media "/tmp/$n" -R "$GITHUB_REPOSITORY" --clobber && echo "uploaded $n"
+          done

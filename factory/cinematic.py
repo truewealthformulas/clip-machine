@@ -1045,6 +1045,71 @@ def yt_t5(raw, hook, dst):
     shutil.rmtree(tmp, ignore_errors=True)
 
 
+IG_EMOJI = [(r"money|rich|wealth|millionaire|billionaire|debt|credit|bank|income|tax|broke|paycheck", "money"),
+            (r"mind|think|brain|subconscious|manifest|habit|focus", "brain"),
+            (r"love|relationship|marriage|partner|heart", "heart"),
+            (r"fear|fire|stop|never|truth|lie|scam|control", "fire"),
+            (r"king|elite|power|boss|leader", "crown")]
+
+
+TWEMOJI = {"star": "2b50", "money": "1f4b0", "brain": "1f9e0", "heart": "2764", "fire": "1f525", "crown": "1f451"}
+
+
+def _emoji(key, size=84):
+    """The emoji as a picture (the runner has no colour-emoji font): Twemoji, cached."""
+    from PIL import Image as PI
+    path = os.path.join(tempfile.gettempdir(), f"twemoji_{key}.png")
+    if not os.path.exists(path):
+        url = f"https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/{TWEMOJI.get(key, '2b50')}.png"
+        subprocess.run(["curl", "-sSLf", "-o", path, url], check=False, timeout=30)
+    try:
+        return PI.open(path).convert("RGBA").resize((size, size), PI.LANCZOS)
+    except Exception:
+        return PI.new("RGBA", (1, 1), (0, 0, 0, 0))     # no emoji rather than no video
+
+
+def _ig_headline_png(hook, out, top=290):
+    """9 Dec 2026, the owner: the title "the same way as them" (the big Kevin fan
+    page): a WHITE box with BLACK bold letters and an emoji at the end, near the top."""
+    from PIL import Image as PI, ImageDraw as PD
+    title = " ".join(h.strip() for h in (hook if isinstance(hook, list) else [hook]) if h and h.strip())
+    W_, H_ = 1080, 1920
+    f = R._t5_font(R.T5_SANS, 82, 800)
+    d0 = PD.Draw(PI.new("RGB", (1, 1)))
+    lines, cur = [], ""
+    for w in title.split():
+        t = (cur + " " + w).strip()
+        if d0.textlength(t, font=f) > 880 and cur:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = t
+    lines.append(cur)
+    if len(lines) > 2:                                       # keep it to two lines
+        f = R._t5_font(R.T5_SANS, 64, 800)
+        lines = [" ".join(title.split()[:len(title.split()) // 2]), " ".join(title.split()[len(title.split()) // 2:])]
+    key = next((n for pat, n in IG_EMOJI if re.search(pat, title, re.I)), "star")
+    emo = _emoji(key)
+    lh, pad_x, pad_y, gap = 100, 18, 14, 14
+    widths = [d0.textlength(l, font=f) for l in lines]
+    widths[-1] += gap + emo.width
+    bw = int(max(widths)) + 2 * pad_x
+    bh = lh * len(lines) + 2 * pad_y
+    im = PI.new("RGBA", (W_, H_), (0, 0, 0, 0))
+    d = PD.Draw(im)
+    x0 = (W_ - bw) // 2
+    d.rectangle((x0, top, x0 + bw, top + bh), fill=(255, 255, 255, 255))
+    y = top + pad_y
+    for i, l in enumerate(lines):
+        lw = widths[i]
+        x = (W_ - lw) / 2
+        d.text((x, y + 2), l, font=f, fill=(0, 0, 0, 255))
+        if i == len(lines) - 1:
+            im.alpha_composite(emo, (int(x + d.textlength(l, font=f) + gap), int(y + (lh - emo.height) / 2)))
+        y += lh
+    im.save(out)
+
+
 def ig_wrap(tt, hook, dst, card_secs=2.5):
     """9 Dec 2026, the owner (copying the big Kevin fan page): the Instagram reel
     is the TikTok cut (full screen - Instagram did not flag it as unoriginal) with
@@ -1052,7 +1117,7 @@ def ig_wrap(tt, hook, dst, card_secs=2.5):
     card "Comment BOOK and I'll send it to you free" (the DM robot does the rest)."""
     tmp = tempfile.mkdtemp()
     hp, fr, cta = (os.path.join(tmp, n) for n in ("head.png", "f.png", "cta.png"))
-    R._t5k_headline_png(hook, hp)
+    _ig_headline_png(hook, hp)
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", "3", "-i", tt, "-frames:v", "1",
                     "-vf", "scale=1080:1920", fr], check=True)
     R.t5_cta_png(fr, cta, kind="comment")
@@ -1062,7 +1127,7 @@ def ig_wrap(tt, hook, dst, card_secs=2.5):
                     "-f", "lavfi", "-t", str(card_secs), "-i", "anullsrc=r=48000:cl=stereo",
                     "-filter_complex",
                     "[0:v]scale=1080:1920,setsar=1,fps=30[v0];"
-                    "[v0][1:v]overlay=0:-110:shortest=1:enable='gte(t,2.2)',format=yuv420p[body];"
+                    "[v0][1:v]overlay=0:0:shortest=1:enable='gte(t,2.2)',format=yuv420p[body];"
                     "[2:v]scale=1080:1920,setsar=1,fps=30,format=yuv420p,fade=t=in:st=0:d=0.3[c];"
                     "[0:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo[ab];"
                     "[3:a]aformat=sample_fmts=fltp:channel_layouts=stereo[ac];"

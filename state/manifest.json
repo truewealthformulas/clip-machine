@@ -11179,7 +11179,10 @@
    "bytes": 15980608,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-11T08:57",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   },
   {
    "file": "KT_SPIRITUALITY/01_milkmaids_39s.mp4",
@@ -11187,7 +11190,10 @@
    "bytes": 12296897,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-10T07:51",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   },
   {
    "file": "KT_SPIRITUALITY/02_loveuseit_38s.mp4",
@@ -11195,7 +11201,10 @@
    "bytes": 13233273,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-09T20:24",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   }
  ],
  "replan_v": 3

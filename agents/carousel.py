@@ -405,10 +405,10 @@ def write_pain(rng):
               "claims, no 'this book will fix'. You only name the feeling honestly. Return JSON only.")
     pains = "\n".join(f"- {k}: {q}" for k, q in PAINS)
     user = ("Write a 'finding the pain' carousel. Cover: kicker (2-3 words, e.g. 'BE HONEST'), title "
-            "(a short question, max 7 words, that stops the scroll), subtitle (max 14 words). Then one slide "
-            "per pain below, in this order: 'q' = the question (you may reword it slightly, max 9 words) and "
-            "'body' = 2 short sentences (max 30 words) describing how that struggle feels day to day, so the "
-            "reader thinks 'that's me' - no advice, no promise.\n" + pains + "\n"
+            "(a short question, max 6 words, that stops the scroll), subtitle (max 7 words). Then one slide "
+            "per pain below, in this order: 'q' = the question (you may reword it slightly, max 8 words) and "
+            "'body' = ONE punchy line (max 8 words) that names how it feels, so the reader thinks "
+            "'that's me' - no advice, no promise.\n" + pains + "\n"
             "Then caption: 3-4 sentences, opens with a question, names the feelings, says Kevin Trudeau "
             "wrote '" + BOOK + "' about how he thinks about getting what you want in life (no promises), "
             "asks readers to comment which question hit home, then 4 relevant hashtags.\n"
@@ -422,45 +422,85 @@ def write_pain(rng):
 PAIN_THEME = ((10, 20, 46), (234, 192, 96), (198, 210, 232))   # 9 Dec: owner chose navy + gold
 
 
-def render_pain(c, out_dir, seed):
-    theme = PAIN_THEME
-    bg, acc, soft = theme
+def _navy(im, y0, y1, a1=245):
+    """Fade the photo into navy from y0 down to y1 (and stay navy below)."""
+    sh = Image.new("L", (1, H), 0)
+    for y in range(H):
+        sh.putpixel((0, y), 0 if y < y0 else int(a1 * min(1.0, (y - y0) / max(1, y1 - y0))))
+    blk = Image.new("RGB", (W, H), PAIN_THEME[0])
+    return Image.composite(blk, im, sh.resize((W, H)))
+
+
+def _photo_bg(path, dim=0.0):
+    im = _cover_crop(Image.open(path).convert("RGB"), W, H)
+    if dim:
+        im = Image.blend(im, Image.new("RGB", (W, H), PAIN_THEME[0]), dim)
+    return im
+
+
+def _foot(d, n, tot):
+    acc, soft = PAIN_THEME[1], PAIN_THEME[2]
+    d.text((80, 1262), HANDLE, font=SANS(28, 600), fill=soft)
+    s = f"{n}/{tot}" if n < tot else ""
+    if n == 1:
+        s = "Swipe  →"
+    if s:
+        f = SANS(30, 700)
+        d.text((W - 80 - d.textlength(s, font=f), 1260), s, font=f, fill=acc)
+
+
+def render_pain(c, out_dir, seed, photos=None):
+    """9 Dec 2026: fewer words, a photo on every slide (GIN events), navy + gold."""
+    bg, acc, soft = PAIN_THEME
     pains = c["pains"][:5]
     tot = len(pains) + 2
+    photos = list(photos or [])
+    while len(photos) < tot:
+        photos.append(photos[len(photos) % max(1, len(photos))] if photos else None)
     os.makedirs(out_dir, exist_ok=True)
     ims = []
-    im, d = canvas(theme, seed)
-    d.text((100, 300), "  ".join(c["kicker"].upper()), font=SANS(28, 700), fill=soft)
-    d.line((100, 360, 300, 360), fill=acc, width=4)
-    f = fit(d, c["title"], SER, 150, 880, 3)
-    y = block(d, c["title"], f, 400, acc, gap=1.08, x=92)
-    block(d, c["subtitle"], SANS(42, 500), y + 50, (240, 240, 240))
-    d.text((W - 100 - d.textlength("Swipe  →", font=SANS(34, 700)), 1230), "Swipe  →", font=SANS(34, 700), fill=acc)
-    d.text((100, 1230), HANDLE, font=SANS(30, 600), fill=soft)
+
+    def base(i, y0=520, y1=900, dim=0.0):
+        if photos[i]:
+            im = _navy(_photo_bg(photos[i], dim), y0, y1)
+        else:
+            im, _ = canvas(PAIN_THEME, seed + i)
+        return im, ImageDraw.Draw(im)
+
+    # cover
+    im, d = base(0, 430, 820)
+    d.text((80, 760), "  ".join(c["kicker"].upper()), font=SANS(30, 800), fill=acc)
+    f = fit(d, c["title"], SER, 140, 920, 3)
+    y = block(d, c["title"], f, 820, (255, 255, 255), width=920, gap=1.05, x=78)
+    if c.get("subtitle"):
+        block(d, c["subtitle"], SANS(40, 600), y + 26, soft, width=920, x=80)
+    _foot(d, 1, tot)
     ims.append(im)
+    # one pain per slide: a big question, one short line
     for i, p in enumerate(pains):
-        im, d = canvas(theme, seed + i + 1)
-        d.text((90, 170), "?", font=SER(300), fill=acc)
-        d.line((100, 560, 260, 560), fill=acc, width=4)
-        fh = fit(d, p["q"], SER, 104, 880, 4)
-        y = block(d, p["q"], fh, 600, (245, 245, 245), gap=1.12)
-        block(d, p["body"], SANS(42, 500), y + 40, soft, gap=1.4)
-        footer(d, i + 2, tot, theme)
+        im, d = base(i + 1, 560, 900)
+        fq = fit(d, p["q"], SER, 120, 920, 3)
+        y = block(d, p["q"], fq, 860, acc, width=920, gap=1.06, x=78)
+        if p.get("body"):
+            block(d, p["body"], SANS(42, 600), y + 24, (245, 245, 245), width=920, x=80)
+        _foot(d, i + 2, tot)
         ims.append(im)
-    # the book
-    im, d = canvas(theme, seed + 10)
-    t = "  ".join("IF ANY OF THESE IS YOU")
-    d.text(((W - d.textlength(t, font=SANS(30, 700))) / 2, 300), t, font=SANS(30, 700), fill=soft)
-    d.line((W / 2 - 120, 360, W / 2 + 120, 360), fill=acc, width=4)
-    y = 410
+    # the book: the sell
+    im, d = base(tot - 1, 160, 640, dim=0.25)
+    t = "  ".join("THE ANSWER STARTS HERE")
+    d.text(((W - d.textlength(t, font=SANS(30, 800))) / 2, 560), t, font=SANS(30, 800), fill=soft)
+    y = 620
     for line in ["Your Wish Is", "Your Command"]:
-        fl = SER(118)
+        fl = SER(124)
         d.text(((W - d.textlength(line, font=fl)) / 2, y), line, font=fl, fill=acc)
         y += 150
-    block(d, "The book by Kevin Trudeau", SANS(42, 600), y + 30, (240, 240, 240), center=True)
-    block(d, "Get the book → link in my bio", BLACK(54), y + 170, (255, 255, 255), center=True)
-    block(d, "Share it with someone who needs it today.", SANS(34, 500), y + 300, soft, center=True)
-    footer(d, tot, tot, theme)
+    block(d, "The book by Kevin Trudeau", SANS(40, 600), y + 10, (255, 255, 255), center=True)
+    bw, bh, by = 640, 118, y + 110
+    d.rounded_rectangle(((W - bw) / 2, by, (W + bw) / 2, by + bh), radius=59, fill=acc)
+    bt, bf = "GET THE BOOK", BLACK(52)
+    d.text(((W - d.textlength(bt, font=bf)) / 2, by + 30), bt, font=bf, fill=bg)
+    block(d, "Tap the link in my bio", SANS(38, 700), by + bh + 34, (255, 255, 255), center=True)
+    _foot(d, tot, tot)
     ims.append(im)
     out = []
     for i, im in enumerate(ims):
@@ -468,7 +508,6 @@ def render_pain(c, out_dir, seed):
         im.save(p, "JPEG", quality=92)
         out.append(p)
     return out
-
 
 def pick_source(state):
     man = json.load(open(MAN))
@@ -614,7 +653,8 @@ def main():
         c = write_pain(rng)   # 9 Dec 2026: text carousels are "finding pain" + the book
         clip = {"file": "pain:" + time.strftime("%Y%m%d%H")}
         slug = "pain-" + re.sub(r"[^a-z0-9]+", "-", c["title"].lower()).strip("-")[:34] + time.strftime("-%m%d%H")
-        paths = render_pain(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600)
+        pics = pick_photos(state, len(c["pains"][:5]) + 2, rng) if os.path.isdir(GIN) else None
+        paths = render_pain(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600, pics)
     if photo:
         caption = c["caption"].strip() + "\n\n" + CLUB + "\n\n🎬 Watch the full video free on Kevin’s YouTube → link in my bio ⬆️"
     else:   # a sales post: say so (#ad), link in bio

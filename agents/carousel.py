@@ -419,8 +419,11 @@ def write_pain(rng):
     return c
 
 
+PAIN_THEME = ((10, 20, 46), (234, 192, 96), (198, 210, 232))   # 9 Dec: owner chose navy + gold
+
+
 def render_pain(c, out_dir, seed):
-    theme = THEMES[seed % len(THEMES)]
+    theme = PAIN_THEME
     bg, acc, soft = theme
     pains = c["pains"][:5]
     tot = len(pains) + 2

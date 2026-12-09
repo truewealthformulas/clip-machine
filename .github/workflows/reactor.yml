@@ -27,8 +27,9 @@ jobs:
           git clone -q --depth 1 https://github.com/KwaiVGI/LivePortrait lp
           pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
           grep -v -i "gradio" lp/requirements_base.txt > /tmp/req.txt
-          pip install -q -r /tmp/req.txt onnxruntime "huggingface_hub[cli]"
-          huggingface-cli download KlingTeam/LivePortrait --local-dir lp/pretrained_weights --exclude "*.git*" "README.md" "docs"
+          pip install -q -r /tmp/req.txt onnxruntime "huggingface_hub<1.0"
+          python -c "from huggingface_hub import snapshot_download as d; d('KlingTeam/LivePortrait', local_dir='lp/pretrained_weights', ignore_patterns=['*.git*','README.md','docs/*'])"
+          ls -R lp/pretrained_weights | head -40
           which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
       - name: Driving videos (listening motion)
         run: |

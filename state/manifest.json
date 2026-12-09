@@ -470,7 +470,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202610131657567C0A5C98DF53DF87BBCD'}"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-10-13T12:40",
@@ -486,7 +486,10 @@
    "caption_at_post": "Charge card or credit card? One small difference changes everything.\n\nWith a charge card, the money had to already be in your bank. Sometimes the company even checked with your bank first.\n\nWith a credit card, you can spend money you don't have. Kevin explains that one was a convenience; the other lets you spend beyond what you hold.\n\nA simple distinction worth keeping in mind.\n\nWhen you use a card, do you check your account balance first?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #credit #money #kevintrudeau",
    "posted_at": "2026-10-13T12:57",
    "tiktok_file": "KT_CREDIT--02_chargevscredit_53s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-09T08:59",
+   "tt_extra_slot": "fill 08:59",
+   "tt_note": "old"
   },
   {
    "file": "KT_CREDIT/02_zerobalances_54s.mp4",

@@ -10839,8 +10839,14 @@
    "file": "KT_WORDS8/01_wordscreateforce_74s.mp4",
    "caption": "You hear how winners talk. Do you ever hear how losers talk?\n\nKevin Trudeau says your words are awesomely powerful. What you say is what you get, because the tongue is a creative force.\n\nHe tells you to watch how wealthy people and champions speak. Then listen to people who lose all the time. Notice the phrases they use, the pacing and the volume. Is the voice flat, or does it rise and fall?\n\nHis point is that you copy the speech patterns you listen to, often without noticing.\n\nWho do you listen to most, and how do they talk?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "bytes": 16630511,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-09T07:15",
    "cta_keyword": "GOALS",
@@ -10855,7 +10861,16 @@
    "cine_cover": 19,
    "tiktok_file": "KT_WORDS8--01_wordscreateforce_74s__tt.mp4",
    "cine_v": 19,
-   "yt_file": "KT_WORDS8--01_wordscreateforce_74s__yt.mp4"
+   "yt_file": "KT_WORDS8--01_wordscreateforce_74s__yt.mp4",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4232309377060014/",
+    "instagram": "https://www.instagram.com/reel/Dgukc1HTeqX/",
+    "youtube": "https://youtube.com/shorts/nDnim-atAk0"
+   },
+   "caption_at_post": "You hear how winners talk. Do you ever hear how losers talk?\n\nKevin Trudeau says your words are awesomely powerful. What you say is what you get, because the tongue is a creative force.\n\nHe tells you to watch how wealthy people and champions speak. Then listen to people who lose all the time. Notice the phrases they use, the pacing and the volume. Is the voice flat, or does it rise and fall?\n\nHis point is that you copy the speech patterns you listen to, often without noticing.\n\nWho do you listen to most, and how do they talk?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
+   "posted_at": "2026-12-09T07:25",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/157"
   },
   {
    "file": "KT_MANIFESTING28/01_liberacebroke_36s.mp4",

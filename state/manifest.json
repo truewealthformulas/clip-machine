@@ -11103,12 +11103,27 @@
    "file": "KT_MANIFESTING30/01_actionattitude_33s.mp4",
    "caption": "Thinking about what you want is not the same as getting it.\n\nKevin Trudeau explains why thinking and action have to work together. When you think about what you want, you feel motivated and inspired to take action, and you love what you are doing.\n\nAction with the right attitude creates results. Action with the wrong attitude creates none. He says the action follows once your thinking is right.\n\nWhere in your life have you worked hard with the wrong attitude?\n\n#ad #success #mindset #kevintrudeau",
    "bytes": 8845236,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-09T13:07",
    "cta_keyword": "GOALS",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1203922791970712/",
+    "instagram": "https://www.instagram.com/reel/DgvMHnmzGKj/",
+    "youtube": "https://youtube.com/shorts/8raZNEAZtuw"
+   },
+   "caption_at_post": "Thinking about what you want is not the same as getting it.\n\nKevin Trudeau explains why thinking and action have to work together. When you think about what you want, you feel motivated and inspired to take action, and you love what you are doing.\n\nAction with the right attitude creates results. Action with the wrong attitude creates none. He says the action follows once your thinking is right.\n\nWhere in your life have you worked hard with the wrong attitude?\n\n#ad #success #mindset #kevintrudeau",
+   "posted_at": "2026-12-09T13:11",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/158"
   },
   {
    "file": "KT_MANIFESTING30/02_liberacebelief_47s.mp4",

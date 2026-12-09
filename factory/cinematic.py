@@ -46,7 +46,8 @@ LANG = os.environ.get("CINE_LANG", "en").strip().lower() or "en"
 # stock video, no key, licensed for use in videos. factory/assets/broll/videos.txt
 # lists hand-picked clips per theme; Pexels (if a key ever exists) is tried first.
 MIXKIT_LIST = os.path.join(HERE, "assets", "broll", "videos.txt")
-CINE_V = 19   # 19: YouTube copy in the T5 look (blurred fill, headline opening, end card).
+CINE_V = 20   # 20: Instagram copy (TikTok cut + headline on top + "Comment BOOK" end card).
+# 19 was: 19: YouTube copy in the T5 look (blurred fill, headline opening, end card).
 CINE_V_18 = 18     # 18: YouTube copy in the editorial look (the formula of the best Shorts).
 CINE_V_17 = 17     # 17: redo - the short cuts of 26 Nov-1 Dec were refused (release full at 1,000 files).
 CINE_V_16 = 16     # 16: TikTok back to 22-40 s, standalone opening.
@@ -1044,6 +1045,33 @@ def yt_t5(raw, hook, dst):
     shutil.rmtree(tmp, ignore_errors=True)
 
 
+def ig_wrap(tt, hook, dst, card_secs=2.5):
+    """9 Dec 2026, the owner (copying the big Kevin fan page): the Instagram reel
+    is the TikTok cut (full screen - Instagram did not flag it as unoriginal) with
+    the hook kept on top for the whole clip after the opening hook, and an end
+    card "Comment BOOK and I'll send it to you free" (the DM robot does the rest)."""
+    tmp = tempfile.mkdtemp()
+    hp, fr, cta = (os.path.join(tmp, n) for n in ("head.png", "f.png", "cta.png"))
+    R._t5k_headline_png(hook, hp)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", "3", "-i", tt, "-frames:v", "1",
+                    "-vf", "scale=1080:1920", fr], check=True)
+    R.t5_cta_png(fr, cta, kind="comment")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tt,
+                    "-loop", "1", "-framerate", "30", "-i", hp,
+                    "-loop", "1", "-framerate", "30", "-t", str(card_secs), "-i", cta,
+                    "-f", "lavfi", "-t", str(card_secs), "-i", "anullsrc=r=48000:cl=stereo",
+                    "-filter_complex",
+                    "[0:v]scale=1080:1920,setsar=1,fps=30[v0];"
+                    "[v0][1:v]overlay=0:-110:shortest=1:enable='gte(t,2.2)',format=yuv420p[body];"
+                    "[2:v]scale=1080:1920,setsar=1,fps=30,format=yuv420p,fade=t=in:st=0:d=0.3[c];"
+                    "[0:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo[ab];"
+                    "[3:a]aformat=sample_fmts=fltp:channel_layouts=stereo[ac];"
+                    "[body][ab][c][ac]concat=n=2:v=1:a=1[v][a]",
+                    "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", dst], check=True)
+    shutil.rmtree(tmp, ignore_errors=True)
+
+
 def cmd_one(f):
     os.makedirs(OUT, exist_ok=True)
     sys.path.insert(0, K)
@@ -1113,6 +1141,12 @@ def cmd_one(f):
             else:
                 render_tiktok(src, t_in, t_out, hook, phrases, segs, os.path.join(OUT, "CINETT__" + asset), clip["slug"])
             print(f"  tiktok copy: {os.environ.get('CINE_TT', 'full')}", flush=True)
+            if os.environ.get("CINE_IG", "1") == "1":
+                try:
+                    ig_wrap(os.path.join(OUT, "CINETT__" + asset), hook, os.path.join(OUT, "CINEIG__" + asset))
+                    print("  instagram copy: tiktok cut + headline + comment card", flush=True)
+                except Exception as e:
+                    print(f"  instagram copy failed ({type(e).__name__}: {e})", flush=True)
         except Exception as e:
             print(f"  tiktok copy failed ({type(e).__name__}: {e})", flush=True)
         finally:
@@ -1207,6 +1241,14 @@ def cmd_commit(d):
             if subprocess.run(["gh", "release", "upload", "media", tup, "-R", REPO, "--clobber"]).returncode == 0:
                 c["tiktok_file"] = tname
             os.remove(tup)
+        ig = os.path.join(os.path.dirname(p), "CINEIG__" + asset)
+        if os.path.exists(ig):
+            iname = asset.replace(".mp4", "__ig.mp4")
+            iup = os.path.join("/tmp", iname)
+            shutil.copy(ig, iup)
+            if subprocess.run(["gh", "release", "upload", "media", iup, "-R", REPO, "--clobber"]).returncode == 0:
+                c["ig_file"] = iname
+            os.remove(iup)
         yt = os.path.join(os.path.dirname(p), "CINEYT__" + asset)
         if os.path.exists(yt):
             yname = asset.replace(".mp4", "__yt.mp4")

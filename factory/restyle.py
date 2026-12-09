@@ -864,6 +864,17 @@ def t5_cta_png(photo, out, kind=None):
         ct("CHARLAS COMPLETAS DE KEVIN (EN INGL\u00c9S)", _t5_font(T5_SANS, 36, 700), 1060, (225, 225, 225))
         ct("Toca el enlace en mi perfil", _t5_font(T5_SANS, 52, 800), 1250, WHITE)
         ct("para verlo ahora  \u2192", _t5_font(T5_SANS, 52, 800), 1325, WHITE)
+    elif kind == "comment":
+        # 9 Dec 2026, the owner: the Instagram reels end like the big Kevin fan
+        # page - "Comment <word>" - and agents/ig_replies.py sends the e-book by DM.
+        kw = os.environ.get("IG_DM_KW", "BOOK").strip().upper() or "BOOK"
+        ct("W A N T   K E V I N ' S   B O O K ?", _t5_font(T5_SANS, 38, 700), 600, WHITE)
+        d.line((W / 2 - 120, 680, W / 2 + 120, 680), fill=T5_GOLD, width=3)
+        ct("Comment", it, 730, T5_GOLD)
+        ct(kw, _t5_font(T5_SERIF, 150, 700), 870, T5_GOLD)
+        ct("AND I'LL SEND IT TO YOU FREE", _t5_font(T5_SANS, 40, 700), 1080, (225, 225, 225))
+        ct("Your Wish Is Your Command", _t5_font(T5_SANS, 54, 800), 1250, WHITE)
+        ct("by Kevin Trudeau", _t5_font(T5_SANS, 46, 600), 1325, WHITE)
     elif kind == "gin":
         it = _t5_font(T5_SERIF, 112, 700)
         ct("J O I N   T H E   C L U B", _t5_font(T5_SANS, 44, 700), 600, WHITE)

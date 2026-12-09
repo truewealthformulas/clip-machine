@@ -312,7 +312,7 @@ def plan(man):
         # or days later. Instagram treats them as repeats. So a recording gets
         # at most one post a day and then rests SOURCE_REST_DAYS before its next.
         PER_SOURCE_PER_DAY = int(os.environ.get("KT_PER_SOURCE_DAY", "1"))
-        SOURCE_REST_DAYS = int(os.environ.get("KT_SOURCE_REST_DAYS", "3"))
+        SOURCE_REST_DAYS = int(os.environ.get("KT_SOURCE_REST_DAYS", "1"))   # 9 Dec: owner chose 1 day (was 3)
         last_src = [None]          # source of the post placed immediately before
         used = {}
         src_days = {}              # recording -> dates it posted or is booked

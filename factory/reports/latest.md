@@ -1,7 +1,7 @@
 ## adversity_v6h8ik7_p10: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:07
+## 2026-12-09 17:36
 adversity_v6h8ik7_p10__s0 (KT_ADVERSITY31): 1 of 1 passed pre-render gates
 
 RENDER adversity_v6h8ik7_p10__s0
@@ -11,7 +11,7 @@ RENDER adversity_v6h8ik7_p10__s0
 ## adversity_v6j5tha_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:02
+## 2026-12-09 17:35
 adversity_v6j5tha_p3__s0 (KT_ADVERSITY12): 1 of 1 passed pre-render gates
 
 RENDER adversity_v6j5tha_p3__s0
@@ -21,16 +21,26 @@ RENDER adversity_v6j5tha_p3__s0
 ## adversity_v6j5tha_p8: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:01
+## 2026-12-09 17:32
   drop KT_ADVERSITY27/hugeoverhead: ending - cuts mid-sentence
 adversity_v6j5tha_p8__s0 (KT_ADVERSITY27): 0 of 1 passed pre-render gates
 nothing to build
 
 
+## business_v700gbc_p7: 0 of 1 clip(s) passed every gate
+
+
+## 2026-12-09 17:33
+business_v700gbc_p7__s0 (KT_BUSINESS8): 1 of 1 passed pre-render gates
+
+RENDER business_v700gbc_p7__s0
+  FAIL 01_dressedupwealth_37s.mp4: [????] 01_dressedupwealth_37s.mp4                             only 2 pause-anchored captions - too few to judge
+
+
 ## control_v70lzte: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:03
+## 2026-12-09 17:36
 control_v70lzte__s0 (KT_CONTROL): 1 of 1 passed pre-render gates
 
 RENDER control_v70lzte__s0
@@ -40,7 +50,7 @@ RENDER control_v70lzte__s0
 ## debt_v79sijs_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:07
+## 2026-12-09 18:05
 debt_v79sijs_p2__s0 (KT_DEBT2): 1 of 1 passed pre-render gates
 
 RENDER debt_v79sijs_p2__s0
@@ -50,7 +60,7 @@ RENDER debt_v79sijs_p2__s0
 ## debt_v79sijs_p5: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-09 14:08
+## 2026-12-09 17:40
   drop KT_DEBT5/underfive: hook - 1064px wide at 44px - over the 780px safe zone, will be cut off on a phone
   drop KT_DEBT5/zerobalance: hook - 788px wide at 44px - over the 780px safe zone, will be cut off on a phone
 debt_v79sijs_p5__s0 (KT_DEBT5): 0 of 2 passed pre-render gates
@@ -60,27 +70,15 @@ nothing to build
 ## debt_v79sijs_p6: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:05
+## 2026-12-09 17:34
 debt_v79sijs_p6__s0 (KT_DEBT6): 0 of 0 passed pre-render gates
 nothing to build
-
-
-## debt_v79sijs_p7: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-09 14:02
-debt_v79sijs_p7__s0 (KT_DEBT7): 1 of 1 passed pre-render gates
-
-RENDER debt_v79sijs_p7__s0
-  PASS 01_financialslave_45s.mp4  01_financialslave_45s.mp4                              10 captions vs the sound  median +0
-       FIRST 5s : There's something that's happening in your life financially that you are unaware of. | LAST  8s : It is all type of debt, whether it is student loans, car loans, mortgages, but specifically
-TEST MODE - passing clips NOT uploaded or queued: KT_DEBT7
 
 
 ## fasting_v6uxtgp: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:04
+## 2026-12-09 17:34
 fasting_v6uxtgp__s0 (KT_FASTING): 1 of 1 passed pre-render gates
 
 RENDER fasting_v6uxtgp__s0
@@ -90,7 +88,7 @@ RENDER fasting_v6uxtgp__s0
 ## fear_v72iprm: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:02
+## 2026-12-09 17:37
 fear_v72iprm__s0 (KT_FEAR): 1 of 1 passed pre-render gates
 
 RENDER fear_v72iprm__s0
@@ -100,7 +98,7 @@ RENDER fear_v72iprm__s0
 ## goals_v7gisy0_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:08
+## 2026-12-09 17:39
   drop KT_GOALS3/rubberband: ending - cuts mid-sentence
 goals_v7gisy0_p3__s0 (KT_GOALS3): 0 of 1 passed pre-render gates
 nothing to build
@@ -109,7 +107,7 @@ nothing to build
 ## happiness_v6pdgp9: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:10
+## 2026-12-09 17:43
 happiness_v6pdgp9__s0 (KT_HAPPINESS): 1 of 1 passed pre-render gates
 
 RENDER happiness_v6pdgp9__s0
@@ -119,7 +117,7 @@ RENDER happiness_v6pdgp9__s0
 ## happiness_v6pdgp9_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:10
+## 2026-12-09 17:42
 happiness_v6pdgp9_p2__s0 (KT_HAPPINESS2): 1 of 1 passed pre-render gates
 
 RENDER happiness_v6pdgp9_p2__s0
@@ -129,7 +127,7 @@ RENDER happiness_v6pdgp9_p2__s0
 ## happiness_v6pdgp9_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:10
+## 2026-12-09 17:42
 happiness_v6pdgp9_p3__s0 (KT_HAPPINESS3): 1 of 1 passed pre-render gates
 
 RENDER happiness_v6pdgp9_p3__s0
@@ -139,7 +137,7 @@ RENDER happiness_v6pdgp9_p3__s0
 ## karma_v6wjkyq_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:09
+## 2026-12-09 17:42
 karma_v6wjkyq_p2__s0 (KT_KARMA2): 1 of 1 passed pre-render gates
 
 RENDER karma_v6wjkyq_p2__s0
@@ -149,7 +147,7 @@ RENDER karma_v6wjkyq_p2__s0
 ## kroc_v6qunfi: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:10
+## 2026-12-09 18:12
   drop KT_KROC/colonelsanders: hook - 970px wide at 44px - over the 780px safe zone, will be cut off on a phone
 kroc_v6qunfi__s0 (KT_KROC): 0 of 1 passed pre-render gates
 nothing to build
@@ -158,7 +156,7 @@ nothing to build
 ## lettinggo_v6qi7zy: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:14
+## 2026-12-09 17:45
 lettinggo_v6qi7zy__s0 (KT_LETTINGGO): 1 of 1 passed pre-render gates
 
 RENDER lettinggo_v6qi7zy__s0
@@ -168,7 +166,7 @@ RENDER lettinggo_v6qi7zy__s0
 ## luck_v6mpcxl_p8: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:13
+## 2026-12-09 17:50
 luck_v6mpcxl_p8__s0 (KT_LUCK11): 1 of 1 passed pre-render gates
 
 RENDER luck_v6mpcxl_p8__s0
@@ -178,7 +176,7 @@ RENDER luck_v6mpcxl_p8__s0
 ## luck_v768cno: 0 of 3 clip(s) passed every gate
 
 
-## 2026-12-09 14:16
+## 2026-12-09 17:51
 luck_v768cno__s1 (KT_LUCK): 1 of 1 passed pre-render gates
 
 RENDER luck_v768cno__s1
@@ -186,7 +184,7 @@ RENDER luck_v768cno__s1
 
 
 
-## 2026-12-09 14:20
+## 2026-12-09 17:49
   drop KT_LUCK/createluck: ending - cuts mid-sentence
   drop KT_LUCK/richpicksluck: ending - cuts mid-sentence
 luck_v768cno__s0 (KT_LUCK): 0 of 2 passed pre-render gates
@@ -196,7 +194,7 @@ nothing to build
 ## manifesting_v6rjcpv_p4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:17
+## 2026-12-09 17:48
 manifesting_v6rjcpv_p4__s0 (KT_MANIFESTING10): 1 of 1 passed pre-render gates
 
 RENDER manifesting_v6rjcpv_p4__s0
@@ -206,7 +204,7 @@ RENDER manifesting_v6rjcpv_p4__s0
 ## manifesting_v6z25lm_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:18
+## 2026-12-09 18:09
 manifesting_v6z25lm_p3__s0 (KT_MANIFESTING11): 1 of 1 passed pre-render gates
 
 RENDER manifesting_v6z25lm_p3__s0
@@ -216,31 +214,17 @@ RENDER manifesting_v6z25lm_p3__s0
 ## manifesting_v73yyiw_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:23
+## 2026-12-09 17:56
 manifesting_v73yyiw_p2__s0 (KT_MANIFESTING3): 1 of 1 passed pre-render gates
 
 RENDER manifesting_v73yyiw_p2__s0
   FAIL 01_wealthywontdo_53s.mp4: [FAIL] 01_wealthywontdo_53s.mp4                               6 captions vs the sound  median +0.37s  worst-10% 0.71s  | words captioned 98%
 
 
-## manifesting_v73yyiw_p9: 2 of 2 clip(s) passed every gate
-
-
-## 2026-12-09 14:29
-manifesting_v73yyiw_p9__s0 (KT_MANIFESTING30): 2 of 2 passed pre-render gates
-
-RENDER manifesting_v73yyiw_p9__s0
-  PASS 01_actionattitude_33s.mp4  01_actionattitude_33s.mp4                              9 captions vs the sound  median +0.
-       FIRST 5s : No. When you think about what you want, you get motivated and inspired to take action. | LAST  8s : Action follows and comes after your thinking process is correct.
-  PASS 02_liberacebelief_47s.mp4  02_liberacebelief_47s.mp4                              7 captions vs the sound  median +0.
-       FIRST 5s : He held up a book on one of his shows, and he said, "As you know many | LAST  8s : That means you have to have confidence that what you want is going to happen. That's easier said than done
-TEST MODE - passing clips NOT uploaded or queued: KT_MANIFESTING30
-
-
 ## manufacturing_v6tylxb: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:23
+## 2026-12-09 17:54
 manufacturing_v6tylxb__s0 (KT_MANUFACTURING): 1 of 1 passed pre-render gates
 
 RENDER manufacturing_v6tylxb__s0
@@ -250,7 +234,7 @@ RENDER manufacturing_v6tylxb__s0
 ## memory_v6v9urd_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:18
+## 2026-12-09 17:58
   drop KT_MEMORY2/seventhgrade: hook - 842px wide at 44px - over the 780px safe zone, will be cut off on a phone
 memory_v6v9urd_p2__s0 (KT_MEMORY2): 0 of 1 passed pre-render gates
 nothing to build
@@ -259,7 +243,7 @@ nothing to build
 ## memory_v6v9urd_p5: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:22
+## 2026-12-09 17:58
 memory_v6v9urd_p5__s0 (KT_MEMORY5): 1 of 1 passed pre-render gates
 
 RENDER memory_v6v9urd_p5__s0
@@ -269,7 +253,7 @@ RENDER memory_v6v9urd_p5__s0
 ## memory_v6v9urd_p7: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-09 14:31
+## 2026-12-09 18:08
   drop KT_MEMORY7/namesbusiness: hook - 786px wide at 44px - over the 780px safe zone, will be cut off on a phone
 memory_v6v9urd_p7__s0 (KT_MEMORY7): 1 of 2 passed pre-render gates
 
@@ -280,7 +264,7 @@ RENDER memory_v6v9urd_p7__s0
 ## memory_v6v9urd_p9: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:21
+## 2026-12-09 17:58
 memory_v6v9urd_p9__s0 (KT_MEMORY9): 1 of 1 passed pre-render gates
 
 RENDER memory_v6v9urd_p9__s0
@@ -290,7 +274,7 @@ RENDER memory_v6v9urd_p9__s0
 ## millionaire_v6q4znk: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:25
+## 2026-12-09 18:00
 millionaire_v6q4znk__s0 (KT_MILLIONAIRE): 1 of 1 passed pre-render gates
 
 RENDER millionaire_v6q4znk__s0
@@ -300,7 +284,7 @@ RENDER millionaire_v6q4znk__s0
 ## millionaire_v6q4znk_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:25
+## 2026-12-09 18:03
 millionaire_v6q4znk_p2__s0 (KT_MILLIONAIRE2): 1 of 1 passed pre-render gates
 
 RENDER millionaire_v6q4znk_p2__s0
@@ -310,7 +294,7 @@ RENDER millionaire_v6q4znk_p2__s0
 ## mindset_v6ulxgr_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:42
+## 2026-12-09 18:16
 mindset_v6ulxgr_p2__s0 (KT_MINDSET37): 1 of 1 passed pre-render gates
 
 RENDER mindset_v6ulxgr_p2__s0
@@ -320,7 +304,7 @@ RENDER mindset_v6ulxgr_p2__s0
 ## mindset_v6vwu4e_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:26
+## 2026-12-09 18:02
   drop KT_MINDSET32/wealthawareness: ending - cuts mid-sentence
 mindset_v6vwu4e_p2__s0 (KT_MINDSET32): 0 of 1 passed pre-render gates
 nothing to build
@@ -329,7 +313,7 @@ nothing to build
 ## mindset_v6vwu4e_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:30
+## 2026-12-09 18:05
 mindset_v6vwu4e_p3__s0 (KT_MINDSET34): 1 of 1 passed pre-render gates
 
 RENDER mindset_v6vwu4e_p3__s0
@@ -339,7 +323,7 @@ RENDER mindset_v6vwu4e_p3__s0
 ## mindset_v6w8h8e: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:28
+## 2026-12-09 18:06
 mindset_v6w8h8e__s0 (KT_MINDSET35): 0 of 0 passed pre-render gates
 nothing to build
 
@@ -347,7 +331,7 @@ nothing to build
 ## mindset_v6w8h8e_p2: 0 of 3 clip(s) passed every gate
 
 
-## 2026-12-09 14:35
+## 2026-12-09 18:11
 mindset_v6w8h8e_p2__s1 (KT_MINDSET42): 1 of 1 passed pre-render gates
 
 RENDER mindset_v6w8h8e_p2__s1
@@ -355,7 +339,7 @@ RENDER mindset_v6w8h8e_p2__s1
 
 
 
-## 2026-12-09 14:44
+## 2026-12-09 18:25
 mindset_v6w8h8e_p2__s0 (KT_MINDSET42): 2 of 2 passed pre-render gates
 
 RENDER mindset_v6w8h8e_p2__s0
@@ -366,7 +350,7 @@ RENDER mindset_v6w8h8e_p2__s0
 ## mindset_v6wv03u_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:32
+## 2026-12-09 18:11
   drop KT_MINDSET48/noapproval: ending - cuts mid-sentence
 mindset_v6wv03u_p3__s0 (KT_MINDSET48): 0 of 1 passed pre-render gates
 nothing to build
@@ -375,29 +359,17 @@ nothing to build
 ## mindset_v6zdmb0_p5: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:32
+## 2026-12-09 18:11
 mindset_v6zdmb0_p5__s0 (KT_MINDSET55): 1 of 1 passed pre-render gates
 
 RENDER mindset_v6zdmb0_p5__s0
   FAIL 01_dreamchiefaim_52s.mp4: [FAIL] 01_dreamchiefaim_52s.mp4                               10 captions vs the sound  median +0.10s  worst-10% 0.53s  | words captioned 98%  UNCAPTIONED SPEECH [(21.6, 25.6)]
 
 
-## mindset_v6zdmb0_p6: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-09 14:37
-mindset_v6zdmb0_p6__s0 (KT_MINDSET57): 1 of 1 passed pre-render gates
-
-RENDER mindset_v6zdmb0_p6__s0
-  PASS 01_brokerules_46s.mp4  01_brokerules_46s.mp4                                  10 captions vs the sound  median +0
-       FIRST 5s : No wonder they are not doing more than a one ratio. They are just terrible ads. | LAST  8s : So we got that done, no problem. Off we went. And the show started doing a 4-5-6 ratio.
-TEST MODE - passing clips NOT uploaded or queued: KT_MINDSET57
-
-
 ## mindset_v70c41q_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:39
+## 2026-12-09 18:18
 mindset_v70c41q_p2__s0 (KT_MINDSET33): 1 of 1 passed pre-render gates
 
 RENDER mindset_v70c41q_p2__s0
@@ -407,7 +379,7 @@ RENDER mindset_v70c41q_p2__s0
 ## mindset_v70c41q_p4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:38
+## 2026-12-09 18:16
 mindset_v70c41q_p4__s0 (KT_MINDSET43): 1 of 1 passed pre-render gates
 
 RENDER mindset_v70c41q_p4__s0
@@ -417,7 +389,7 @@ RENDER mindset_v70c41q_p4__s0
 ## mindset_v70c41q_p6: 0 of 3 clip(s) passed every gate
 
 
-## 2026-12-09 14:46
+## 2026-12-09 18:24
 mindset_v70c41q_p6__s0 (KT_MINDSET52): 2 of 2 passed pre-render gates
 
 RENDER mindset_v70c41q_p6__s0
@@ -426,7 +398,7 @@ RENDER mindset_v70c41q_p6__s0
 
 
 
-## 2026-12-09 14:40
+## 2026-12-09 18:18
 mindset_v70c41q_p6__s1 (KT_MINDSET52): 1 of 1 passed pre-render gates
 
 RENDER mindset_v70c41q_p6__s1
@@ -436,7 +408,7 @@ RENDER mindset_v70c41q_p6__s1
 ## mindset_v70c41q_p7: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:43
+## 2026-12-09 18:20
 mindset_v70c41q_p7__s0 (KT_MINDSET56): 1 of 1 passed pre-render gates
 
 RENDER mindset_v70c41q_p7__s0
@@ -446,7 +418,7 @@ RENDER mindset_v70c41q_p7__s0
 ## mindset_v71ktjy_p3: 0 of 4 clip(s) passed every gate
 
 
-## 2026-12-09 14:49
+## 2026-12-09 18:25
   drop KT_MINDSET23/lifeisaplay: hook - 885px wide at 44px - over the 780px safe zone, will be cut off on a phone
   drop KT_MINDSET23/adversityforyou: hook - 1097px wide at 44px - over the 780px safe zone, will be cut off on a phone
 mindset_v71ktjy_p3__s1 (KT_MINDSET23): 0 of 2 passed pre-render gates
@@ -454,7 +426,7 @@ nothing to build
 
 
 
-## 2026-12-09 14:44
+## 2026-12-09 18:22
   drop KT_MINDSET23/dreambeforemoney: hook - 964px wide at 44px - over the 780px safe zone, will be cut off on a phone
 mindset_v71ktjy_p3__s0 (KT_MINDSET23): 1 of 2 passed pre-render gates
 
@@ -465,7 +437,7 @@ RENDER mindset_v71ktjy_p3__s0
 ## mindset_v72iprm_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:44
+## 2026-12-09 18:18
 mindset_v72iprm_p2__s0 (KT_MINDSET17): 1 of 1 passed pre-render gates
 
 RENDER mindset_v72iprm_p2__s0
@@ -475,7 +447,7 @@ RENDER mindset_v72iprm_p2__s0
 ## mindset_v72tj4g: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:48
+## 2026-12-09 18:27
 mindset_v72tj4g__s0 (KT_MINDSET10): 1 of 1 passed pre-render gates
 
 RENDER mindset_v72tj4g__s0
@@ -485,7 +457,7 @@ RENDER mindset_v72tj4g__s0
 ## mindset_v72tj4g_p3: 0 of 4 clip(s) passed every gate
 
 
-## 2026-12-09 14:56
+## 2026-12-09 18:43
 mindset_v72tj4g_p3__s0 (KT_MINDSET18): 1 of 1 passed pre-render gates
 
 RENDER mindset_v72tj4g_p3__s0
@@ -493,7 +465,7 @@ RENDER mindset_v72tj4g_p3__s0
 
 
 
-## 2026-12-09 15:00
+## 2026-12-09 18:41
 mindset_v72tj4g_p3__s1 (KT_MINDSET18): 2 of 2 passed pre-render gates
 
 RENDER mindset_v72tj4g_p3__s1
@@ -504,7 +476,7 @@ RENDER mindset_v72tj4g_p3__s1
 ## mindset_v75l4i8_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 14:50
+## 2026-12-09 18:27
 mindset_v75l4i8_p3__s0 (KT_MINDSET24): 1 of 1 passed pre-render gates
 
 RENDER mindset_v75l4i8_p3__s0
@@ -514,7 +486,7 @@ RENDER mindset_v75l4i8_p3__s0
 ## mindset_v76xweu_p3: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-09 14:56
+## 2026-12-09 18:36
 mindset_v76xweu_p3__s0 (KT_MINDSET41): 2 of 2 passed pre-render gates
 
 RENDER mindset_v76xweu_p3__s0
@@ -528,7 +500,7 @@ render refused: a clip runs past the teaching into the advert
 ## mindset_v77l7um_p4: 0 of 3 clip(s) passed every gate
 
 
-## 2026-12-09 14:54
+## 2026-12-09 18:34
 mindset_v77l7um_p4__s1 (KT_MINDSET46): 1 of 1 passed pre-render gates
 
 RENDER mindset_v77l7um_p4__s1
@@ -536,7 +508,7 @@ RENDER mindset_v77l7um_p4__s1
 
 
 
-## 2026-12-09 14:55
+## 2026-12-09 18:38
 mindset_v77l7um_p4__s0 (KT_MINDSET46): 2 of 2 passed pre-render gates
 
 RENDER mindset_v77l7um_p4__s0
@@ -547,7 +519,7 @@ RENDER mindset_v77l7um_p4__s0
 ## mindset_v77w5tc: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-09 15:05
+## 2026-12-09 18:44
   drop KT_MINDSET2/raisefrequency: hook - 789px wide at 44px - over the 780px safe zone, will be cut off on a phone
 mindset_v77w5tc__s0 (KT_MINDSET2): 1 of 2 passed pre-render gates
 
@@ -558,7 +530,7 @@ RENDER mindset_v77w5tc__s0
 ## mindset_v7fa774: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-09 15:05
+## 2026-12-09 18:45
   drop KT_MINDSET3/champattitude: ending - cuts mid-sentence
 mindset_v7fa774__s0 (KT_MINDSET3): 1 of 2 passed pre-render gates
 
@@ -569,7 +541,7 @@ RENDER mindset_v7fa774__s0
 ## mindset_v7fa774_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:00
+## 2026-12-09 18:35
 mindset_v7fa774_p2__s0 (KT_MINDSET20): 1 of 1 passed pre-render gates
 
 RENDER mindset_v7fa774_p2__s0
@@ -579,7 +551,7 @@ RENDER mindset_v7fa774_p2__s0
 ## money_v6q4znk: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:01
+## 2026-12-09 18:39
 money_v6q4znk__s0 (KT_MONEY4): 1 of 1 passed pre-render gates
 
 RENDER money_v6q4znk__s0
@@ -589,7 +561,7 @@ RENDER money_v6q4znk__s0
 ## money_v6t23wt_p8: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:01
+## 2026-12-09 18:41
 money_v6t23wt_p8__s0 (KT_MONEY21): 1 of 1 passed pre-render gates
 
 RENDER money_v6t23wt_p8__s0
@@ -599,7 +571,7 @@ RENDER money_v6t23wt_p8__s0
 ## money_v6vm6pp: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:02
+## 2026-12-09 18:46
   drop KT_MONEY8/businessrichcashpoor: ending - cuts mid-sentence
 money_v6vm6pp__s0 (KT_MONEY8): 0 of 1 passed pre-render gates
 nothing to build
@@ -608,7 +580,7 @@ nothing to build
 ## money_v700gbc: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:08
+## 2026-12-09 18:45
 money_v700gbc__s0 (KT_MONEY14): 1 of 1 passed pre-render gates
 
 RENDER money_v700gbc__s0
@@ -618,7 +590,7 @@ RENDER money_v700gbc__s0
 ## money_v77l7um: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-09 15:13
+## 2026-12-09 18:59
 money_v77l7um__s0 (KT_MONEY11): 2 of 2 passed pre-render gates
 
 RENDER money_v77l7um__s0
@@ -629,7 +601,7 @@ RENDER money_v77l7um__s0
 ## money_v77l7um_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:08
+## 2026-12-09 18:46
 money_v77l7um_p3__s0 (KT_MONEY25): 1 of 1 passed pre-render gates
 
 RENDER money_v77l7um_p3__s0
@@ -639,7 +611,7 @@ RENDER money_v77l7um_p3__s0
 ## money_v7gisy0_p3: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-09 15:18
+## 2026-12-09 18:57
   drop KT_MONEY24/biggerconfidence: ending - cuts mid-sentence
 money_v7gisy0_p3__s0 (KT_MONEY24): 1 of 2 passed pre-render gates
 
@@ -650,7 +622,7 @@ RENDER money_v7gisy0_p3__s0
 ## persistence_v6qunfi_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:08
+## 2026-12-09 18:46
   drop KT_PERSISTENCE2/edisonfailure: ending - cuts mid-sentence
 persistence_v6qunfi_p2__s0 (KT_PERSISTENCE2): 0 of 1 passed pre-render gates
 nothing to build
@@ -659,7 +631,7 @@ nothing to build
 ## persistence_v6qunfi_p4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:09
+## 2026-12-09 18:49
 persistence_v6qunfi_p4__s0 (KT_PERSISTENCE4): 1 of 1 passed pre-render gates
 
 RENDER persistence_v6qunfi_p4__s0
@@ -669,7 +641,7 @@ RENDER persistence_v6qunfi_p4__s0
 ## prayer_v6r8c9a: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:10
+## 2026-12-09 18:51
 prayer_v6r8c9a__s0 (KT_PRAYER4): 1 of 1 passed pre-render gates
 
 RENDER prayer_v6r8c9a__s0
@@ -679,7 +651,7 @@ RENDER prayer_v6r8c9a__s0
 ## prayer_v6r8c9a_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:11
+## 2026-12-09 18:53
 prayer_v6r8c9a_p2__s0 (KT_PRAYER5): 1 of 1 passed pre-render gates
 
 RENDER prayer_v6r8c9a_p2__s0
@@ -689,7 +661,7 @@ RENDER prayer_v6r8c9a_p2__s0
 ## prayer_v6r8c9a_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:14
+## 2026-12-09 18:53
 prayer_v6r8c9a_p3__s0 (KT_PRAYER6): 1 of 1 passed pre-render gates
 
 RENDER prayer_v6r8c9a_p3__s0
@@ -699,7 +671,7 @@ RENDER prayer_v6r8c9a_p3__s0
 ## priorities_v6sr8uf: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:15
+## 2026-12-09 18:58
 priorities_v6sr8uf__s0 (KT_PRIORITIES): 1 of 1 passed pre-render gates
 
 RENDER priorities_v6sr8uf__s0
@@ -709,7 +681,7 @@ RENDER priorities_v6sr8uf__s0
 ## priorities_v6sr8uf_p4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:12
+## 2026-12-09 18:48
   drop KT_PRIORITIES4/nostress: hook - 789px wide at 44px - over the 780px safe zone, will be cut off on a phone
 priorities_v6sr8uf_p4__s0 (KT_PRIORITIES4): 0 of 1 passed pre-render gates
 nothing to build
@@ -718,7 +690,7 @@ nothing to build
 ## priorities_v6sr8uf_p5: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:17
+## 2026-12-09 18:56
 priorities_v6sr8uf_p5__s0 (KT_PRIORITIES5): 1 of 1 passed pre-render gates
 
 RENDER priorities_v6sr8uf_p5__s0
@@ -728,7 +700,7 @@ RENDER priorities_v6sr8uf_p5__s0
 ## priorities_v6sr8uf_p7: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:17
+## 2026-12-09 18:54
 priorities_v6sr8uf_p7__s0 (KT_PRIORITIES7): 1 of 1 passed pre-render gates
 
 RENDER priorities_v6sr8uf_p7__s0
@@ -738,7 +710,7 @@ RENDER priorities_v6sr8uf_p7__s0
 ## priorities_v6sr8uf_p9: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-09 15:22
+## 2026-12-09 19:08
 priorities_v6sr8uf_p9__s0 (KT_PRIORITIES9): 2 of 2 passed pre-render gates
 
 RENDER priorities_v6sr8uf_p9__s0
@@ -749,17 +721,35 @@ RENDER priorities_v6sr8uf_p9__s0
 ## relationships_v6jxezj: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:22
+## 2026-12-09 18:59
 relationships_v6jxezj__s0 (KT_RELATIONSHIPS2): 1 of 1 passed pre-render gates
 
 RENDER relationships_v6jxezj__s0
   FAIL 01_threefingers_51s.mp4: [FAIL] 01_threefingers_51s.mp4                                10 captions vs the sound  median +0.07s  worst-10% 0.86s  | words captioned 100%
 
 
+## relationships_v6jxezj_p10: 0 of 3 clip(s) passed every gate
+
+
+## 2026-12-09 19:09
+relationships_v6jxezj_p10__s0 (KT_RELATIONSHIPS14): 2 of 2 passed pre-render gates
+
+RENDER relationships_v6jxezj_p10__s0
+  FAIL 01_karmicgiftpeople_39s.mp4: [????] 01_karmicgiftpeople_39s.mp4                            only 4 pause-anchored captions - too few to judge
+  FAIL 02_mastermindonetrait_32s.mp4: [????] 02_mastermindonetrait_32s.mp4                          only 4 pause-anchored captions - too few to judge
+
+
+
+## 2026-12-09 19:02
+  drop KT_RELATIONSHIPS14/idealscene: ending - cuts mid-sentence
+relationships_v6jxezj_p10__s1 (KT_RELATIONSHIPS14): 0 of 1 passed pre-render gates
+nothing to build
+
+
 ## relationships_v6jxezj_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:23
+## 2026-12-09 19:03
 relationships_v6jxezj_p2__s0 (KT_RELATIONSHIPS4): 1 of 1 passed pre-render gates
 
 RENDER relationships_v6jxezj_p2__s0
@@ -769,7 +759,7 @@ RENDER relationships_v6jxezj_p2__s0
 ## relationships_v6jxezj_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:20
+## 2026-12-09 19:01
   drop KT_RELATIONSHIPS6/boundaryrain: hook - 1077px wide at 44px - over the 780px safe zone, will be cut off on a phone
 relationships_v6jxezj_p3__s0 (KT_RELATIONSHIPS6): 0 of 1 passed pre-render gates
 nothing to build
@@ -778,7 +768,7 @@ nothing to build
 ## relationships_v6jxezj_p5: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:19
+## 2026-12-09 19:01
 relationships_v6jxezj_p5__s0 (KT_RELATIONSHIPS9): 1 of 1 passed pre-render gates
 
 RENDER relationships_v6jxezj_p5__s0
@@ -788,16 +778,40 @@ RENDER relationships_v6jxezj_p5__s0
 ## relationships_v6rv5w3_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:22
+## 2026-12-09 19:05
   drop KT_RELATIONSHIPS5/willrogersattract: ending - cuts mid-sentence
 relationships_v6rv5w3_p2__s0 (KT_RELATIONSHIPS5): 0 of 1 passed pre-render gates
 nothing to build
 
 
+## spirituality_v6epqd7: 3 of 3 clip(s) passed every gate
+
+
+## 2026-12-09 19:20
+spirituality_v6epqd7__s0 (KT_SPIRITUALITY): 2 of 2 passed pre-render gates
+
+RENDER spirituality_v6epqd7__s0
+  PASS 01_milkmaids_39s.mp4  01_milkmaids_39s.mp4                                   5 captions vs the sound  median +0.
+       FIRST 5s : In the Mahabharata, the Indian | LAST  8s : than what they were destined to do on this planet, which would be milk batons. Peasants.
+  PASS 02_loveuseit_38s.mp4  02_loveuseit_38s.mp4                                   12 captions vs the sound  median +0
+       FIRST 5s : If you live life without attachment, you are free. | LAST  8s : And you're on the road to a magnificent life of bliss, joy, and happiness.
+TEST MODE - passing clips NOT uploaded or queued: KT_SPIRITUALITY
+
+
+
+## 2026-12-09 19:09
+spirituality_v6epqd7__s1 (KT_SPIRITUALITY): 1 of 1 passed pre-render gates
+
+RENDER spirituality_v6epqd7__s1
+  PASS 01_anythingenlight_46s.mp4  01_anythingenlight_46s.mp4                             7 captions vs the sound  median +0.
+       FIRST 5s : You can achieve enlightenment and spirituality by doing anything. You don't have to go into the forest. | LAST  8s : By the way, that help you remind yourself that we live in Maya and there
+TEST MODE - passing clips NOT uploaded or queued: KT_SPIRITUALITY
+
+
 ## success_v5ky2q7_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:21
+## 2026-12-09 19:09
 success_v5ky2q7_p3__s0 (KT_SUCCESS54): 1 of 1 passed pre-render gates
 
 RENDER success_v5ky2q7_p3__s0
@@ -807,7 +821,7 @@ RENDER success_v5ky2q7_p3__s0
 ## success_v6sg6dz: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:27
+## 2026-12-09 19:11
 success_v6sg6dz__s0 (KT_SUCCESS22): 1 of 1 passed pre-render gates
 
 RENDER success_v6sg6dz__s0
@@ -817,7 +831,7 @@ RENDER success_v6sg6dz__s0
 ## success_v6tnhm7_p7: 0 of 3 clip(s) passed every gate
 
 
-## 2026-12-09 15:34
+## 2026-12-09 19:17
   drop KT_SUCCESS46/buildnothave: ending - cuts mid-sentence
 success_v6tnhm7_p7__s0 (KT_SUCCESS46): 1 of 2 passed pre-render gates
 
@@ -826,7 +840,7 @@ RENDER success_v6tnhm7_p7__s0
 
 
 
-## 2026-12-09 15:23
+## 2026-12-09 19:11
   drop KT_SUCCESS46/attitudebetter: hook - 789px wide at 44px - over the 780px safe zone, will be cut off on a phone
 success_v6tnhm7_p7__s1 (KT_SUCCESS46): 0 of 1 passed pre-render gates
 nothing to build
@@ -835,7 +849,7 @@ nothing to build
 ## success_v6tnhm7_p8: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:30
+## 2026-12-09 19:13
 success_v6tnhm7_p8__s0 (KT_SUCCESS56): 1 of 1 passed pre-render gates
 
 RENDER success_v6tnhm7_p8__s0
@@ -845,7 +859,7 @@ RENDER success_v6tnhm7_p8__s0
 ## success_v6w8h8e_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:31
+## 2026-12-09 19:14
   drop KT_SUCCESS18/measuretalk: hook - 886px wide at 44px - over the 780px safe zone, will be cut off on a phone
 success_v6w8h8e_p2__s0 (KT_SUCCESS18): 0 of 1 passed pre-render gates
 nothing to build
@@ -854,7 +868,7 @@ nothing to build
 ## success_v6w8h8e_p5: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:33
+## 2026-12-09 19:18
 success_v6w8h8e_p5__s0 (KT_SUCCESS57): 1 of 1 passed pre-render gates
 
 RENDER success_v6w8h8e_p5__s0
@@ -864,7 +878,7 @@ RENDER success_v6w8h8e_p5__s0
 ## success_v6w8h8e_p6: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:32
+## 2026-12-09 19:17
 success_v6w8h8e_p6__s0 (KT_SUCCESS64): 1 of 1 passed pre-render gates
 
 RENDER success_v6w8h8e_p6__s0
@@ -874,7 +888,7 @@ RENDER success_v6w8h8e_p6__s0
 ## success_v6wv03u_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:28
+## 2026-12-09 19:14
 success_v6wv03u_p2__s0 (KT_SUCCESS20): 1 of 1 passed pre-render gates
 
 RENDER success_v6wv03u_p2__s0
@@ -884,7 +898,7 @@ RENDER success_v6wv03u_p2__s0
 ## success_v6xt8s2_p4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:31
+## 2026-12-09 19:16
   drop KT_SUCCESS34/buttonspushed: hook - 822px wide at 44px - over the 780px safe zone, will be cut off on a phone
 success_v6xt8s2_p4__s0 (KT_SUCCESS34): 0 of 1 passed pre-render gates
 nothing to build
@@ -893,7 +907,7 @@ nothing to build
 ## success_v6xt8s2_p5: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:28
+## 2026-12-09 19:15
 success_v6xt8s2_p5__s0 (KT_SUCCESS58): 1 of 1 passed pre-render gates
 
 RENDER success_v6xt8s2_p5__s0
@@ -903,7 +917,7 @@ RENDER success_v6xt8s2_p5__s0
 ## success_v6y4es4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:34
+## 2026-12-09 19:22
 success_v6y4es4__s0 (KT_SUCCESS37): 1 of 1 passed pre-render gates
 
 RENDER success_v6y4es4__s0
@@ -913,7 +927,7 @@ RENDER success_v6y4es4__s0
 ## success_v6y4es4_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:37
+## 2026-12-09 19:23
 success_v6y4es4_p2__s0 (KT_SUCCESS41): 1 of 1 passed pre-render gates
 
 RENDER success_v6y4es4_p2__s0
@@ -923,7 +937,7 @@ RENDER success_v6y4es4_p2__s0
 ## success_v75wjxi_p3: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-09 15:38
+## 2026-12-09 19:21
 success_v75wjxi_p3__s0 (KT_SUCCESS30): 2 of 2 passed pre-render gates
 
 RENDER success_v75wjxi_p3__s0
@@ -937,7 +951,7 @@ render refused: a clip runs past the teaching into the advert
 ## success_v76l9y0_p4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:35
+## 2026-12-09 19:24
 success_v76l9y0_p4__s0 (KT_SUCCESS52): 1 of 1 passed pre-render gates
 
 RENDER success_v76l9y0_p4__s0
@@ -947,7 +961,7 @@ RENDER success_v76l9y0_p4__s0
 ## success_v7aqp6u_p4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:37
+## 2026-12-09 19:26
 success_v7aqp6u_p4__s0 (KT_SUCCESS28): 1 of 1 passed pre-render gates
 
 RENDER success_v7aqp6u_p4__s0
@@ -957,7 +971,7 @@ RENDER success_v7aqp6u_p4__s0
 ## success_v7aqp6u_p7: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:37
+## 2026-12-09 19:23
 success_v7aqp6u_p7__s0 (KT_SUCCESS50): 1 of 1 passed pre-render gates
 
 RENDER success_v7aqp6u_p7__s0
@@ -967,7 +981,7 @@ RENDER success_v7aqp6u_p7__s0
 ## success_v7aqp6u_p9: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:41
+## 2026-12-09 19:26
 success_v7aqp6u_p9__s0 (KT_SUCCESS65): 1 of 1 passed pre-render gates
 
 RENDER success_v7aqp6u_p9__s0
@@ -981,7 +995,7 @@ render refused: a clip runs past the teaching into the advert
 ## success_v7fa774: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-09 15:49
+## 2026-12-09 19:31
 success_v7fa774__s0 (KT_SUCCESS2): 2 of 2 passed pre-render gates
 
 RENDER success_v7fa774__s0
@@ -992,7 +1006,7 @@ RENDER success_v7fa774__s0
 ## success_v7fa774_p2: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-09 15:54
+## 2026-12-09 19:45
 success_v7fa774_p2__s0 (KT_SUCCESS29): 2 of 2 passed pre-render gates
 
 RENDER success_v7fa774_p2__s0
@@ -1003,7 +1017,7 @@ RENDER success_v7fa774_p2__s0
 ## success_v7gisy0_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:43
+## 2026-12-09 19:30
 success_v7gisy0_p2__s0 (KT_SUCCESS51): 1 of 1 passed pre-render gates
 
 RENDER success_v7gisy0_p2__s0
@@ -1013,7 +1027,7 @@ RENDER success_v7gisy0_p2__s0
 ## wealth_v6epqd7_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:43
+## 2026-12-09 19:36
 wealth_v6epqd7_p3__s0 (KT_WEALTH11): 0 of 0 passed pre-render gates
 nothing to build
 
@@ -1021,7 +1035,7 @@ nothing to build
 ## wealth_v6epqd7_p4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:39
+## 2026-12-09 19:28
   drop KT_WEALTH14/painoptional: hook - 786px wide at 44px - over the 780px safe zone, will be cut off on a phone
 wealth_v6epqd7_p4__s0 (KT_WEALTH14): 0 of 1 passed pre-render gates
 nothing to build
@@ -1030,7 +1044,7 @@ nothing to build
 ## wealth_v6epqd7_p5: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:44
+## 2026-12-09 19:29
   drop KT_WEALTH18/matrixsteak: ending - cuts mid-sentence
 wealth_v6epqd7_p5__s0 (KT_WEALTH18): 0 of 1 passed pre-render gates
 nothing to build
@@ -1039,7 +1053,7 @@ nothing to build
 ## wealth_v6zos3k_p4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:45
+## 2026-12-09 19:49
 wealth_v6zos3k_p4__s0 (KT_WEALTH16): 1 of 1 passed pre-render gates
 
 RENDER wealth_v6zos3k_p4__s0
@@ -1049,7 +1063,7 @@ RENDER wealth_v6zos3k_p4__s0
 ## wealth_v74m5mg: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-09 15:58
+## 2026-12-09 19:41
   drop KT_WEALTH2/onassisroom: ending - cuts mid-sentence
 wealth_v74m5mg__s0 (KT_WEALTH2): 1 of 2 passed pre-render gates
 
@@ -1057,22 +1071,10 @@ RENDER wealth_v74m5mg__s0
   FAIL 01_horsesynergy_33s.mp4: [????] 01_horsesynergy_33s.mp4                                only 3 pause-anchored captions - too few to judge
 
 
-## wealth_v74m5mg_p9: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-09 15:44
-wealth_v74m5mg_p9__s0 (KT_WEALTH53): 1 of 1 passed pre-render gates
-
-RENDER wealth_v74m5mg_p9__s0
-  PASS 01_awarenessactivates_35s.mp4  01_awarenessactivates_35s.mp4                          7 captions vs the sound  median +0.
-       FIRST 5s : Let me start with this, and know what you have in your hands. | LAST  8s : It only turns on when I activate it, and I activate it when I am aware of its power.
-TEST MODE - passing clips NOT uploaded or queued: KT_WEALTH53
-
-
 ## wealth_v77l7um: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-09 15:53
+## 2026-12-09 19:39
 wealth_v77l7um__s0 (KT_WEALTH26): 2 of 2 passed pre-render gates
 
 RENDER wealth_v77l7um__s0
@@ -1083,7 +1085,7 @@ RENDER wealth_v77l7um__s0
 ## wealth_v78i2g6_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:51
+## 2026-12-09 19:37
 wealth_v78i2g6_p2__s0 (KT_WEALTH3): 1 of 1 passed pre-render gates
 
 RENDER wealth_v78i2g6_p2__s0
@@ -1093,7 +1095,7 @@ RENDER wealth_v78i2g6_p2__s0
 ## wealth_v78i2g6_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 16:16
+## 2026-12-09 19:35
 wealth_v78i2g6_p3__s0 (KT_WEALTH17): 1 of 1 passed pre-render gates
 
 RENDER wealth_v78i2g6_p3__s0
@@ -1103,7 +1105,7 @@ RENDER wealth_v78i2g6_p3__s0
 ## wealth_v78i2g6_p8: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:50
+## 2026-12-09 19:36
 wealth_v78i2g6_p8__s0 (KT_WEALTH54): 1 of 1 passed pre-render gates
 
 RENDER wealth_v78i2g6_p8__s0
@@ -1113,7 +1115,7 @@ RENDER wealth_v78i2g6_p8__s0
 ## wealth_v7fa774: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-09 15:59
+## 2026-12-09 19:45
 wealth_v7fa774__s0 (KT_WEALTH24): 2 of 2 passed pre-render gates
 
 RENDER wealth_v7fa774__s0
@@ -1124,7 +1126,7 @@ RENDER wealth_v7fa774__s0
 ## wealth_v7fa774_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:59
+## 2026-12-09 19:45
 wealth_v7fa774_p2__s0 (KT_WEALTH31): 1 of 1 passed pre-render gates
 
 RENDER wealth_v7fa774_p2__s0
@@ -1134,7 +1136,7 @@ RENDER wealth_v7fa774_p2__s0
 ## wealth_v7fa774_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:55
+## 2026-12-09 19:45
 wealth_v7fa774_p3__s0 (KT_WEALTH41): 1 of 1 passed pre-render gates
 
 RENDER wealth_v7fa774_p3__s0
@@ -1144,7 +1146,7 @@ RENDER wealth_v7fa774_p3__s0
 ## wealth_v7fa774_p4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 16:00
+## 2026-12-09 19:49
 wealth_v7fa774_p4__s0 (KT_WEALTH51): 1 of 1 passed pre-render gates
 
 RENDER wealth_v7fa774_p4__s0
@@ -1154,7 +1156,7 @@ RENDER wealth_v7fa774_p4__s0
 ## wealth_v7iwclg: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 16:03
+## 2026-12-09 19:47
 wealth_v7iwclg__s0 (KT_WEALTH29): 1 of 1 passed pre-render gates
 
 RENDER wealth_v7iwclg__s0
@@ -1164,7 +1166,7 @@ RENDER wealth_v7iwclg__s0
 ## wealth_v7iwclg_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 15:59
+## 2026-12-09 19:51
 wealth_v7iwclg_p2__s0 (KT_WEALTH32): 1 of 1 passed pre-render gates
 
 RENDER wealth_v7iwclg_p2__s0
@@ -1174,7 +1176,7 @@ RENDER wealth_v7iwclg_p2__s0
 ## wealth_v7iwclg_p3: 0 of 3 clip(s) passed every gate
 
 
-## 2026-12-09 16:05
+## 2026-12-09 19:51
 wealth_v7iwclg_p3__s1 (KT_WEALTH34): 1 of 1 passed pre-render gates
 
 RENDER wealth_v7iwclg_p3__s1
@@ -1182,7 +1184,7 @@ RENDER wealth_v7iwclg_p3__s1
 
 
 
-## 2026-12-09 16:17
+## 2026-12-09 19:58
 wealth_v7iwclg_p3__s0 (KT_WEALTH34): 2 of 2 passed pre-render gates
 
 RENDER wealth_v7iwclg_p3__s0
@@ -1193,7 +1195,7 @@ RENDER wealth_v7iwclg_p3__s0
 ## wealth_v7iwclg_p4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 16:03
+## 2026-12-09 19:52
 wealth_v7iwclg_p4__s0 (KT_WEALTH37): 1 of 1 passed pre-render gates
 
 RENDER wealth_v7iwclg_p4__s0
@@ -1203,7 +1205,7 @@ RENDER wealth_v7iwclg_p4__s0
 ## wealth_v7iwclg_p5: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 16:06
+## 2026-12-09 20:22
   drop KT_WEALTH39/deservemoney: hook - 807px wide at 44px - over the 780px safe zone, will be cut off on a phone
 wealth_v7iwclg_p5__s0 (KT_WEALTH39): 0 of 1 passed pre-render gates
 nothing to build
@@ -1212,7 +1214,7 @@ nothing to build
 ## wealth_v7iwclg_p6: 0 of 3 clip(s) passed every gate
 
 
-## 2026-12-09 16:16
+## 2026-12-09 20:02
 wealth_v7iwclg_p6__s0 (KT_WEALTH42): 2 of 2 passed pre-render gates
 
 RENDER wealth_v7iwclg_p6__s0
@@ -1221,7 +1223,7 @@ RENDER wealth_v7iwclg_p6__s0
 
 
 
-## 2026-12-09 16:06
+## 2026-12-09 19:53
 wealth_v7iwclg_p6__s1 (KT_WEALTH42): 1 of 1 passed pre-render gates
 
 RENDER wealth_v7iwclg_p6__s1
@@ -1231,7 +1233,7 @@ RENDER wealth_v7iwclg_p6__s1
 ## wealth_v7iwclg_p7: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 16:05
+## 2026-12-09 19:53
 wealth_v7iwclg_p7__s0 (KT_WEALTH44): 1 of 1 passed pre-render gates
 
 RENDER wealth_v7iwclg_p7__s0
@@ -1241,7 +1243,7 @@ RENDER wealth_v7iwclg_p7__s0
 ## wealth_v7iwclg_p8: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 16:11
+## 2026-12-09 19:59
 wealth_v7iwclg_p8__s0 (KT_WEALTH45): 1 of 1 passed pre-render gates
 
 RENDER wealth_v7iwclg_p8__s0
@@ -1251,7 +1253,7 @@ RENDER wealth_v7iwclg_p8__s0
 ## wealth_v7iwclg_p9: 0 of 3 clip(s) passed every gate
 
 
-## 2026-12-09 16:16
+## 2026-12-09 20:03
 wealth_v7iwclg_p9__s1 (KT_WEALTH50): 1 of 1 passed pre-render gates
 
 RENDER wealth_v7iwclg_p9__s1
@@ -1259,7 +1261,7 @@ RENDER wealth_v7iwclg_p9__s1
 
 
 
-## 2026-12-09 16:21
+## 2026-12-09 20:07
 wealth_v7iwclg_p9__s0 (KT_WEALTH50): 2 of 2 passed pre-render gates
 
 RENDER wealth_v7iwclg_p9__s0
@@ -1270,7 +1272,7 @@ RENDER wealth_v7iwclg_p9__s0
 ## wealth_v7j9ofw_p4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-09 16:12
+## 2026-12-09 19:55
 wealth_v7j9ofw_p4__s0 (KT_WEALTH52): 1 of 1 passed pre-render gates
 
 RENDER wealth_v7j9ofw_p4__s0
@@ -1278,17 +1280,13 @@ RENDER wealth_v7j9ofw_p4__s0
 
 
 ## UPLOAD
-5 clip(s) to add:
-   KT_DEBT7/01_financialslave_45s.mp4  (11 MB)
-   KT_MANIFESTING30/01_actionattitude_33s.mp4  (9 MB)
-   KT_MANIFESTING30/02_liberacebelief_47s.mp4  (13 MB)
-   KT_MINDSET57/01_brokerules_46s.mp4  (16 MB)
-   KT_WEALTH53/01_awarenessactivates_35s.mp4  (11 MB)
-   added KT_DEBT7/01_financialslave_45s.mp4
-   added KT_MANIFESTING30/01_actionattitude_33s.mp4
-   added KT_MANIFESTING30/02_liberacebelief_47s.mp4
-   added KT_MINDSET57/01_brokerules_46s.mp4
-   added KT_WEALTH53/01_awarenessactivates_35s.mp4
+3 clip(s) to add:
+   KT_SPIRITUALITY/01_anythingenlight_46s.mp4  (16 MB)
+   KT_SPIRITUALITY/01_milkmaids_39s.mp4  (12 MB)
+   KT_SPIRITUALITY/02_loveuseit_38s.mp4  (13 MB)
+   added KT_SPIRITUALITY/01_anythingenlight_46s.mp4
+   added KT_SPIRITUALITY/01_milkmaids_39s.mp4
+   added KT_SPIRITUALITY/02_loveuseit_38s.mp4
 
-manifest now holds 345 clips
+manifest now holds 348 clips
 commit and push state/manifest.json to let the machine see them

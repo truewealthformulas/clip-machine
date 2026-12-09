@@ -240,6 +240,41 @@ def overlaps(c, used):
     return any(c["in"] < b - 2 and c["out"] > a + 2 for a, b in used)
 
 
+# 9 Dec 2026: 88 of 126 clips were dropped for starting mid-thought ("And...",
+# "So...", "Because..."). Before the review, a clip whose first line leans on
+# what came before is pulled back a line or two to where the idea starts, and
+# a last line that is only a setup (ends in ":" or "?") is carried one line on -
+# as long as the clip stays within MAX_CLIP seconds.
+MAX_CLIP = float(os.environ.get("CLIP_MAX_SECS", "58"))
+LEANS = re.compile(r"^\W*(and|but|so|because|that|which|it|this|these|those|they|he|she|then|or|also|"
+                   r"now|well|okay|ok|yeah|yes|no|oh|right|plus|anyway)\b", re.I)
+LINE = re.compile(r"^\[(\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)\]\s*(.*)$")
+
+
+def repair(c, text):
+    rows = []
+    for ln in text.splitlines():
+        m = LINE.match(ln.strip())
+        if m:
+            rows.append((float(m[1]), float(m[2]), m[3]))
+    if not rows:
+        return c
+    a, b = float(c["in"]), float(c["out"])
+    i = min(range(len(rows)), key=lambda k: abs(rows[k][0] - a))
+    j = min(range(len(rows)), key=lambda k: abs(rows[k][1] - b))
+    if j < i:
+        return c
+    moved = 0
+    while LEANS.match(rows[i][2]) and i > 0 and moved < 3 and rows[j][1] - rows[i - 1][0] <= MAX_CLIP:
+        i -= 1
+        moved += 1
+    if rows[j][2].rstrip().endswith((":", "?")) and j + 1 < len(rows) and rows[j + 1][1] - rows[i][0] <= MAX_CLIP:
+        j += 1
+    if (i, j) != (None, None):
+        c = dict(c, **{"in": round(rows[i][0], 2), "out": round(rows[j][1], 2)})
+    return c
+
+
 def write_plan(vid, entry, taken_brands):
     text = C.sentences(C.transcript(vid, entry))
     used = used_ranges(vid)
@@ -271,13 +306,16 @@ def write_plan(vid, entry, taken_brands):
         except (KeyError, TypeError, ValueError):
             continue
     clips = [c for c in clips if not overlaps(c, used)]
-    # Point each clip at the highlight link that fits it (agents/offers.py).
-    for c in clips:
-        c["caption"] = O.add(c["caption"], O.pick(" ".join(c["hook"]), c["caption"], topic))
+    clips = [repair(c, text) for c in clips]
     plan = {"source": f"{vid}.mp4", "brand": brand, "test": TEST, "clips": clips}
     # AGENT 2: nothing reaches the factory without passing the rules check.
     plan, report = R.review_plan(plan, transcript_text=text,
                                  use_model=not os.environ.get("AGENT_NO_REVIEW_MODEL"))
+    # Point each clip at the highlight link that fits it (agents/offers.py).
+    # 9 Dec 2026: AFTER the review - added before it, the reviewer counted the
+    # machine's own line as a hand-written one and dropped 47 of 126 clips.
+    for c in plan.get("clips") or []:
+        c["caption"] = O.add(c["caption"], O.pick(" ".join(c.get("hook") or []), c["caption"], topic))
     if KEEP_PER_EPISODE and len(plan.get("clips") or []) > KEEP_PER_EPISODE:
         def score(c):
             h = " ".join(c.get("hook") or [])

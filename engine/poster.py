@@ -930,7 +930,9 @@ def instagram(path, caption, public_url, clip=None, trial=False):
     # and they are not flagged". The TikTok cut (full screen on Kevin, big
     # captions, jump cuts, 22-40 s) reads as an edit of its own; the editorial
     # 16:9-in-9:16 cut was the one flagged as unoriginal. Instagram gets it too.
-    alt = (clip or {}).get("tiktok_file")
+    # 9 Dec 2026: the Instagram copy (TikTok cut + headline on top + "Comment
+    # BOOK" end card) when it exists, else the plain TikTok cut.
+    alt = (clip or {}).get("ig_file") or (clip or {}).get("tiktok_file")
     if alt and "/" in public_url and os.environ.get("IG_USE_SHORT_CUT", "1") == "1":
         u2 = public_url.rsplit("/", 1)[0] + "/" + alt
         try:

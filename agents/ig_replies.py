@@ -74,9 +74,41 @@ def main():
                 continue
             todo.append({"id": c["id"], "user": c.get("username"), "text": text[:400],
                          "post": (m.get("caption") or "")[:300]})
+    # 9 Dec 2026, the owner: "Comment BOOK" -> the free e-book link by private DM
+    # (Instagram private reply to a comment; allowed once per comment, within 7 days).
+    kw = os.environ.get("IG_DM_KW", "BOOK").strip()
+    url = os.environ.get("OFFER_URL", "").strip()
+    if kw and url:
+        hit = re.compile(rf"\b{re.escape(kw)}\b", re.I)
+        dm_state = set(state.get("dm", []))
+        for c in [t for t in todo if hit.search(t["text"]) and t["id"] not in dm_state]:
+            es = bool(re.search(r"[áéíóúñ¿¡]|\b(gracias|quiero|libro|por favor|hola)\b", c["text"], re.I))
+            msg = (f"¡Aquí tienes el e-book gratis de Kevin! \U0001F4D6 {url}\n(Enlace de afiliado.) "
+                   f"¿Qué idea del video te llegó más?" if es else
+                   f"Here's Kevin's free e-book, as promised \U0001F4D6 {url}\n(Affiliate link.) "
+                   f"Which idea from the video hit you most?")
+            print(f"DM to @{c['user']} for comment {c['text'][:60]!r}")
+            dm_state.add(c["id"])
+            done.add(c["id"])
+            if DRY:
+                continue
+            r = requests.post(f"{G}/{ig}/messages", timeout=60, json={
+                "recipient": {"comment_id": c["id"]}, "message": {"text": msg},
+                "access_token": os.environ["IG_ACCESS_TOKEN"]}).json()
+            if r.get("message_id") or r.get("recipient_id"):
+                pub = "¡Te lo envié por mensaje! \U0001F4E9" if es else "Sent it to your messages! \U0001F4E9"
+                requests.post(f"{G}/{c['id']}/replies", timeout=60,
+                              data={"message": pub, "access_token": os.environ["IG_ACCESS_TOKEN"]})
+                AC.log(f"dm sent to @{c['user']}")
+            else:
+                AC.log(f"dm refused: {str(r)[:200]}")
+        state["dm"] = sorted(dm_state)[-3000:]
+        todo = [t for t in todo if t["id"] not in dm_state]
     todo = todo[:MAX_PER_RUN]
     AC.log(f"ig replies: {len(todo)} new comment(s)")
     if not todo:
+        if not DRY:
+            json.dump(state, open(STATE, "w"), indent=0)
         return 0
     sysmsg = ("You reply to Instagram comments for @thesuccessclubco, a page sharing Kevin Trudeau's "
               "teachings on success and money mindset. Write like a warm, real person: 1-2 short "

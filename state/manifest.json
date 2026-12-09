@@ -11094,7 +11094,10 @@
    "bytes": 11424651,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-09T18:31",
+   "cta_keyword": "GOALS",
+   "cta_variant": 3
   },
   {
    "file": "KT_MANIFESTING30/01_actionattitude_33s.mp4",
@@ -11102,7 +11105,10 @@
    "bytes": 8845236,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-09T13:07",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_MANIFESTING30/02_liberacebelief_47s.mp4",
@@ -11110,7 +11116,10 @@
    "bytes": 12655870,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-10T07:10",
+   "cta_keyword": "GOALS",
+   "cta_variant": 4
   },
   {
    "file": "KT_MINDSET57/01_brokerules_46s.mp4",
@@ -11118,7 +11127,10 @@
    "bytes": 16130697,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-09T13:16",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   },
   {
    "file": "KT_WEALTH53/01_awarenessactivates_35s.mp4",
@@ -11126,7 +11138,10 @@
    "bytes": 11283551,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-09T15:58",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   }
  ],
  "replan_v": 3

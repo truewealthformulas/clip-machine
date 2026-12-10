@@ -65,7 +65,7 @@ def main():
         gap_h = float(os.environ.get("TT_MIN_GAP_H", "2"))
         times = [str(c.get("tt_extra_at")) for c in sent if str(c.get("tt_extra")) == "sent"]
         times += [str(c.get("posted_at") or "") for c in man["clips"]
-                  if str((c.get("status") or {}).get("tiktok") or "").lower().startswith(("posted", "in your tiktok inbox"))
+                  if str((c.get("status") or {}).get("tiktok") or "").lower().startswith(("posted", "in your tiktok inbox", "sent to buffer"))
                   and str(c.get("posted_at") or "").startswith(today) and not c.get("tt_extra_at")]
         if len(times) >= cap:
             log(f"TikTok already has {len(times)}/{cap} today")
@@ -107,7 +107,7 @@ def main():
     m2 = engine.load()
     c2 = next(x for x in m2["clips"] if x["file"] == clip["file"])
     c2.setdefault("status", {})["tiktok"] = res
-    ok = any(k in res for k in ("inbox", "posted", "rocess"))
+    ok = any(k in res for k in ("inbox", "posted", "rocess", "buffer"))
     c2["tt_extra"] = "sent" if ok else f"failed - {res[:80]}"
     c2["tt_extra_at"] = now.strftime("%Y-%m-%dT%H:%M")
     c2["tt_extra_slot"] = slot

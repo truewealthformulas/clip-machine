@@ -276,7 +276,7 @@ def main():
                 if clip.get("repost_of") and plat != "tiktok":
                     side_held[plat] = f"held - repost, already on {plat.title()} once"
                     continue
-                ok_word = ("posted", "in your tiktok inbox") if plat == "tiktok" else ("posted",)
+                ok_word = ("posted", "in your tiktok inbox", "sent to buffer") if plat == "tiktok" else ("posted",)
                 done = [c.get("posted_at") or "" for c in board
                         if str((c.get("status") or {}).get(plat) or "").lower().startswith(ok_word)
                         and (c.get("posted_at") or "").startswith(today)]

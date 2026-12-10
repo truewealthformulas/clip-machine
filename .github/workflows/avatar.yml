@@ -1,0 +1,107 @@
+# The AI reactor, take 2 (10 Dec 2026, the owner: "professional AI avatar like
+# the big Kevin fan page, free"). FREE route: Wan 2.2 14B image-to-video on a
+# public Hugging Face Space (free GPU). Start frame = end frame = our fictional
+# man's photo, so every clip loops seamlessly under Kevin. Clips go to the media
+# release as AVATAR--<photo>--<mood>.mp4. Photos: factory/reactor/*.png|jpg.
+# Optional secret HF_TOKEN (a free Hugging Face account) gives more free GPU time.
+name: avatar
+on:
+  workflow_dispatch:
+    inputs:
+      photos:
+        description: "Photo names in factory/reactor (comma list, empty = all)"
+        default: ""
+      moods:
+        description: "Moods (listen,impressed,laugh,note,lean)"
+        default: "listen,impressed,laugh"
+      seconds:
+        description: "Clip length (s)"
+        default: "5"
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      PHOTOS: ${{ github.event.inputs.photos }}
+      MOODS: ${{ github.event.inputs.moods }}
+      SECS: ${{ github.event.inputs.seconds }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q gradio_client
+      - name: Make the avatar clips
+        shell: python
+        run: |
+          import os, glob, shutil, subprocess, time, traceback
+          from gradio_client import Client, handle_file
+          BASE = ("A successful well-dressed man sits in a modern studio, {act}. "
+                  "Natural blinking, relaxed breathing, small realistic head movement, "
+                  "mouth closed, he does not speak. Static locked-off camera, "
+                  "photorealistic, natural skin, soft studio light, 4K.")
+          ACT = {
+            "listen": "listening closely to someone off-camera, gently nodding, a slight warm smile",
+            "impressed": "raising his eyebrows, impressed by what he hears, then nodding slowly",
+            "laugh": "smiling and laughing softly with his mouth closed, nodding in agreement",
+            "note": "listening and thinking, touching his chin, then nodding with a knowing look",
+            "lean": "leaning slightly forward, very interested, eyes focused, then nodding",
+          }
+          NEG = ("talking, speaking, open mouth, lip movement, text, subtitles, watermark, "
+                 "blurry, distorted face, extra fingers, deformed hands, camera shake, cartoon")
+          photos = [p.strip() for p in os.environ.get("PHOTOS", "").split(",") if p.strip()]
+          files = sorted(glob.glob("factory/reactor/*.png") + glob.glob("factory/reactor/*.jpg"))
+          if photos:
+              files = [f for f in files if os.path.splitext(os.path.basename(f))[0] in photos]
+          moods = [m.strip() for m in (os.environ.get("MOODS") or "listen").split(",") if m.strip() in ACT]
+          secs = float(os.environ.get("SECS") or 5)
+          tok = os.environ.get("HF_TOKEN") or None
+          spaces = ["Upsampler/wan-2-2-14b-image-to-video",
+                    "Tinchote/wan-2-2-14b-image-to-video",
+                    "EngelSanz07/wan-2-2-14b-image-to-video"]
+          def client():
+              for s in spaces:
+                  try:
+                      try:
+                          return s, Client(s, token=tok) if tok else Client(s)
+                      except TypeError:
+                          return s, Client(s, hf_token=tok)
+                  except Exception as e:
+                      print("space down:", s, str(e)[:150])
+              raise SystemExit("no space reachable")
+          name, cl = client()
+          print("using", name, "| photos:", [os.path.basename(f) for f in files], "| moods:", moods)
+          made = 0
+          for f in files:
+              for m in moods:
+                  out = f"/tmp/AVATAR--{os.path.splitext(os.path.basename(f))[0]}--{m}.mp4"
+                  for attempt in range(2):
+                      try:
+                          t = time.time()
+                          r = cl.predict(input_image=handle_file(f), prompt=BASE.format(act=ACT[m]),
+                                         steps=6, negative_prompt=NEG, duration_seconds=secs,
+                                         guidance_scale=1, guidance_scale_2=1, seed=42,
+                                         randomize_seed=True, end_image=handle_file(f),
+                                         api_name="/generate_video")
+                          v = r[0] if isinstance(r, (list, tuple)) else r
+                          if isinstance(v, dict):
+                              v = v.get("video") or v.get("path") or v.get("value")
+                          shutil.copy(v, out)
+                          subprocess.run(["gh", "release", "upload", "media", out, "-R",
+                                          os.environ["GITHUB_REPOSITORY"], "--clobber"], check=True)
+                          print(f"OK {os.path.basename(out)} in {time.time()-t:.0f}s", flush=True)
+                          made += 1
+                          break
+                      except Exception as e:
+                          msg = str(e)
+                          print(f"FAIL {os.path.basename(out)} try {attempt+1}: {msg[:300]}", flush=True)
+                          if "quota" in msg.lower() or "gpu" in msg.lower():
+                              print("free GPU quota reached for now - stop", flush=True)
+                              raise SystemExit(0 if made else 1)
+                          time.sleep(20)
+          print("made", made, "clip(s)")
+          if not made:
+              raise SystemExit(1)

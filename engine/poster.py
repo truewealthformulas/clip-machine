@@ -1305,6 +1305,200 @@ def _tt_saved(write=None):
         return None
 
 
+# ------------------------------------------------------------ TikTok through Buffer
+# Ported 10 Dec 2026 from the Affiliate Factory kit (owner: "publish direct on TikTok"). 1.7.0, from the live accounts (WB 4 Dec, KT 5 Dec). TikTok's own API only drops clips in
+# the member's TikTok drafts, where they tap Post on each one. Buffer's FREE plan (3 channels) publishes
+# to TikTok by itself: tested 4 Dec, a WB clip went live with no tap. Each member uses THEIR OWN Buffer
+# (buffer_key.py: the paste box stores BUFFER_API_KEY and finds the org + TikTok channel). It is on only
+# when TIKTOK_VIA=buffer AND the key + channel + org are set; unset = drafts exactly as before. Any Buffer
+# failure falls back to the drafts, so a clip is never lost. Docs: developers.buffer.com (tus upload,
+# createPost shareNow). Buffer itself allows 25 posts a day per channel; TikTok's 5-a-day guard in
+# run_once.py counts these posts too (tiktok_buffer_at).
+BUFFER_API = "https://api.buffer.com"
+BUFFER_UP = "https://uploads.buffer.com/uploads"
+
+
+def _buf_prefix(clip):
+    """Whose Buffer a clip uses: the main account reads the bare TIKTOK_VIA / BUFFER_*; any other brand
+    ONLY its own (X_BUFFER_API_KEY ...), never borrowed."""
+    p = cred_prefix(brand_of(clip)) if brand_of(clip) else ""
+    return "" if (not p or p in FALLBACK_BRANDS) else p + "_"
+
+
+def _buffer_ids(key):
+    """10 Dec 2026: the org + TikTok channel are found from the key itself (one call each), so the owner
+    only stores BUFFER_API_KEY. BUFFER_ORG_ID / BUFFER_TIKTOK_CHANNEL still win when set."""
+    who = _buffer_gql(key, "{ account { organizations { id name } } }")
+    for o in ((who.get("data") or {}).get("account") or {}).get("organizations") or []:
+        got = _buffer_gql(key, "query($o:OrganizationId!){ channels(input:{organizationId:$o}) { id name service } }",
+                          {"o": o["id"]})
+        for c in (got.get("data") or {}).get("channels") or []:
+            if c.get("service") == "tiktok":
+                print(f"  buffer: TikTok channel @{c.get('name')} found", flush=True)
+                return o["id"], c["id"]
+    print(f"  buffer: no TikTok channel in this Buffer ({str(who)[:120]})", flush=True)
+    return "", ""
+
+
+def _buffer_on(clip):
+    return os.environ.get(_buf_prefix(clip) + "TIKTOK_VIA", "").strip().lower() == "buffer"
+
+
+def _ffmpeg():
+    """An ffmpeg this machine has: the system's, or the one pip brings (imageio-ffmpeg, fetched only when a
+    Buffer post needs it, so a copy without Buffer runs exactly as before)."""
+    import shutil
+    import subprocess
+    import sys
+    if shutil.which("ffmpeg"):
+        return shutil.which("ffmpeg")
+    for attempt in (0, 1):
+        try:
+            import imageio_ffmpeg
+            return imageio_ffmpeg.get_ffmpeg_exe()
+        except Exception:
+            if attempt == 0:
+                subprocess.run([sys.executable, "-m", "pip", "install", "-q", "imageio-ffmpeg"],
+                               capture_output=True, timeout=300)
+    return None
+
+
+def _tt_full_quality(path):
+    """THE BUFFER COPY: FULL QUALITY, BUILT TO SURVIVE TIKTOK (live accounts, 25 Nov + 5 Dec 2026).
+    Measured on TikTok's own served files: clips sent at 3 Mb/s came back 720x1280 only; the factory's
+    1080x1920 file sent at full quality keeps a 1080x1920 copy. A Buffer post never goes through a phone,
+    so it goes at the factory's own export standard: crf 17, 12 Mb/s ceiling, 192k sound. The rest is the
+    phone-safe recipe that stopped TikTok freezing clips mid-way (H.264 High 4.1, constant 30 fps, a
+    keyframe every second, faststart). Drafts keep the file exactly as before. If the copy fails, the
+    clip itself goes (it is the same picture)."""
+    import subprocess
+    import tempfile
+    ff = _ffmpeg()
+    if not ff:
+        return path
+    out = os.path.join(tempfile.mkdtemp(), "tt_" + os.path.basename(path))
+    try:
+        r = subprocess.run([ff, "-y", "-loglevel", "error", "-i", path, "-map", "0:v:0", "-map", "0:a:0?",
+                            "-r", "30", "-fps_mode", "cfr",
+                            "-c:v", "libx264", "-profile:v", "high", "-level:v", "4.1", "-preset", "medium",
+                            "-crf", "17", "-maxrate", "12M", "-bufsize", "24M",
+                            "-g", "30", "-keyint_min", "30", "-sc_threshold", "0", "-flags", "+cgop",
+                            "-pix_fmt", "yuv420p",
+                            "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+                            "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2",
+                            "-movflags", "+faststart", out],
+                           capture_output=True, text=True, timeout=1500)
+        if r.returncode or not os.path.exists(out) or os.path.getsize(out) < 0.15 * os.path.getsize(path):
+            print(f"  buffer: full-quality copy failed ({(r.stderr or '').strip()[:120]}) - sending the clip itself", flush=True)
+            return path
+        return out
+    except Exception as e:
+        print(f"  buffer: full-quality copy failed ({type(e).__name__}) - sending the clip itself", flush=True)
+        return path
+
+
+def _buffer_gql(key, q, v=None):
+    r = requests.post(BUFFER_API, json={"query": q, "variables": v or {}}, timeout=T,
+                      headers={"Authorization": "Bearer " + key})
+    return _j(r)
+
+
+def _buffer_upload(key, org, path):
+    """Upload a file to Buffer (tus) and return the asset id, or raise."""
+    import base64
+    size = os.path.getsize(path)
+    meta = ",".join(f"{k} {base64.b64encode(v.encode()).decode()}"
+                    for k, v in (("filename", os.path.basename(path)), ("organizationId", org)))
+    head = {"Authorization": "Bearer " + key, "Tus-Resumable": "1.0.0", "Upload-Metadata": meta,
+            "Upload-Length": str(size)}
+    part = 48 * 1024 * 1024
+    if size <= part:                     # one request carries the whole file
+        with open(path, "rb") as fh:
+            r = requests.post(BUFFER_UP, data=fh.read(), timeout=T * 8,
+                              headers={**head, "Content-Type": "application/offset+octet-stream"})
+        if r.status_code != 201:
+            raise RuntimeError(f"upload {r.status_code}: {r.text[:160]}")
+        return r.json()["id"]
+    r = requests.post(BUFFER_UP, headers=head, timeout=T)           # bigger: create, then send in parts
+    loc = r.headers.get("Location", "")
+    if r.status_code != 201 or not loc:
+        raise RuntimeError(f"upload create {r.status_code}: {r.text[:160]}")
+    if loc.startswith("/"):
+        loc = "https://uploads.buffer.com" + loc
+    off, last = 0, None
+    with open(path, "rb") as fh:
+        while off < size:
+            blob = fh.read(part)
+            last = requests.patch(loc, data=blob, timeout=T * 8, headers={
+                "Authorization": "Bearer " + key, "Tus-Resumable": "1.0.0", "Upload-Offset": str(off),
+                "Content-Type": "application/offset+octet-stream"})
+            if last.status_code not in (200, 201, 204):
+                raise RuntimeError(f"upload part at {off} {last.status_code}: {last.text[:160]}")
+            off += len(blob)
+    return last.json()["id"]
+
+
+def tiktok_via_buffer(path, caption, clip=None):
+    """Publish on TikTok through the member's own Buffer. Returns ("posted", link), a "sent to Buffer"
+    status, or None when Buffer is off or failed (the caller then sends the clip to the drafts)."""
+    if not _buffer_on(clip):
+        return None
+    _p = _buf_prefix(clip)
+    key, chan, org = (os.environ.get(_p + k, "").strip() for k in ("BUFFER_API_KEY", "BUFFER_TIKTOK_CHANNEL", "BUFFER_ORG_ID"))
+    if key and not (chan and org):
+        try:
+            org, chan = _buffer_ids(key)
+        except Exception as e:
+            print(f"  buffer: could not read the channel ({type(e).__name__})", flush=True)
+    if not (key and chan and org):
+        print(f"  buffer: {_p}TIKTOK_VIA=buffer but key/channel/org missing - drafts as before", flush=True)
+        return None
+    # FEW CALLS: Buffer's free plan allows 1,000 API calls a month PER CHANNEL (developers.buffer.com,
+    # api-limits, read 5 Dec 2026). 5 TikToks a day = 150 posts a month, so a post may cost ~6 calls: no
+    # separate daily-limit question (a full day makes createPost refuse, and that falls back to the drafts),
+    # one never-twice check, one createPost, and a read-back once a minute for 4 minutes.
+    try:
+        # NEVER TWICE: a clip whose caption opens like one Buffer already sent is that clip.
+        need = (body_lines(caption) or [""])[0][:45].lower()
+        if len(need) >= 12:
+            seen = _buffer_gql(key, """query($o:OrganizationId!,$c:ChannelId!){ posts(first:30, input:{ organizationId:$o
+                   filter:{ channelIds:[$c] } }) { edges { node { status text externalLink } } } }""", {"o": org, "c": chan})
+            for e in ((seen.get("data") or {}).get("posts") or {}).get("edges", []):
+                n = e["node"]
+                if n.get("status") == "sent" and need in (n.get("text") or "").lower():
+                    print("  buffer: already on TikTok - not posting it twice", flush=True)
+                    return "posted", n.get("externalLink") or ""
+        asset = _buffer_upload(key, org, _tt_full_quality(path))
+        r = _buffer_gql(key, """mutation($t:String!,$c:ChannelId!,$a:AssetId!){ createPost(input:{ text:$t channelId:$c
+              schedulingType:automatic mode:shareNow assets:[{ video:{ id:$a metadata:{ thumbnailOffset:1000 } } }] }) {
+              ... on PostActionSuccess { post { id status } } ... on MutationError { message } } }""",
+                        {"t": caption[:2200], "c": chan, "a": asset})
+        post = ((r.get("data") or {}).get("createPost") or {}).get("post")
+        if not post:
+            why = ((r.get("data") or {}).get("createPost") or {}).get("message") or str(r.get("errors") or r)
+            print(f"  buffer: createPost refused - {str(why)[:200]} - drafts as before", flush=True)
+            return None
+        q = """query($o:OrganizationId!,$c:ChannelId!){ posts(first:10, input:{ organizationId:$o
+               filter:{ channelIds:[$c] } }) { edges { node { id status externalLink error { message } } } } }"""
+        for _ in range(4):
+            time.sleep(60)
+            for e in ((_buffer_gql(key, q, {"o": org, "c": chan}).get("data") or {}).get("posts") or {}).get("edges", []):
+                n = e["node"]
+                if n["id"] != post["id"]:
+                    continue
+                if n["status"] == "sent" and n.get("externalLink"):
+                    return "posted", n["externalLink"]
+                if n["status"] == "error":
+                    msg = ((n.get("error") or {}).get("message") or "")[:140]
+                    print(f"  buffer: TikTok refused it - {msg} - drafts as before", flush=True)
+                    return None
+        # Never the word "processing" here: that marks a DRAFT waiting for the member's tap on the board.
+        return f"sent to Buffer - publishing by itself, not confirmed live after 4 min (Buffer post {post['id']})"
+    except Exception as e:
+        print(f"  buffer: {type(e).__name__}: {str(e)[:160]} - drafts as before", flush=True)
+        return None
+
+
 def tiktok(path, caption, public_url, clip=None):
     # 15 Nov 2026: TikTok gets its own cut (classic black-and-title look), made
     # by factory/cinematic.py as <asset>__tt.mp4. Falls back to the main file.
@@ -1319,6 +1513,11 @@ def tiktok(path, caption, public_url, clip=None):
                 path = p2
         except Exception:
             pass
+    # 10 Dec 2026: Buffer (free) publishes to TikTok by itself when BUFFER_API_KEY + TIKTOK_VIA=buffer
+    # are set; any Buffer problem falls back to the inbox drafts below, so a clip is never lost.
+    _bf = tiktok_via_buffer(path, caption, clip)
+    if _bf:
+        return _bf
     brand = brand_of(clip)
     main_acct = cred_prefix(brand) in FALLBACK_BRANDS or not brand
     saved = _tt_saved() if main_acct else None

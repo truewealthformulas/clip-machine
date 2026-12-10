@@ -11384,12 +11384,26 @@
    "file": "KT_SUCCESS67/01_stayslonger_35s.mp4",
    "caption": "Einstein said it isn't that he's so smart. He just stays with problems longer.\n\nKevin Trudeau shares an axiom from his book Nuggets of Gold: do the right things long enough, consistently. That is the definition of persistence.\n\nWhen you are committed, impossible stops being a word that applies to you.\n\nSmart is not the difference. Staying power is.\n\nWhere in your life could you simply stay longer?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "bytes": 11108889,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "held - Tiktok spaced 1.2h apart"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-10T13:18",
    "cta_keyword": "GOALS",
-   "cta_variant": 3
+   "cta_variant": 3,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2220287425194153/",
+    "instagram": "https://www.instagram.com/reel/DgxzS6sMd13/",
+    "youtube": "https://youtube.com/shorts/B8kU18QyyC0"
+   },
+   "caption_at_post": "Einstein said it isn't that he's so smart. He just stays with problems longer.\n\nKevin Trudeau shares an axiom from his book Nuggets of Gold: do the right things long enough, consistently. That is the definition of persistence.\n\nWhen you are committed, impossible stops being a word that applies to you.\n\nSmart is not the difference. Staying power is.\n\nWhere in your life could you simply stay longer?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
+   "posted_at": "2026-12-10T13:32"
   },
   {
    "file": "KT_WEALTH55/01_gymexcuse_54s.mp4",
@@ -11398,7 +11412,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-10T13:18",
+   "scheduled_at": "2026-12-10T14:15",
    "cta_keyword": "GOALS",
    "cta_variant": 2
   }

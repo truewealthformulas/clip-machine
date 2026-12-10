@@ -1480,8 +1480,10 @@ def tiktok_via_buffer(path, caption, clip=None):
             return None
         q = """query($o:OrganizationId!,$c:ChannelId!){ posts(first:10, input:{ organizationId:$o
                filter:{ channelIds:[$c] } }) { edges { node { id status externalLink error { message } } } } }"""
-        for _ in range(4):
-            time.sleep(60)
+        # 10 Dec 2026: ONE read-back after 150 s (not 4), so a post costs ~3 API calls and 10 TikToks a day
+        # (~900 calls a month) stays under Buffer's free 1,000 a month.
+        for _ in range(1):
+            time.sleep(150)
             for e in ((_buffer_gql(key, q, {"o": org, "c": chan}).get("data") or {}).get("posts") or {}).get("edges", []):
                 n = e["node"]
                 if n["id"] != post["id"]:
@@ -1493,7 +1495,7 @@ def tiktok_via_buffer(path, caption, clip=None):
                     print(f"  buffer: TikTok refused it - {msg} - drafts as before", flush=True)
                     return None
         # Never the word "processing" here: that marks a DRAFT waiting for the member's tap on the board.
-        return f"sent to Buffer - publishing by itself, not confirmed live after 4 min (Buffer post {post['id']})"
+        return f"sent to Buffer - publishing by itself, not confirmed live after 2.5 min (Buffer post {post['id']})"
     except Exception as e:
         print(f"  buffer: {type(e).__name__}: {str(e)[:160]} - drafts as before", flush=True)
         return None

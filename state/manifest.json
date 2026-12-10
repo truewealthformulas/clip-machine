@@ -11262,7 +11262,13 @@
    "caption": "What if owning more never had to cost you your peace?\n\nKevin Trudeau says that if you live life without attachment, you are free. You can have things, make money and enjoy every pleasure this world offers.\n\nHis simple trick is not to be attached to the physical things. Love people and use things, never the other way around.\n\nWhich do you catch yourself doing more, loving things or loving people?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #freedom #money #happiness",
    "bytes": 15799981,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "held - Youtube limited to 5 a day",
+    "facebook": "held - Facebook limited to 5 a day",
+    "tiktok": "held - Tiktok limited to 5 a day"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-09T20:24",
    "cta_keyword": "GOALS",
@@ -11277,7 +11283,13 @@
    "cine_cover": 20,
    "tiktok_file": "KT_SPIRITUALITY--02_loveuseit_38s__tt.mp4",
    "ig_file": "KT_SPIRITUALITY--02_loveuseit_38s__ig.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dgv-HeXtNUI/"
+   },
+   "caption_at_post": "What if owning more never had to cost you your peace?\n\nKevin Trudeau says that if you live life without attachment, you are free. You can have things, make money and enjoy every pleasure this world offers.\n\nHis simple trick is not to be attached to the physical things. Love people and use things, never the other way around.\n\nWhich do you catch yourself doing more, loving things or loving people?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #freedom #money #happiness",
+   "posted_at": "2026-12-09T20:28"
   }
  ],
  "replan_v": 3

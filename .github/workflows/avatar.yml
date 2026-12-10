@@ -34,6 +34,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: pip install -q gradio_client
+      - run: sudo apt-get install -y -qq ffmpeg > /dev/null || true
       - name: Make the avatar clips
         shell: python
         run: |
@@ -96,10 +97,11 @@ jobs:
           name, cl = client()
           print("using", name, "| photos:", [os.path.basename(f) for f in files], "| moods:", moods)
           made = 0
+          tried = set()
           for f in files:
               for m in moods:
                   out = f"/tmp/AVATAR--{os.path.splitext(os.path.basename(f))[0]}--{m}.mp4"
-                  for attempt in range(2):
+                  for attempt in range(4):
                       try:
                           t = time.time()
                           r = cl.predict(input_image=handle_file(f), prompt=BASE.format(act=ACT[m]),
@@ -110,9 +112,13 @@ jobs:
                           v = r[0] if isinstance(r, (list, tuple)) else r
                           if isinstance(v, dict):
                               v = v.get("video") or v.get("path") or v.get("value")
-                          subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", v, "-vf", FINISH,
-                                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
-                                          "-pix_fmt", "yuv420p", "-an", out], check=True)
+                          try:
+                              subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", v, "-vf", FINISH,
+                                              "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
+                                              "-pix_fmt", "yuv420p", "-an", out], check=True)
+                          except Exception as fe:
+                              print("finish step skipped (raw clip kept):", str(fe)[:120], flush=True)
+                              shutil.copy(v, out)
                           subprocess.run(["gh", "release", "upload", "media", out, "-R",
                                           os.environ["GITHUB_REPOSITORY"], "--clobber"], check=True)
                           print(f"OK {os.path.basename(out)} in {time.time()-t:.0f}s", flush=True)
@@ -122,8 +128,20 @@ jobs:
                           msg = str(e)
                           print(f"FAIL {os.path.basename(out)} try {attempt+1}: {msg[:300]}", flush=True)
                           if "quota" in msg.lower() or "gpu" in msg.lower():
-                              print("free GPU quota reached for now - stop", flush=True)
-                              raise SystemExit(0 if made else 1)
+                              tried.add(name)
+                              left = [x for x in spaces if x not in tried]
+                              nxt = None
+                              for x in left:
+                                  try:
+                                      nxt = (x, Client(x, token=tok) if tok else Client(x)); break
+                                  except Exception as ce:
+                                      tried.add(x); print("space down:", x, str(ce)[:120])
+                              if not nxt:
+                                  print("free GPU quota reached for now - stop", flush=True)
+                                  raise SystemExit(0 if made else 1)
+                              name, cl = nxt
+                              print("quota hit - switching to", name, flush=True)
+                              continue
                           time.sleep(20)
           print("made", made, "clip(s)")
           if not made:

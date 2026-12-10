@@ -12,8 +12,8 @@ on:
         description: "Photo names in factory/reactor (comma list, empty = all)"
         default: ""
       moods:
-        description: "Moods (think,alive,nod,listen,impressed,laugh,note,lean)"
-        default: "think,alive,nod"
+        description: "Moods (react,smile,think,alive,wow,nod,listen,impressed,laugh,note,lean)"
+        default: "react,smile,think,wow"
       seconds:
         description: "Clip length (s)"
         default: "5"
@@ -45,13 +45,16 @@ jobs:
           BASE = ("Real handheld smartphone video of a real man sitting at home, {act}. "
                   "He keeps moving the whole time like a real person: shifts his shoulders, "
                   "turns and tilts his head, breathes visibly, glances away and back, "
-                  "natural blinking. Mouth closed, he does not speak. "
+                  "natural blinking, a very expressive face that clearly reacts. He does not speak or say words. "
                   "Unretouched natural skin with pores, fine lines and slight redness, "
                   "a few stray hairs, natural window light with soft shadows, "
                   "slight camera sway, realistic phone video, not CGI.")
           ACT = {
-            "think": "listening, then he slowly closes his eyes for about two seconds as if thinking deeply, takes a calm breath, opens his eyes and nods slowly in agreement",
-            "alive": "listening with interest, he shifts in his seat, tilts his head to one side, looks down for a moment, then back to the speaker with a small closed-mouth smile and a nod",
+            "react": "really reacting to what he hears: his face lights up into a big genuine smile, he nods several times, tilts his head, raises his eyebrows, smiles again and nods",
+            "smile": "a warm genuine smile spreads across his face, eyes crinkling, he nods slowly, looks down for a second, then back up still smiling",
+            "wow": "surprised and impressed, his eyebrows go up, he pulls his head back slightly, shakes his head slowly in amazement with a big smile, then nods",
+            "think": "listening, then he slowly closes his eyes for about two seconds as if thinking deeply, takes a calm breath, opens his eyes, smiles and nods in agreement",
+            "alive": "listening with interest, he shifts in his seat, tilts his head to one side, looks down for a moment, then back to the speaker with a big smile and a clear nod",
             "nod": "nodding yes again and again, slow clear up-and-down head nods of agreement as if saying uh-huh, lips together, gentle closed-mouth smile, eyes on the speaker off-camera",
             "listen": "listening closely to someone off-camera, gently nodding, a slight warm smile",
             "impressed": "raising his eyebrows, impressed by what he hears, then nodding slowly",
@@ -59,8 +62,8 @@ jobs:
             "note": "listening and thinking, touching his chin, then nodding with a knowing look",
             "lean": "leaning slightly forward, very interested, eyes focused, then nodding",
           }
-          NEG = ("talking, speaking, open mouth, lip movement, text, subtitles, watermark, "
-                 "frozen, static pose, mannequin, staring without blinking, "
+          NEG = ("talking, speaking, saying words, lip sync, text, subtitles, watermark, "
+                 "frozen, static pose, mannequin, blank expression, staring without blinking, "
                  "plastic skin, airbrushed, waxy, overly smooth, perfect symmetry, CGI, 3D render, "
                  "uncanny, blurry, distorted face, extra fingers, deformed hands, cartoon")
           # real-camera finish: handheld sway, slow drift, light grain, soft vignette

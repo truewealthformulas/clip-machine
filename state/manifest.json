@@ -674,7 +674,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261013200505DE252BA399A49B8673D0'}"
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-10-13T15:24",
@@ -690,7 +690,9 @@
    "caption_at_post": "The two most powerful words you say every day, usually without thinking.\n\nKevin explains that whatever you put after \"I am\" is taken by your mind as a statement about your whole being. \"I am a loser.\" \"I am a shy person.\"\n\nSay it often enough and it becomes a fact about yourself. It won't change until you change the words first.\n\nIt's a small habit to notice, and you can start today.\n\nWhat do you usually say after \"I am\"?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #words #kevintrudeau",
    "posted_at": "2026-10-13T16:05",
    "tiktok_file": "KT_WORDS--01_twowordsiam_56s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-10T16:58",
+   "tt_extra_slot": "fill 16:58"
   },
   {
    "file": "KT_MANIFESTING/01_failurehabits_39s.mp4",

@@ -119,6 +119,8 @@ jobs:
           TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           TIKTOK_VIA: "buffer"
+          BUFFER_ORG_ID: "6b1abe6412e23b26f80319f4"
+          BUFFER_TIKTOK_CHANNEL: "6b1ac0cd5ead0a865d82e3eb"   # @thesuccessclubco only
           TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
           TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
           FACTORY_KEY: ${{ secrets.FACTORY_KEY }}      # decrypts state/tiktok_token.enc
@@ -167,6 +169,8 @@ jobs:
           TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           TIKTOK_VIA: "buffer"
+          BUFFER_ORG_ID: "6b1abe6412e23b26f80319f4"
+          BUFFER_TIKTOK_CHANNEL: "6b1ac0cd5ead0a865d82e3eb"   # @thesuccessclubco only
           TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
           TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
           FACTORY_KEY: ${{ secrets.FACTORY_KEY }}      # decrypts state/tiktok_token.enc

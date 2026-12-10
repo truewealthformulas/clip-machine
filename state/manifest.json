@@ -11145,8 +11145,14 @@
    "file": "KT_MANIFESTING30/02_liberacebelief_47s.mp4",
    "caption": "One book a famous entertainer said shaped his success.\n\nKevin Trudeau tells how Liberace held up a book on his TV show and said he was once unknown. He credited his success to The Magic of Believing by Claude Bristol.\n\nKevin says the lesson is to believe in your dream and in yourself, with real confidence that what you want will happen. He admits that is easier said than done.\n\nWhat would change if you truly believed in your own dream?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #confidence #success #kevintrudeau",
    "bytes": 14381702,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "uploaded but TikTok still processing after ~40s - last status PROCESSING_UPLOAD"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-10T07:10",
    "cta_keyword": "GOALS",
@@ -11162,7 +11168,16 @@
    "tiktok_file": "KT_MANIFESTING30--02_liberacebelief_47s__tt.mp4",
    "ig_file": "KT_MANIFESTING30--02_liberacebelief_47s__ig.mp4",
    "yt_file": "KT_MANIFESTING30--02_liberacebelief_47s__yt.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1718096779979769/",
+    "instagram": "https://www.instagram.com/reel/DgxIl0JB8Pr/",
+    "youtube": "https://youtube.com/shorts/mmnv5gwUNlI"
+   },
+   "caption_at_post": "One book a famous entertainer said shaped his success.\n\nKevin Trudeau tells how Liberace held up a book on his TV show and said he was once unknown. He credited his success to The Magic of Believing by Claude Bristol.\n\nKevin says the lesson is to believe in your dream and in yourself, with real confidence that what you want will happen. He admits that is easier said than done.\n\nWhat would change if you truly believed in your own dream?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #confidence #success #kevintrudeau",
+   "posted_at": "2026-12-10T07:19",
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/159"
   },
   {
    "file": "KT_MINDSET57/01_brokerules_46s.mp4",

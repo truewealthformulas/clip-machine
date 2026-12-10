@@ -9,7 +9,7 @@ on:
     inputs:
       seconds:
         description: "Length of each test clip (s)"
-        default: "8"
+        default: "5"
 permissions:
   contents: write
 jobs:
@@ -35,28 +35,29 @@ jobs:
         run: |
           S=${{ inputs.seconds }}
           mkdir -p /tmp/drv
-          ffmpeg -loglevel error -y -i lp/assets/examples/driving/d6.mp4 -t $S -an /tmp/drv/d6.mp4
-          ffmpeg -loglevel error -y -i lp/assets/examples/driving/d0.mp4 -t $S -an /tmp/drv/d0.mp4
+          ffmpeg -loglevel error -y -i lp/assets/examples/driving/d6.mp4 -t $S -an -r 12 /tmp/drv/d6.mp4
+          ffmpeg -loglevel error -y -i lp/assets/examples/driving/d0.mp4 -t $S -an -r 12 /tmp/drv/d0.mp4
           curl -sSLf -o /tmp/k.mp4 https://github.com/truewealthformulas/clip-machine/releases/download/media/KT_CREDIT--02_belowmeans_33s__tt.mp4
-          ffmpeg -loglevel error -y -ss 4 -i /tmp/k.mp4 -t $S -an -vf "crop=900:900:90:250,scale=512:512" /tmp/drv/kevin.mp4
-      - name: Animate
+          ffmpeg -loglevel error -y -ss 4 -i /tmp/k.mp4 -t $S -an -r 12 -vf "crop=900:900:90:250,scale=512:512" /tmp/drv/kevin.mp4
+      - name: Animate (one at a time, each uploaded as soon as it is done)
         run: |
           mkdir -p out
           cd lp
-          for s in ../factory/reactor/*.jpg ../factory/reactor/*.jpeg ../factory/reactor/*.png; do
-            [ -f "$s" ] || continue
-            for d in d6 kevin; do
-              region=all; [ "$d" = kevin ] && region=pose
-              timeout 3000 python inference.py -s "$s" -d /tmp/drv/$d.mp4 -o ../out/ --flag_force_cpu \
-                --animation_region $region --flag_crop_driving_video || echo "FAILED $s $d"
+          # 10 Dec: the first run (3 photos x 2 motions) hit the 3 h limit with
+          # nothing uploaded - now the best photo first, one motion, uploaded
+          # right away; the others only if time is left.
+          for job in "estudio-creador d6 all" "estudio-creador kevin pose" "estudio-creador-2 d6 all"; do
+            set -- $job
+            s=$(ls ../factory/reactor/$1.* 2>/dev/null | head -1); [ -n "$s" ] || continue
+            echo "== $1 / $2 ($(date +%T))"
+            timeout 2400 python inference.py -s "$s" -d /tmp/drv/$2.mp4 -o ../out/ --flag_force_cpu \
+              --animation_region $3 --flag_crop_driving_video || { echo "FAILED $1 $2"; continue; }
+            for f in ../out/*.mp4; do
+              case "$f" in *concat*|*_30.mp4) continue;; esac
+              n="REACTORTEST--$(basename "$f" | tr ' ' '_')"
+              [ -f "/tmp/up_$n" ] && continue
+              # 12 fps -> smooth 30 fps
+              ffmpeg -loglevel error -y -i "$f" -vf "minterpolate=fps=30:mi_mode=mci" -an "/tmp/$n" && gh release upload media "/tmp/$n" -R "$GITHUB_REPOSITORY" --clobber && touch "/tmp/up_$n" && echo "uploaded $n ($(date +%T))"
             done
           done
           ls -la ../out || true
-      - name: Upload test clips
-        if: always()
-        run: |
-          for f in out/*.mp4; do
-            case "$f" in *concat*) continue;; esac
-            n="REACTORTEST--$(basename "$f" | tr ' ' '_')"
-            cp "$f" "/tmp/$n" && gh release upload media "/tmp/$n" -R "$GITHUB_REPOSITORY" --clobber && echo "uploaded $n"
-          done

@@ -12,7 +12,7 @@ on:
         description: "Photo names in factory/reactor (comma list, empty = all)"
         default: ""
       moods:
-        description: "Moods (listen,impressed,laugh,note,lean)"
+        description: "Moods (nod,listen,impressed,laugh,note,lean)"
         default: "listen,impressed,laugh"
       seconds:
         description: "Clip length (s)"
@@ -44,6 +44,7 @@ jobs:
                   "mouth closed, he does not speak. Static locked-off camera, "
                   "photorealistic, natural skin, soft studio light, 4K.")
           ACT = {
+            "nod": "nodding yes again and again, slow clear up-and-down head nods of agreement as if saying uh-huh, lips together, gentle closed-mouth smile, eyes on the speaker off-camera",
             "listen": "listening closely to someone off-camera, gently nodding, a slight warm smile",
             "impressed": "raising his eyebrows, impressed by what he hears, then nodding slowly",
             "laugh": "smiling and laughing softly with his mouth closed, nodding in agreement",

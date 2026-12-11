@@ -12,8 +12,8 @@ on:
         description: "Photo names in factory/reactor (comma list, empty = all)"
         default: ""
       moods:
-        description: "Moods (listening,think_down,faint,yes,aha,ok,smile,think,react,alive,wow,nod,listen,impressed,laugh,note,lean)"
-        default: "listening,think_down,faint,yes"
+        description: "Moods (engaged,agree,smile_soft,listening,think_down,faint,yes,aha,ok,smile,think,react,alive,wow,nod,listen,impressed,laugh,note,lean)"
+        default: "engaged,agree,smile_soft,listening"
       seconds:
         description: "Clip length (s)"
         default: "5"
@@ -51,12 +51,18 @@ jobs:
                   "watching an inspiring lecture about money, health and principles for a better life "
                   "on a screen just below the camera, so his eyes look slightly below the lens; {act}. "
                   "Like a real person on a webcam he stays mostly still with tiny natural movements: "
-                  "breathing, blinking, a very slight head tilt, very small slow nods. Calm, serious and "
-                  "attentive; any smile is faint and brief. His mouth stays closed; he never talks or laughs. "
+                  "breathing, blinking, a very slight head tilt, small slow yes nods. He is engaged and "
+                  "enjoys what he hears: a warm pleasant face, bright interested eyes, gentle smiles that "
+                  "come and go. His mouth stays closed; he never talks or laughs. "
                   "Unretouched natural skin with pores and fine lines, soft warm shadows, "
                   "realistic webcam video, not CGI.")
           ACT = {
-            "listening": "listening closely to the lecture, mostly still with a calm, serious, attentive face, he tilts his head very slightly and gives one tiny slow nod",
+            # 11 Dec (owner: "looks impatient, like he does not like it - he is
+            # engaged, he likes it, he smiles, he says yes subtly").
+            "engaged": "engaged and enjoying the lecture, a warm pleasant face with bright interested eyes, a gentle smile comes and goes, he gives two small slow yes nods",
+            "agree": "he quietly agrees with what he hears: a soft smile grows, his eyebrows lift slightly with interest, he gives a few small yes nods",
+            "smile_soft": "he smiles softly as if he really likes the idea, a small nod, then keeps listening with a happy, pleasant face",
+            "listening": "listening closely with a warm, pleasant, interested face, a slight smile, he tilts his head very slightly and gives one small yes nod",
             "think_down": "he lowers his gaze for a moment as if thinking about what he just heard, then looks back up at the screen with a calm face",
             "faint": "a faint, brief half-smile of quiet agreement appears, then his face returns to calm attention with one small nod",
             # 10 Dec (owner): "too much - it is positive: a smile, a yes, an aha
@@ -76,7 +82,7 @@ jobs:
             "note": "listening and thinking, touching his chin, then nodding with a knowing look",
             "lean": "leaning slightly forward, very interested, eyes focused, then nodding",
           }
-          NEG = ("talking, speaking, saying words, lip sync, laughing, big laugh, big smile, grinning, open mouth, exaggerated expression, overacting, big nods, looking straight into the lens, text, subtitles, watermark, "
+          NEG = ("talking, speaking, saying words, lip sync, laughing, big laugh, big smile, grinning, open mouth, exaggerated expression, overacting, big nods, looking straight into the lens, bored, impatient, frowning, serious stare, looking away, looking down, text, subtitles, watermark, "
                  "frozen, static pose, mannequin, blank expression, staring without blinking, "
                  "plastic skin, airbrushed, waxy, overly smooth, perfect symmetry, CGI, 3D render, "
                  "uncanny, blurry, distorted face, extra fingers, deformed hands, cartoon")

@@ -11466,7 +11466,10 @@
    "bytes": 16809458,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-11T12:15",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_PRIORITIES10/01_mindwhilesleep_53s.mp4",
@@ -11474,7 +11477,10 @@
    "bytes": 15609825,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-11T13:00",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   }
  ],
  "replan_v": 3

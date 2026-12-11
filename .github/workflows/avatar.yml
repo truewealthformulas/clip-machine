@@ -92,6 +92,12 @@ jobs:
                     "y='(ih-oh)/2+(ih-oh)/2*0.7*sin(2*PI*t/7.3+1)+(ih-oh)/2*0.2*sin(2*PI*t/3.1)',"
                     "noise=alls=7:allf=t+u,vignette=PI/5,eq=contrast=1.03:saturation=0.96")
           photos = [p.strip() for p in os.environ.get("PHOTOS", "").split(",") if p.strip()]
+          # 11 Dec: a photo named PERSONA--... is fetched from the media release
+          # (made by the persona / persona-edit workflows), no upload needed.
+          for p in photos:
+              if p.startswith("PERSONA--"):
+                  subprocess.run(["gh", "release", "download", "media", "-R", os.environ["GITHUB_REPOSITORY"],
+                                  "-p", p + ".jpg", "-O", "factory/reactor/" + p + ".jpg", "--clobber"])
           files = sorted(glob.glob("factory/reactor/*.png") + glob.glob("factory/reactor/*.jpg"))
           if not photos:
               files = [f for f in files if os.path.basename(f).startswith("look-")] or files

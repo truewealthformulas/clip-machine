@@ -1,0 +1,74 @@
+# EDIT A REACTOR PHOTO, SAME FACE (11 Dec 2026, the owner picked PERSONA--b,
+# "the one with glasses, now put it success clothes"). FLUX Kontext on a free
+# Hugging Face Space edits only what the instruction names and keeps the face.
+# Reads a media-release image, writes the result back to the release.
+name: persona-edit
+on:
+  workflow_dispatch:
+    inputs:
+      src:
+        description: "Release image to edit"
+        default: "PERSONA--b.jpg"
+      out:
+        description: "Name for the result"
+        default: "PERSONA--b-success.jpg"
+      prompt:
+        description: "What to change"
+        default: "Change only his clothes: he now wears a well-fitted navy blazer over a crisp white open-collar shirt, looking successful and well-groomed. Remove the bright screen reflection from his glasses so his eyes are clearly visible. Keep his face, hair, expression, pose, glasses frames, lighting and the room exactly the same. Photorealistic webcam photo."
+permissions:
+  contents: write
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      SRC: ${{ github.event.inputs.src }}
+      OUT: ${{ github.event.inputs.out }}
+      PROMPT: ${{ github.event.inputs.prompt }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q gradio_client pillow
+      - run: gh release download media -R "$GITHUB_REPOSITORY" -p "$SRC" -O src.jpg
+      - name: Edit
+        shell: python
+        run: |
+          import os, subprocess
+          from gradio_client import Client, handle_file
+          from PIL import Image
+          tok = os.environ.get("HF_TOKEN") or None
+          prompt, out = os.environ["PROMPT"], os.environ["OUT"]
+          done = False
+          for name in ("black-forest-labs/FLUX.1-Kontext-Dev", "Kontext-Community/FLUX.1-Kontext-portrait"):
+              try:
+                  cl = Client(name, token=tok) if tok else Client(name)
+                  try:
+                      print(cl.view_api(return_format="str")[:1500], flush=True)
+                  except Exception:
+                      pass
+                  tries = [dict(input_image=handle_file("src.jpg"), prompt=prompt, seed=0, randomize_seed=True,
+                                guidance_scale=2.5, steps=28, api_name="/infer"),
+                           dict(input_image=handle_file("src.jpg"), prompt=prompt, api_name="/infer")]
+                  for kw in tries:
+                      try:
+                          r = cl.predict(**kw)
+                          img = r[0] if isinstance(r, (list, tuple)) else r
+                          if isinstance(img, dict):
+                              img = img.get("path") or img.get("url")
+                          Image.open(img).convert("RGB").save(out, quality=93)
+                          done = True
+                          print("OK with", name, flush=True)
+                          break
+                      except Exception as e:
+                          print("try failed:", str(e)[:300], flush=True)
+                  if done:
+                      break
+              except Exception as e:
+                  print("space failed", name, str(e)[:300], flush=True)
+          if not done:
+              raise SystemExit(1)
+          subprocess.run(["gh", "release", "upload", "media", out, "-R",
+                          os.environ["GITHUB_REPOSITORY"], "--clobber"], check=True)

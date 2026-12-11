@@ -2,7 +2,7 @@
 # the big Kevin fan page, free"). FREE route: Wan 2.2 14B image-to-video on a
 # public Hugging Face Space (free GPU). Start frame = end frame = our fictional
 # man's photo, so every clip loops seamlessly under Kevin. Clips go to the media
-# release as AVATAR--<photo>--<mood>.mp4. Photos: factory/reactor/*.png|jpg.
+# release as AVATAR--<photo>--<mood>.mp4 (since 11 Dec the "avatar" release, apart from media). Photos: factory/reactor/*.png|jpg.
 # Optional secret HF_TOKEN (a free Hugging Face account) gives more free GPU time.
 name: avatar
 on:
@@ -39,6 +39,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: pip install -q gradio_client
+      - run: gh release view avatar -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create avatar -R "$GITHUB_REPOSITORY" --title "Avatar reactor files" --notes "AI reactor photos and clips, kept apart from the media release (1,000-file limit)."
       - run: sudo apt-get install -y -qq ffmpeg > /dev/null || true
       - name: Make the avatar clips
         shell: python
@@ -108,8 +109,10 @@ jobs:
           # (made by the persona / persona-edit workflows), no upload needed.
           for p in photos:
               if p.startswith("PERSONA--"):
-                  subprocess.run(["gh", "release", "download", "media", "-R", os.environ["GITHUB_REPOSITORY"],
-                                  "-p", p + ".jpg", "-O", "factory/reactor/" + p + ".jpg", "--clobber"])
+                  for relname in ("avatar", "media"):
+                      if subprocess.run(["gh", "release", "download", relname, "-R", os.environ["GITHUB_REPOSITORY"],
+                                         "-p", p + ".jpg", "-O", "factory/reactor/" + p + ".jpg", "--clobber"]).returncode == 0:
+                          break
           files = sorted(glob.glob("factory/reactor/*.png") + glob.glob("factory/reactor/*.jpg"))
           if not photos:
               files = [f for f in files if os.path.basename(f).startswith("look-")] or files
@@ -137,9 +140,10 @@ jobs:
           tried = set()
           have = set()
           if os.environ.get("SKIP_DONE") == "true":
-              have = set(subprocess.run(["gh", "release", "view", "media", "-R", os.environ["GITHUB_REPOSITORY"],
-                                         "--json", "assets", "-q", ".assets[].name"],
-                                        capture_output=True, text=True).stdout.split())
+              for relname in ("avatar", "media"):
+                  have |= set(subprocess.run(["gh", "release", "view", relname, "-R", os.environ["GITHUB_REPOSITORY"],
+                                              "--json", "assets", "-q", ".assets[].name"],
+                                             capture_output=True, text=True).stdout.split())
           for f in files:
               for m in moods:
                   out = f"/tmp/AVATAR--{os.path.splitext(os.path.basename(f))[0]}--{m}.mp4"
@@ -170,7 +174,7 @@ jobs:
                           except Exception as fe:
                               print("finish step skipped (raw clip kept):", str(fe)[:120], flush=True)
                               shutil.copy(v, out)
-                          subprocess.run(["gh", "release", "upload", "media", out, "-R",
+                          subprocess.run(["gh", "release", "upload", "avatar", out, "-R",
                                           os.environ["GITHUB_REPOSITORY"], "--clobber"], check=True)
                           print(f"OK {os.path.basename(out)} in {time.time()-t:.0f}s", flush=True)
                           made += 1

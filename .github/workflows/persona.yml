@@ -3,7 +3,7 @@
 # because he is an ordinary person on a webcam: older, glasses, real skin, a dim
 # room, a close-up. Our first avatar looked like a stock-photo model. This makes
 # ordinary-person starting photos with FLUX on a free Hugging Face Space and puts
-# them in the media release as PERSONA--<name>.jpg for the owner to choose from.
+# them in the avatar release as PERSONA--<name>.jpg for the owner to choose from.
 # The chosen one goes into factory/reactor and the avatar workflow animates it.
 name: persona
 on:
@@ -27,6 +27,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: pip install -q gradio_client pillow
+      - run: gh release view avatar -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create avatar -R "$GITHUB_REPOSITORY" --title "Avatar reactor files" --notes "AI reactor photos and clips, kept apart from the media release (1,000-file limit)."
       - name: Make the people
         shell: python
         run: |
@@ -63,7 +64,7 @@ jobs:
                           img = img.get("path") or img.get("url")
                       out = f"PERSONA--{k}.jpg"
                       Image.open(img).convert("RGB").save(out, quality=92)
-                      subprocess.run(["gh", "release", "upload", "media", out, "-R",
+                      subprocess.run(["gh", "release", "upload", "avatar", out, "-R",
                                       os.environ["GITHUB_REPOSITORY"], "--clobber"], check=True)
                       print("OK", out, "with", name, flush=True)
                       made += 1

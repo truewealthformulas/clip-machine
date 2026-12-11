@@ -1,7 +1,8 @@
 # EDIT A REACTOR PHOTO, SAME FACE (11 Dec 2026, the owner picked PERSONA--b,
 # "the one with glasses, now put it success clothes"). FLUX Kontext on a free
 # Hugging Face Space edits only what the instruction names and keeps the face.
-# Reads a media-release image, writes the result back to the release.
+# Reads an avatar-release (or media-release) image, writes the result to the
+# avatar release (11 Dec: media hit GitHub's 1,000-file limit).
 name: persona-edit
 on:
   workflow_dispatch:
@@ -32,7 +33,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: pip install -q gradio_client pillow
-      - run: gh release download media -R "$GITHUB_REPOSITORY" -p "$SRC" -O src.jpg
+      - run: gh release view avatar -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create avatar -R "$GITHUB_REPOSITORY" --title "Avatar reactor files" --notes "AI reactor photos and clips, kept apart from the media release (1,000-file limit)."
+      - run: gh release download avatar -R "$GITHUB_REPOSITORY" -p "$SRC" -O src.jpg || gh release download media -R "$GITHUB_REPOSITORY" -p "$SRC" -O src.jpg
       - name: Edit
         shell: python
         run: |
@@ -70,5 +72,5 @@ jobs:
                   print("space failed", name, str(e)[:300], flush=True)
           if not done:
               raise SystemExit(1)
-          subprocess.run(["gh", "release", "upload", "media", out, "-R",
+          subprocess.run(["gh", "release", "upload", "avatar", out, "-R",
                           os.environ["GITHUB_REPOSITORY"], "--clobber"], check=True)

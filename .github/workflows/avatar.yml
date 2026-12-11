@@ -43,7 +43,9 @@ jobs:
           # 10 Dec (owner): "it needs to move and close the eyes" + "more real, people
           # should wonder if he is a real person". Real-phone look, visible movement,
           # slow eye closing. Posts still carry the platforms' AI-generated label.
-          BASE = ("Real handheld smartphone video of a real man sitting at home, {act}. "
+          BASE = ("Real handheld smartphone video of a real man sitting at home, paying close attention "
+                  "to an inspiring lecture full of positive, life-changing lessons about money, health "
+                  "and principles for a better life; {act}. "
                   "He keeps moving the whole time like a real person: shifts his shoulders, "
                   "turns and tilts his head, breathes visibly, glances away and back, "
                   "natural blinking, calm, positive and subtle reactions like a real person quietly agreeing. His lips stay together or form a small silent smile; he never laughs out loud, never talks or says words. "

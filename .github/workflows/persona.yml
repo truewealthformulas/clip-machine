@@ -1,0 +1,75 @@
+# A REAL-LOOKING REACTOR (11 Dec 2026, the owner: "the avatar still looks fake,
+# find a way to make it real"). The reactor in the 22K-like reel looks real
+# because he is an ordinary person on a webcam: older, glasses, real skin, a dim
+# room, a close-up. Our first avatar looked like a stock-photo model. This makes
+# ordinary-person starting photos with FLUX on a free Hugging Face Space and puts
+# them in the media release as PERSONA--<name>.jpg for the owner to choose from.
+# The chosen one goes into factory/reactor and the avatar workflow animates it.
+name: persona
+on:
+  workflow_dispatch:
+    inputs:
+      which:
+        description: "Which people (a,b,c,d - empty = all)"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      WHICH: ${{ github.event.inputs.which }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q gradio_client pillow
+      - name: Make the people
+        shell: python
+        run: |
+          import os, subprocess, traceback
+          from gradio_client import Client
+          from PIL import Image
+          LOOK = ("Candid screenshot from a laptop webcam video call at night, close-up, the face fills "
+                  "the upper half of the frame, seen from slightly below. {who} sits at home watching a "
+                  "video on the laptop with a slight closed-mouth smile of interest, eyes looking just "
+                  "below the camera. Dim room lit by a warm floor lamp behind and the soft glow of the "
+                  "screen on the face. Real unretouched skin with pores, wrinkles and age spots, ordinary "
+                  "everyday person, not a model. Low-light webcam quality: slight softness, grain, "
+                  "muted colors. Photorealistic amateur photo.")
+          WHO = {
+            "a": "An ordinary 60-year-old man with short grey hair, a grey stubble beard and black reading glasses, wearing a dark hoodie,",
+            "b": "An ordinary 57-year-old balding man with grey hair on the sides, round metal glasses and a slightly heavy face, wearing a navy sweater,",
+            "c": "An ordinary 52-year-old man with salt-and-pepper hair, tired eyes, a little stubble and no glasses, wearing a plain grey t-shirt,",
+            "d": "An ordinary 55-year-old woman with shoulder-length greying hair and reading glasses, wearing a cardigan,",
+          }
+          want = [w.strip() for w in (os.environ.get("WHICH") or "").split(",") if w.strip()] or list(WHO)
+          tok = os.environ.get("HF_TOKEN") or None
+          spaces = [("black-forest-labs/FLUX.1-dev", dict(guidance_scale=3.5, num_inference_steps=28)),
+                    ("black-forest-labs/FLUX.1-schnell", dict(num_inference_steps=4))]
+          made = 0
+          for k in want:
+              prompt = LOOK.format(who=WHO[k])
+              for name, extra in spaces:
+                  try:
+                      cl = Client(name, token=tok) if tok else Client(name)
+                      r = cl.predict(prompt=prompt, seed=0, randomize_seed=True, width=1024, height=1024,
+                                     api_name="/infer", **extra)
+                      img = r[0] if isinstance(r, (list, tuple)) else r
+                      if isinstance(img, dict):
+                          img = img.get("path") or img.get("url")
+                      out = f"PERSONA--{k}.jpg"
+                      Image.open(img).convert("RGB").save(out, quality=92)
+                      subprocess.run(["gh", "release", "upload", "media", out, "-R",
+                                      os.environ["GITHUB_REPOSITORY"], "--clobber"], check=True)
+                      print("OK", out, "with", name, flush=True)
+                      made += 1
+                      break
+                  except Exception as e:
+                      print("FAIL", k, name, str(e)[:300], flush=True)
+          print("made", made)
+          if not made:
+              raise SystemExit(1)

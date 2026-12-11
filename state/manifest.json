@@ -851,7 +851,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261016205218797C75396FC21FA38B10'}"
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "style": "E1",
@@ -867,7 +867,9 @@
    "caption_at_post": "Your best ideas rarely show up while you are scrolling.\n\nKevin explains that breakthroughs and aha moments happen in the pause. They come right before sleep, right before waking, or in the shower, when the mind goes quiet.\n\nIn that stillness, the subconscious brings up what you need. Constant doing and thinking leaves no room for it.\n\nWhen do your best ideas usually show up?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #habits #kevintrudeau",
    "posted_at": "2026-10-16T16:52",
    "tiktok_file": "KT_MINDSET6--01_thepause_51s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-11T13:35",
+   "tt_extra_slot": "fill 13:35"
   },
   {
    "file": "KT_MINDSET6/02_controlmind_51s.mp4",

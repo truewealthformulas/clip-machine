@@ -33,18 +33,18 @@ jobs:
           import os, subprocess, traceback
           from gradio_client import Client
           from PIL import Image
-          LOOK = ("Candid screenshot from a laptop webcam video call at night, close-up, the face fills "
-                  "the upper half of the frame, seen from slightly below. {who} sits at home watching a "
-                  "video on the laptop with a slight closed-mouth smile of interest, eyes looking just "
-                  "below the camera. Dim room lit by a warm floor lamp behind and the soft glow of the "
-                  "screen on the face, soft and natural, no glowing reflections in the glasses. Real unretouched skin with pores, wrinkles and age spots, ordinary "
-                  "everyday person, not a model. Low-light webcam quality: slight softness, grain, "
-                  "muted colors. Photorealistic amateur photo.")
+          LOOK = ("Candid screenshot from a laptop webcam video call in the evening, camera at eye level, "
+                  "head and shoulders, the face fills the upper half of the frame. {who} sits at home "
+                  "watching a video on the laptop with a slight closed-mouth smile of interest, eyes looking "
+                  "just below the camera. Living room with warm ceiling light and a lamp behind, the face "
+                  "evenly lit and clearly visible. Real unretouched skin with pores and light natural "
+                  "texture, ordinary everyday person, not a model. Webcam quality: slight softness, light "
+                  "grain, natural colors. Photorealistic amateur photo.")
           WHO = {
-            "a": "An ordinary 45-year-old man with short dark hair going grey at the temples, a short stubble beard and black glasses, wearing a dark hoodie,",
-            "b": "An ordinary 45-year-old man with a receding hairline, short brown hair, round glasses and a slightly round face, wearing a navy sweater,",
-            "c": "An ordinary 45-year-old man with dark hair with a little grey, tired eyes, light stubble and no glasses, wearing a plain grey t-shirt,",
-            "d": "An ordinary 45-year-old woman with shoulder-length brown hair and reading glasses, wearing a cardigan,",
+            "a": "An ordinary man in his early forties with short dark brown hair, a short dark beard and a few smile lines, no glasses, wearing a dark hoodie,",
+            "b": "An ordinary man in his early forties with short brown hair, clean-shaven, thin black glasses, wearing a navy sweater,",
+            "c": "An ordinary man in his early forties with dark hair, light stubble and no glasses, wearing a plain grey t-shirt,",
+            "d": "An ordinary woman in her early forties with shoulder-length brown hair, no glasses, wearing a cardigan,",
           }
           want = [w.strip() for w in (os.environ.get("WHICH") or "").split(",") if w.strip()] or list(WHO)
           tok = os.environ.get("HF_TOKEN") or None

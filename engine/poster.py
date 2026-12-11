@@ -488,7 +488,9 @@ def with_club(platform, out, brand=""):
     line = CLUB_LINE.format(where=CLUB_WHERE.get(platform, "link in my bio"))
     if line in out:
         return out
-    if platform == "tiktok" and os.environ.get("KT_TT_CLUB_LAST", "1") == "1":
+    # 11 Dec 2026 (YouTube at 0 views since 2 Dec, 70% swiped away): YouTube
+    # gets the TikTok treatment - the hook opens, the club line goes last.
+    if platform in ("tiktok", "youtube") and os.environ.get("KT_TT_CLUB_LAST", "1") == "1":
         # 17 Nov 2026 (TikTok stuck at ~200 views a video): every TikTok OPENED
         # with the same club sentence, so the only text people saw - and the
         # text TikTok reads to decide who the video is for - was an identical

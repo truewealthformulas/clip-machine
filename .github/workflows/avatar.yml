@@ -30,8 +30,8 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
-      PHOTOS: ${{ github.event.inputs.photos || 'PERSONA--b-success,PERSONA--b-s1,PERSONA--b-s2,PERSONA--b-s3,PERSONA--b-s4,PERSONA--b-s5' }}
-      MOODS: ${{ github.event.inputs.moods || 'neutral,engaged,smile_soft,agree,listening' }}
+      PHOTOS: ${{ github.event.inputs.photos || 'PERSONA--b-s1-serious,PERSONA--b-success-serious,PERSONA--b-s3-serious,PERSONA--b-s4-serious,PERSONA--b-s5-serious' }}
+      MOODS: ${{ github.event.inputs.moods || 'neutral,nod_serious,think_serious,faint' }}
       SKIP_DONE: ${{ github.event_name == 'schedule' }}
       SECS: ${{ github.event.inputs.seconds }}
     steps:
@@ -56,14 +56,18 @@ jobs:
                   "watching an inspiring lecture about money, health and principles for a better life "
                   "on a screen just below the camera, so his eyes look slightly below the lens; {act}. "
                   "Like a real person on a webcam he stays mostly still with tiny natural movements: "
-                  "breathing, blinking, a very slight head tilt, small slow yes nods. He is engaged and "
-                  "enjoys what he hears: a warm pleasant face, bright interested eyes, gentle smiles that "
-                  "come and go. His mouth stays closed; he never talks or laughs. "
+                  "breathing, blinking, a very slight head tilt. He is focused and engaged: a calm, serious, "
+                  "attentive face with interested eyes; he only smiles if the action says so, and then "
+                  "faintly. His mouth stays closed; he never talks or laughs. "
                   "Unretouched natural skin with pores and fine lines, soft warm shadows, "
                   "realistic webcam video, not CGI.")
           ACT = {
             # 11 Dec (owner: "most of the video he is paying attention, neutral,
             # and reacts only 2 or 3 times"): the calm base the reactions sit in.
+            # 11 Dec evening (owner: "too many of the same reaction, always laughing -
+            # serious most of the time"). Varied, mostly serious reactions:
+            "nod_serious": "listening seriously, he gives one or two small slow nods of agreement without smiling, then keeps listening with a calm focused face",
+            "think_serious": "he narrows his eyes slightly in concentration, considering what he just heard, then gives one small slow nod, no smile",
             "neutral": "listening attentively with a calm, neutral, interested face, mostly still, natural blinking and breathing, a very slight head movement, no nod, no smile change",
             # 11 Dec (owner: "looks impatient, like he does not like it - he is
             # engaged, he likes it, he smiles, he says yes subtly").

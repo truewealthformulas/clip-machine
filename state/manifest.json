@@ -11159,12 +11159,12 @@
    "file": "KT_MANIFESTING30/02_liberacebelief_47s.mp4",
    "caption": "One book a famous entertainer said shaped his success.\n\nKevin Trudeau tells how Liberace held up a book on his TV show and said he was once unknown. He credited his success to The Magic of Believing by Claude Bristol.\n\nKevin says the lesson is to believe in your dream and in yourself, with real confidence that what you want will happen. He admits that is easier said than done.\n\nWhat would change if you truly believed in your own dream?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #confidence #success #kevintrudeau",
    "bytes": 14381702,
-   "done": false,
+   "done": true,
    "status": {
     "facebook": "posted",
     "instagram": "posted",
-    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
-    "youtube": "posted"
+    "youtube": "posted",
+    "tiktok": "sent to Buffer - publishing by itself, not confirmed live after 2.5 min (Buffer post 6b1be72ba2410f7c17063308)"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-10T07:10",
@@ -11189,11 +11189,8 @@
     "youtube": "https://youtube.com/shorts/mmnv5gwUNlI"
    },
    "caption_at_post": "One book a famous entertainer said shaped his success.\n\nKevin Trudeau tells how Liberace held up a book on his TV show and said he was once unknown. He credited his success to The Magic of Believing by Claude Bristol.\n\nKevin says the lesson is to believe in your dream and in yourself, with real confidence that what you want will happen. He admits that is easier said than done.\n\nWhat would change if you truly believed in your own dream?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #confidence #success #kevintrudeau",
-   "posted_at": "2026-12-10T07:19",
+   "posted_at": "2026-12-11T07:08",
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/159",
-   "retry_only": [
-    "tiktok"
-   ],
    "agent_retried": [
     "tiktok"
    ]

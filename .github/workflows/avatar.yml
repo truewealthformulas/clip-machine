@@ -12,8 +12,8 @@ on:
         description: "Photo names in factory/reactor (comma list, empty = all)"
         default: ""
       moods:
-        description: "Moods (yes,aha,ok,smile,think,react,alive,wow,nod,listen,impressed,laugh,note,lean)"
-        default: "yes,aha,ok,smile,think"
+        description: "Moods (listening,think_down,faint,yes,aha,ok,smile,think,react,alive,wow,nod,listen,impressed,laugh,note,lean)"
+        default: "listening,think_down,faint,yes"
       seconds:
         description: "Clip length (s)"
         default: "5"
@@ -43,16 +43,22 @@ jobs:
           # 10 Dec (owner): "it needs to move and close the eyes" + "more real, people
           # should wonder if he is a real person". Real-phone look, visible movement,
           # slow eye closing. Posts still carry the platforms' AI-generated label.
-          BASE = ("Real handheld smartphone video of a real man sitting at home, paying close attention "
-                  "to an inspiring lecture full of positive, life-changing lessons about money, health "
-                  "and principles for a better life; {act}. "
-                  "He keeps moving the whole time like a real person: shifts his shoulders, "
-                  "turns and tilts his head, breathes visibly, glances away and back, "
-                  "natural blinking, calm, positive and subtle reactions like a real person quietly agreeing. His lips stay together or form a small silent smile; he never laughs out loud, never talks or says words. "
-                  "Unretouched natural skin with pores, fine lines and slight redness, "
-                  "a few stray hairs, natural window light with soft shadows, "
-                  "slight camera sway, realistic phone video, not CGI.")
+          # 11 Dec (owner sent a reaction reel with 22K likes): the reactor there
+          # hardly moves - still, serious, attentive, tiny nods, eyes just below
+          # the lens as if watching a screen, a faint smile at most. That is why
+          # it reads as real. Same here.
+          BASE = ("Real webcam video of a real man sitting at home in a dim room with warm lamp light, "
+                  "watching an inspiring lecture about money, health and principles for a better life "
+                  "on a screen just below the camera, so his eyes look slightly below the lens; {act}. "
+                  "Like a real person on a webcam he stays mostly still with tiny natural movements: "
+                  "breathing, blinking, a very slight head tilt, very small slow nods. Calm, serious and "
+                  "attentive; any smile is faint and brief. His mouth stays closed; he never talks or laughs. "
+                  "Unretouched natural skin with pores and fine lines, soft warm shadows, "
+                  "realistic webcam video, not CGI.")
           ACT = {
+            "listening": "listening closely to the lecture, mostly still with a calm, serious, attentive face, he tilts his head very slightly and gives one tiny slow nod",
+            "think_down": "he lowers his gaze for a moment as if thinking about what he just heard, then looks back up at the screen with a calm face",
+            "faint": "a faint, brief half-smile of quiet agreement appears, then his face returns to calm attention with one small nod",
             # 10 Dec (owner): "too much - it is positive: a smile, a yes, an aha
             # moment, an ok". Small, calm, approving reactions; no big laughs.
             "yes": "listening and agreeing, he gives a few small slow nods as if quietly saying yes, with a slight warm closed-mouth smile",
@@ -70,12 +76,12 @@ jobs:
             "note": "listening and thinking, touching his chin, then nodding with a knowing look",
             "lean": "leaning slightly forward, very interested, eyes focused, then nodding",
           }
-          NEG = ("talking, speaking, saying words, lip sync, laughing, big laugh, open mouth, exaggerated expression, overacting, text, subtitles, watermark, "
+          NEG = ("talking, speaking, saying words, lip sync, laughing, big laugh, big smile, grinning, open mouth, exaggerated expression, overacting, big nods, looking straight into the lens, text, subtitles, watermark, "
                  "frozen, static pose, mannequin, blank expression, staring without blinking, "
                  "plastic skin, airbrushed, waxy, overly smooth, perfect symmetry, CGI, 3D render, "
                  "uncanny, blurry, distorted face, extra fingers, deformed hands, cartoon")
           # real-camera finish: handheld sway, slow drift, light grain, soft vignette
-          FINISH = ("scale=trunc(iw*1.06/2)*2:-2,crop=trunc(iw/1.06/2)*2:trunc(ih/1.06/2)*2:"
+          FINISH = ("scale=trunc(iw*1.03/2)*2:-2,crop=trunc(iw/1.03/2)*2:trunc(ih/1.03/2)*2:"
                     "x='(iw-ow)/2+(iw-ow)/2*0.8*sin(2*PI*t/6.1)+(iw-ow)/2*0.25*sin(2*PI*t/2.3)':"
                     "y='(ih-oh)/2+(ih-oh)/2*0.7*sin(2*PI*t/7.3+1)+(ih-oh)/2*0.2*sin(2*PI*t/3.1)',"
                     "noise=alls=7:allf=t+u,vignette=PI/5,eq=contrast=1.03:saturation=0.96")

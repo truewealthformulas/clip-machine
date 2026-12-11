@@ -13,6 +13,9 @@ on:
       out:
         description: "Name for the result"
         default: "PERSONA--b-success.jpg"
+      strength:
+        description: "Edit strength (guidance, 2.5 normal, 4-6 for big changes like expression)"
+        default: "2.5"
       prompt:
         description: "What to change"
         default: "Change only his clothes: he now wears a well-fitted navy blazer over a crisp white open-collar shirt, looking successful and well-groomed. Remove the bright screen reflection from his glasses so his eyes are clearly visible. Keep his face, hair, expression, pose, glasses frames, lighting and the room exactly the same. Photorealistic webcam photo."
@@ -28,6 +31,7 @@ jobs:
       SRC: ${{ github.event.inputs.src }}
       OUT: ${{ github.event.inputs.out }}
       PROMPT: ${{ github.event.inputs.prompt }}
+      STRENGTH: ${{ github.event.inputs.strength }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -52,7 +56,7 @@ jobs:
                   except Exception:
                       pass
                   tries = [dict(input_image=handle_file("src.jpg"), prompt=prompt, seed=0, randomize_seed=True,
-                                guidance_scale=2.5, steps=28, api_name="/infer"),
+                                guidance_scale=float(os.environ.get("STRENGTH") or 2.5), steps=28, api_name="/infer"),
                            dict(input_image=handle_file("src.jpg"), prompt=prompt, api_name="/infer")]
                   for kw in tries:
                       try:

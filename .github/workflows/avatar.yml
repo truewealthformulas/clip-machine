@@ -31,7 +31,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       PHOTOS: ${{ github.event.inputs.photos || 'PERSONA--b-success,PERSONA--b-s1,PERSONA--b-s2,PERSONA--b-s3,PERSONA--b-s4,PERSONA--b-s5' }}
-      MOODS: ${{ github.event.inputs.moods || 'engaged,smile_soft,listening,agree' }}
+      MOODS: ${{ github.event.inputs.moods || 'neutral,engaged,smile_soft,agree,listening' }}
       SKIP_DONE: ${{ github.event_name == 'schedule' }}
       SECS: ${{ github.event.inputs.seconds }}
     steps:
@@ -62,6 +62,9 @@ jobs:
                   "Unretouched natural skin with pores and fine lines, soft warm shadows, "
                   "realistic webcam video, not CGI.")
           ACT = {
+            # 11 Dec (owner: "most of the video he is paying attention, neutral,
+            # and reacts only 2 or 3 times"): the calm base the reactions sit in.
+            "neutral": "listening attentively with a calm, neutral, interested face, mostly still, natural blinking and breathing, a very slight head movement, no nod, no smile change",
             # 11 Dec (owner: "looks impatient, like he does not like it - he is
             # engaged, he likes it, he smiles, he says yes subtly").
             "engaged": "engaged and enjoying the lecture, a warm pleasant face with bright interested eyes, a gentle smile comes and goes, he gives two small slow yes nods",

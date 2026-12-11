@@ -762,6 +762,74 @@ def _caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     return "\n".join(out).strip()
 
 
+# YOUTUBE PICKS STORIES (11 Dec 2026, the owner: "do the change specifically for
+# YouTube, 7 a day"). On our own Shorts, clips with a concrete story, a number,
+# a health hack or a surprise ("Nine years in prison", "Check the park", "Two
+# flights of stairs") averaged about twice the views of quote-style motivation.
+# run_once.py skips YouTube for clips scoring under YT_MIN_STORY while there
+# are enough slots left in the day for its 7.
+_YT_NUM = r"\b(\d+|one|two|three|four|five|six|seven|eight|nine|ten|twenty|thirty|fifty|hundred|thousand|million|billion|half|percent)\b"
+_YT_STORY = (r"\b(prison|jail|arrest\w*|court|judge|fbi|bankrupt\w*|broke|homeless|fired|story|met|years ago|"
+             r"my (father|mother|dad|mom|wife|son|daughter)|a man|a woman|a friend|billionaire|millionaire|"
+             r"celebrity|famous|entertainer|country|park|doctor)\b")
+_YT_HEALTH = r"\b(breath\w*|stairs|sleep|heart|body|food|sugar|water|walk\w*|health\w*|disease|weight|energy|brain|mouth|nose)\b"
+_YT_SURPRISE = r"\b(secret|nobody|no one|never told|truth|lie|mistake|wrong|instead|actually|surpris\w*|strange|weird|hack|check)\b"
+
+
+def story_score(text):
+    t = (text or "").lower()
+    head = " ".join(t.split("\n")[:3])
+    return (2 * bool(re.search(_YT_STORY, t)) + 2 * bool(re.search(_YT_HEALTH, head))
+            + bool(re.search(_YT_NUM, head)) + bool(re.search(_YT_SURPRISE, head)))
+
+
+def yt_title(t):
+    """A Short title people read whole: the hook when it fits in 60 characters,
+    else its first sentence, else cut at a word under 60."""
+    t = (t or "").strip()
+    if len(t) <= 60:
+        return t
+    first = re.split(r"(?<=[.?!])\s", t, 1)[0].strip()
+    if 12 <= len(first) <= 60:
+        return first
+    return t[:58].rsplit(" ", 1)[0].rstrip(",;:-") + "…"
+
+
+def _yt_trim(path):
+    """YouTube only: a 20-35 s Short. Over YT_MAX_S (35) seconds, cut at the
+    last pause between 20 and 35 s so the Short ends on a finished sentence.
+    No pause found, or anything fails: the clip goes as it is."""
+    try:
+        mx = float(os.environ.get("YT_MAX_S", "35"))
+        if mx <= 0:
+            return path
+        ff = _ffmpeg()
+        r = subprocess.run([ff, "-hide_banner", "-i", path, "-af", "silencedetect=noise=-32dB:d=0.25",
+                            "-f", "null", "-"], capture_output=True, text=True, timeout=180)
+        log = r.stderr
+        m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", log)
+        dur = int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3)) if m else 0
+        if not dur or dur <= mx + 1:
+            return path
+        starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
+        ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
+        cuts = [(a + b) / 2 for a, b in zip(starts, ends) if 20 <= (a + b) / 2 <= mx]
+        if not cuts:
+            return path
+        cut = max(cuts)
+        out = os.path.splitext(path)[0] + "__yt35.mp4"
+        subprocess.run([ff, "-v", "error", "-y", "-i", path, "-t", f"{cut:.2f}",
+                        "-af", f"afade=t=out:st={max(0, cut - 0.3):.2f}:d=0.3",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out],
+                       check=True, timeout=600)
+        if os.path.exists(out) and os.path.getsize(out) > 200000:
+            return out
+    except Exception:
+        pass
+    return path
+
+
 def title_for(path, caption):
     """A real, distinct YouTube title. Never the CTA, never a filename with
     underscores in it."""
@@ -830,6 +898,7 @@ def youtube(path, caption, public_url, clip=None):
                     path = p2
             except Exception:
                 pass
+    path = _yt_trim(path)
     (cid, secret, refresh), missing = _cfg(
         "YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN",
         brand=brand_of(clip))
@@ -846,7 +915,7 @@ def youtube(path, caption, public_url, clip=None):
     # #Shorts in the title is how a vertical clip is filed as a Short. YouTube
     # also infers it from the aspect ratio and length, but the tag removes the
     # doubt and costs nothing.
-    title = (title_for(path, caption) + " #Shorts")[:95]
+    title = (yt_title(title_for(path, caption)) + " #Shorts")[:95]
     body = {"snippet": {"title": title, "description": caption[:4900],
                         "categoryId": "22"},
             "status": {"privacyStatus": "public", "madeForKids": False,

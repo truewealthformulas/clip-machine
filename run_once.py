@@ -290,6 +290,21 @@ def main():
                     side_held[plat] = f"held - {plat.title()} limited to {cap} a day"
                 elif mins < gap * 60:
                     side_held[plat] = f"held - {plat.title()} spaced {gap:g}h apart"
+                elif plat == "youtube" and os.environ.get("YT_PICK_STORIES", "1") == "1":
+                    # 11 Dec 2026: YouTube keeps its spots for story clips with a
+                    # full-screen short cut, while enough slots are left today.
+                    weak = []
+                    if poster.story_score(clip.get("caption") or "") < int(os.environ.get("YT_MIN_STORY", "2")):
+                        weak.append("no story")
+                    if not (clip.get("yt_file") or clip.get("tiktok_file")):
+                        weak.append("no full-screen cut")
+                    if weak:
+                        hm = now.strftime("%H:%M")
+                        left = sum(1 for t in os.environ.get("KT_SLOTS", "").split(",")
+                                   if t.strip() and t.strip() > hm)
+                        if left >= cap - len(done):
+                            side_held[plat] = ("held - YouTube saves its spot for a stronger clip ("
+                                               + ", ".join(weak) + ")")
             if side_held:
                 only = [p for p in (only or poster.ENABLED) if p not in side_held]
                 log(f"youtube/facebook gate: {side_held}")

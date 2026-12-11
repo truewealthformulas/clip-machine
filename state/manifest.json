@@ -761,7 +761,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261015160958D1AE7826427E9017BB62'}"
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "style": "E1",
@@ -777,7 +777,9 @@
    "caption_at_post": "Why one firm decision can change how you show up\n\nKevin says the answer to many struggles comes down to choice and decision. His phrase to remember: success is a decision away.\n\nHe also shares a line from Mary Kay Ash, who founded Mary Kay Cosmetics: one person with a commitment is more powerful than a thousand people with an interest.\n\nIn Kevin's view, the moment you say \"I'm going to do it, period,\" everything else starts from there.\n\nWhat decision have you been putting off?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #goals",
    "posted_at": "2026-10-15T12:09",
    "tiktok_file": "KT_SUCCESS--01_decisionaway_44s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-10T19:35",
+   "tt_extra_slot": "fill 19:35"
   },
   {
    "file": "KT_SUCCESS/01_dreamnextstep_46s.mp4",

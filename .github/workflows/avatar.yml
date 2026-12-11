@@ -60,7 +60,7 @@ jobs:
             # 11 Dec (owner: "looks impatient, like he does not like it - he is
             # engaged, he likes it, he smiles, he says yes subtly").
             "engaged": "engaged and enjoying the lecture, a warm pleasant face with bright interested eyes, a gentle smile comes and goes, he gives two small slow yes nods",
-            "agree": "he quietly agrees with what he hears: a soft smile grows, his eyebrows lift slightly with interest, he gives a few small yes nods",
+            "agree": "he quietly agrees with what he hears: calm relaxed eyes, a soft closed-mouth smile slowly grows and he gives a few small slow yes nods",
             "smile_soft": "he smiles softly as if he really likes the idea, a small nod, then keeps listening with a happy, pleasant face",
             "listening": "listening closely with a warm, pleasant, interested face, a slight smile, he tilts his head very slightly and gives one small yes nod",
             "think_down": "he lowers his gaze for a moment as if thinking about what he just heard, then looks back up at the screen with a calm face",
@@ -82,7 +82,7 @@ jobs:
             "note": "listening and thinking, touching his chin, then nodding with a knowing look",
             "lean": "leaning slightly forward, very interested, eyes focused, then nodding",
           }
-          NEG = ("talking, speaking, saying words, lip sync, laughing, big laugh, big smile, grinning, open mouth, exaggerated expression, overacting, big nods, looking straight into the lens, bored, impatient, frowning, serious stare, looking away, looking down, text, subtitles, watermark, "
+          NEG = ("talking, speaking, saying words, lip sync, laughing, big laugh, big smile, grinning, open mouth, exaggerated expression, overacting, surprised, raised eyebrows, wide eyes, big nods, looking straight into the lens, bored, impatient, frowning, serious stare, looking away, looking down, text, subtitles, watermark, "
                  "frozen, static pose, mannequin, blank expression, staring without blinking, "
                  "plastic skin, airbrushed, waxy, overly smooth, perfect symmetry, CGI, 3D render, "
                  "uncanny, blurry, distorted face, extra fingers, deformed hands, cartoon")

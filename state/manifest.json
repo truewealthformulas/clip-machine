@@ -11490,7 +11490,7 @@
   {
    "file": "KT_MONEY26/02_voicebrain_48s.mp4",
    "caption": "Your voice sounds different on a recording, and there is a reason.\n\nKevin explains that a recording reaches you through the air and hits your eardrum. When you speak, your vocal cords vibrate and about two-thirds of the sound travels through bone straight into your brain.\n\nSo the voice you hear in your head is not the one everyone else hears.\n\nWhen did you last hear your own recorded voice and wince?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #kevintrudeau",
-   "bytes": 13739918,
+   "bytes": 14998893,
    "done": false,
    "status": {},
    "cta_kind": "question",
@@ -11502,13 +11502,18 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MONEY26--02_voicebrain_48s__cover.jpg",
-   "cover_v": 4
+   "cover": "KT_MONEY26--02_voicebrain_48s__cover20.jpg",
+   "cover_v": 4,
+   "cine_cover": 20,
+   "tiktok_file": "KT_MONEY26--02_voicebrain_48s__tt.mp4",
+   "ig_file": "KT_MONEY26--02_voicebrain_48s__ig.mp4",
+   "yt_file": "KT_MONEY26--02_voicebrain_48s__yt.mp4",
+   "cine_v": 20
   },
   {
    "file": "KT_PRIORITIES10/01_mindwhilesleep_53s.mp4",
    "caption": "Why some tasks seem to finish all by themselves.\n\nKevin Trudeau says every time you look at an action step and rewrite it, your subconscious sees it as completed. He believes your mind keeps working on it while you sleep.\n\nHe has moved the same B-priority task forward again and again. Then one day it had magically worked itself out, or someone else had already done it.\n\nHas that ever happened to you?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mind #habits",
-   "bytes": 13231276,
+   "bytes": 15127575,
    "done": false,
    "status": {},
    "cta_kind": "question",
@@ -11520,8 +11525,13 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_PRIORITIES10--01_mindwhilesleep_53s__cover.jpg",
-   "cover_v": 4
+   "cover": "KT_PRIORITIES10--01_mindwhilesleep_53s__cover20.jpg",
+   "cover_v": 4,
+   "cine_cover": 20,
+   "tiktok_file": "KT_PRIORITIES10--01_mindwhilesleep_53s__tt.mp4",
+   "ig_file": "KT_PRIORITIES10--01_mindwhilesleep_53s__ig.mp4",
+   "yt_file": "KT_PRIORITIES10--01_mindwhilesleep_53s__yt.mp4",
+   "cine_v": 20
   }
  ],
  "replan_v": 3

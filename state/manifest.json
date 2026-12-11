@@ -11540,7 +11540,13 @@
    "caption": "Why some tasks seem to finish all by themselves.\n\nKevin Trudeau says every time you look at an action step and rewrite it, your subconscious sees it as completed. He believes your mind keeps working on it while you sleep.\n\nHe has moved the same B-priority task forward again and again. Then one day it had magically worked itself out, or someone else had already done it.\n\nHas that ever happened to you?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mind #habits",
    "bytes": 15127575,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "facebook": "held - Facebook spaced 3h apart",
+    "tiktok": "held - Tiktok spaced 3h apart"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-11T13:04",
    "cta_keyword": "GOALS",
@@ -11556,7 +11562,14 @@
    "tiktok_file": "KT_PRIORITIES10--01_mindwhilesleep_53s__tt.mp4",
    "ig_file": "KT_PRIORITIES10--01_mindwhilesleep_53s__ig.mp4",
    "yt_file": "KT_PRIORITIES10--01_mindwhilesleep_53s__yt.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dg0WD7ISEvr/",
+    "youtube": "https://youtube.com/shorts/_p3bpL9HXqk"
+   },
+   "caption_at_post": "Why some tasks seem to finish all by themselves.\n\nKevin Trudeau says every time you look at an action step and rewrite it, your subconscious sees it as completed. He believes your mind keeps working on it while you sleep.\n\nHe has moved the same B-priority task forward again and again. Then one day it had magically worked itself out, or someone else had already done it.\n\nHas that ever happened to you?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mind #habits",
+   "posted_at": "2026-12-11T13:14"
   }
  ],
  "replan_v": 3

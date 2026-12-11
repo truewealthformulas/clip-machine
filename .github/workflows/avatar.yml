@@ -6,6 +6,10 @@
 # Optional secret HF_TOKEN (a free Hugging Face account) gives more free GPU time.
 name: avatar
 on:
+  # 11 Dec: the free GPU gives ~2-3 clips a run, so twice a day it fills in
+  # whatever is still missing for the outfits below (made clips are skipped).
+  schedule:
+    - cron: "17 6,18 * * *"
   workflow_dispatch:
     inputs:
       photos:
@@ -26,8 +30,9 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
-      PHOTOS: ${{ github.event.inputs.photos }}
-      MOODS: ${{ github.event.inputs.moods }}
+      PHOTOS: ${{ github.event.inputs.photos || 'PERSONA--b-success,PERSONA--b-s1,PERSONA--b-s2,PERSONA--b-s3,PERSONA--b-s4,PERSONA--b-s5' }}
+      MOODS: ${{ github.event.inputs.moods || 'engaged,smile_soft,listening,agree' }}
+      SKIP_DONE: ${{ github.event_name == 'schedule' }}
       SECS: ${{ github.event.inputs.seconds }}
     steps:
       - uses: actions/checkout@v4
@@ -123,9 +128,16 @@ jobs:
           print("using", name, "| photos:", [os.path.basename(f) for f in files], "| moods:", moods)
           made = 0
           tried = set()
+          have = set()
+          if os.environ.get("SKIP_DONE") == "true":
+              have = set(subprocess.run(["gh", "release", "view", "media", "-R", os.environ["GITHUB_REPOSITORY"],
+                                         "--json", "assets", "-q", ".assets[].name"],
+                                        capture_output=True, text=True).stdout.split())
           for f in files:
               for m in moods:
                   out = f"/tmp/AVATAR--{os.path.splitext(os.path.basename(f))[0]}--{m}.mp4"
+                  if os.path.basename(out) in have:
+                      continue
                   for attempt in range(4):
                       try:
                           t = time.time()

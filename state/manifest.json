@@ -11621,7 +11621,13 @@
    "caption": "Successful people are too busy doing to keep talking.\n\nKevin Trudeau explains the gap between people who see an opportunity and people who act on it. Plenty of people share the same vision. The difference is massive and immediate action.\n\nHe points to A.L. Williams, who wrote a book with a simple title: Do It Now. Kevin's message is to stop saying \"maybe tomorrow\" and take the first step.\n\nWhat is one thing you could start today instead of putting off?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "bytes": 19112099,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "held - YouTube saves its spot for a stronger clip (no story)",
+    "facebook": "held - Facebook spaced 3h apart",
+    "tiktok": "held - Tiktok spaced 3h apart"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-12T09:30",
    "cta_keyword": "GOALS",
@@ -11637,7 +11643,13 @@
    "tiktok_file": "KT_MONEY28--01_talkersdoers_37s__tt.mp4",
    "ig_file": "KT_MONEY28--01_talkersdoers_37s__ig.mp4",
    "yt_file": "KT_MONEY28--01_talkersdoers_37s__yt.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dg2inTaQ3Il/"
+   },
+   "caption_at_post": "Successful people are too busy doing to keep talking.\n\nKevin Trudeau explains the gap between people who see an opportunity and people who act on it. Plenty of people share the same vision. The difference is massive and immediate action.\n\nHe points to A.L. Williams, who wrote a book with a simple title: Do It Now. Kevin's message is to stop saying \"maybe tomorrow\" and take the first step.\n\nWhat is one thing you could start today instead of putting off?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
+   "posted_at": "2026-12-12T09:42"
   },
   {
    "file": "KT_TEACHABILITY6/01_hollowteachers_45s.mp4",

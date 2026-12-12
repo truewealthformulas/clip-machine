@@ -911,7 +911,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202610161623339A167D882B244C72C011'}"
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "style": "E1",
@@ -927,7 +927,9 @@
    "caption_at_post": "The biggest prayer mistake starts with a feeling, not a word.\n\nKevin explains that most people pray from desperation, lack and fear. They ask for one specific result because they believe it will finally make them feel better.\n\nThat sense of need, he says, is exactly what gets in the way of a calm, clear connection.\n\nWhen you ask for something, which feeling are you asking from?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #fear #kevintrudeau",
    "posted_at": "2026-10-16T12:23",
    "tiktok_file": "KT_PRAYER--01_fearprayer_38s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-12T10:14",
+   "tt_extra_slot": "fill 10:14"
   },
   {
    "file": "KT_MINDSET7/01_createreality_44s.mp4",

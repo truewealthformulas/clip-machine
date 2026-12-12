@@ -11585,7 +11585,13 @@
    "caption": "A simple money habit: compare insurance every six months.\n\nKevin Trudeau explains that he uses apps to compare insurance rates from other companies, and it only takes about half an hour.\n\nHe says he switched providers, then checked again six months later and found a better rate. His reason: prices are always changing, so he reviews them on a schedule.\n\nWhen did you last compare your insurance rates?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #habits #kevintrudeau",
    "bytes": 23293278,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "tiktok": "sent to Buffer - publishing by itself, not confirmed live after 2.5 min (Buffer post 6b1d37f3e4127730e15b6a6d)",
+    "youtube": "held - YouTube saves its spot for a stronger clip (no story)"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-12T06:20",
    "cta_keyword": "GOALS",
@@ -11601,7 +11607,14 @@
    "tiktok_file": "KT_MONEY27--01_insuranceswitch_38s__tt.mp4",
    "ig_file": "KT_MONEY27--01_insuranceswitch_38s__ig.mp4",
    "yt_file": "KT_MONEY27--01_insuranceswitch_38s__yt.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1932283331542981/",
+    "instagram": "https://www.instagram.com/reel/Dg2QTPdOhpT/"
+   },
+   "caption_at_post": "A simple money habit: compare insurance every six months.\n\nKevin Trudeau explains that he uses apps to compare insurance rates from other companies, and it only takes about half an hour.\n\nHe says he switched providers, then checked again six months later and found a better rate. His reason: prices are always changing, so he reviews them on a schedule.\n\nWhen did you last compare your insurance rates?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #habits #kevintrudeau",
+   "posted_at": "2026-12-12T07:05"
   },
   {
    "file": "KT_MONEY28/01_talkersdoers_37s.mp4",

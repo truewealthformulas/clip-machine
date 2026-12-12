@@ -11586,7 +11586,10 @@
    "bytes": 16258146,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-12T06:20",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_MONEY28/01_talkersdoers_37s.mp4",
@@ -11594,7 +11597,10 @@
    "bytes": 17408323,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-12T09:30",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   },
   {
    "file": "KT_TEACHABILITY6/01_hollowteachers_45s.mp4",
@@ -11602,7 +11608,10 @@
    "bytes": 11830214,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-12T08:34",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   }
  ],
  "replan_v": 3

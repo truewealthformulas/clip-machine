@@ -1084,7 +1084,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '2026101811454138397CBE2357FB91C79D'}"
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-10-18T07:22",
@@ -1099,7 +1099,9 @@
    "caption_at_post": "The right goal is big enough to excite you, small enough to hit.\n\nKevin Trudeau explains the sweet spot for a target: big enough to excite you, but small enough that you know you can actually achieve it.\n\nThat is different from the dream. A dream can be huge and far away. The target is the next step that makes you say, I can do that.\n\nIs your current goal in the sweet spot?\n\n#ad #goals #success #kevintrudeau",
    "posted_at": "2026-10-18T07:45",
    "tiktok_file": "KT_MINDSET9--01_goalsweetspot_33s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-12T18:15",
+   "tt_extra_slot": "fill 18:15"
   },
   {
    "file": "KT_MINDSET9/01_listenmoretalkless_58s.mp4",

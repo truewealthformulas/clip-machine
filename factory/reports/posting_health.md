@@ -1,13 +1,12 @@
-# Posting health - Fri 11 Dec 2026 01:13
+# Posting health - Fri 11 Dec 2026 20:56
 
-- Posted today: **0** (target 5)
-- Queue: **5** clip(s) = 1.0 days, folders: KT_LETTINGGO9, KT_MONEY20, KT_MONEY26, KT_PRIORITIES10, KT_SPIRITUALITY
+- Posted today: **6** (target 5)
+- Queue: **0** clip(s) = 0.0 days, folders: none
 - Login problems: none
-- Retried once (upload glitches): 1
-  - KT_MANIFESTING30/02_liberacebelief_47s.mp4 -> tiktok
+- Retried once (upload glitches): 0
 
 ## Glitches seen (48h)
-- KT_MANIFESTING30/02_liberacebelief_47s.mp4 on tiktok: uploaded but TikTok still processing after ~40s - last status PROCESSING_UPLOAD
+- KT_MANIFESTING30/02_liberacebelief_47s.mp4 on tiktok: sent to Buffer - publishing by itself, not confirmed live after 2.5 min (Buffer post 6b1be72ba2410f7c17063308)
 
 ## Needs you
-- [ ] **Queue low:** 5 clip(s) = 1.0 days. The clipper agent runs daily; if this stays low check the `agents` workflow log.
+- [ ] **Queue low:** 0 clip(s) = 0.0 days. The clipper agent runs daily; if this stays low check the `agents` workflow log.

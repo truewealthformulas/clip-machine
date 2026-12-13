@@ -11700,7 +11700,10 @@
    "bytes": 19646078,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-13T07:28",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_MANIFESTING32/01_pickmoneynumber_36s.mp4",
@@ -11708,7 +11711,10 @@
    "bytes": 13816827,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-13T10:15",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   },
   {
    "file": "KT_SUCCESS71/01_brothersblast_54s.mp4",
@@ -11716,7 +11722,10 @@
    "bytes": 17820283,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-13T08:56",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   }
  ],
  "replan_v": 3

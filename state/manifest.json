@@ -1113,7 +1113,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202610182342201D058616126DB8B85CB1'}"
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-10-18T19:35",
@@ -1129,7 +1129,9 @@
    "caption_at_post": "If you want to be interesting, be interested.\n\nKevin Trudeau shares a story from a lecture on Dale Carnegie's How to Win Friends and Influence People. Carnegie's point is that we have two ears and one mouth and should use them in proportion.\n\nAsk questions and listen more than you talk, because everyone's favorite subject is themselves. Get people talking about themselves and they will like you.\n\nWho is the best listener you know?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #relationships #love #kevintrudeau",
    "posted_at": "2026-10-18T19:42",
    "tiktok_file": "KT_MINDSET9--01_listenmoretalkless_58s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-13T10:48",
+   "tt_extra_slot": "fill 10:48"
   },
   {
    "file": "KT_MINDSET9/02_liberacebook_44s.mp4",

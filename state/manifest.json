@@ -1170,7 +1170,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261020174810AFBDBF7F3F8B5A496B83'}"
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-10-20T13:26",
@@ -1186,7 +1186,9 @@
    "caption_at_post": "The best player ever also missed the most winning shots.\n\nKevin Trudeau points out that Michael Jordan made the game-winning shot more times than anyone in basketball history, and also missed it more times than anyone.\n\nWinners are not people who never miss. They are people who keep taking the shot. You miss every shot you don't take.\n\nKevin says it isn't win or lose. You either win or you learn.\n\nWhat shot are you afraid to take right now?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "posted_at": "2026-10-20T13:48",
    "tiktok_file": "KT_MINDSET11--01_jordanwinorlearn_42s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-13T13:52",
+   "tt_extra_slot": "fill 13:52"
   },
   {
    "file": "KT_MINDSET11/02_attitudegivesmoney_56s.mp4",

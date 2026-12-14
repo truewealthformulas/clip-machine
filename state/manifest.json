@@ -11802,7 +11802,10 @@
    "bytes": 10688359,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-15T06:54",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   },
   {
    "file": "KT_MANIFESTING33/01_slavewave_40s.mp4",
@@ -11810,7 +11813,10 @@
    "bytes": 10447860,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-14T07:09",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   }
  ],
  "replan_v": 3

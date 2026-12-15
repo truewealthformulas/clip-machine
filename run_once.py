@@ -302,7 +302,15 @@ def main():
                         hm = now.strftime("%H:%M")
                         left = sum(1 for t in os.environ.get("KT_SLOTS", "").split(",")
                                    if t.strip() and t.strip() > hm)
-                        if left >= cap - len(done):
+                        # 15 Dec 2026: only wait when a stronger clip is really queued
+                        # (the 4-day check found YouTube held almost every clip).
+                        minst = int(os.environ.get("YT_MIN_STORY", "2"))
+                        better = [c for c in board
+                                  if c.get("file") != clip.get("file")
+                                  and not (c.get("status") or {}).get("youtube")
+                                  and (c.get("yt_file") or c.get("tiktok_file"))
+                                  and poster.story_score(c.get("caption") or "") >= minst]
+                        if better and left >= cap - len(done):
                             side_held[plat] = ("held - YouTube saves its spot for a stronger clip ("
                                                + ", ".join(weak) + ")")
             if side_held:

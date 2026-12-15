@@ -1320,7 +1320,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202610211750168914BE510A99CD3071A9'}"
+    "tiktok": "sent to Buffer - publishing by itself, not confirmed live after 2.5 min (Buffer post 6b2159c14f485d112ab48475)"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-10-21T13:27",
@@ -1336,7 +1336,9 @@
    "caption_at_post": "Most people never get precise about what they want.\n\nKevin Trudeau gives the basic manifesting formula in simple steps. First, know exactly what you want. Then see yourself in possession of it in your mind's eye, and feel it as if it were already yours.\n\nHold that for about a minute, then release attachment to the outcome. Kevin says you repeat this cycle several times a day.\n\nHow clearly can you describe what you want?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #goals #mindset #kevintrudeau",
    "posted_at": "2026-10-21T13:50",
    "tiktok_file": "KT_SUCCESS3--01_picturegoals_38s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "failed - sent to Buffer - publishing by itself, not confirmed live after 2.5 min (Buffer ",
+   "tt_extra_at": "2026-12-15T10:14",
+   "tt_extra_slot": "fill 10:14"
   },
   {
    "file": "KT_SUCCESS3/01_samefeeling_40s.mp4",

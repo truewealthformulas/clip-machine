@@ -11946,7 +11946,13 @@
    "caption": "Nobody wants to hear how money really works.\n\nKevin Trudeau says that if you want a harvest, you have to plant seeds first. You till the soil, put the seed in, pull weeds for months and water it, and sometimes see nothing for months.\n\nHe says business and making money work the same way. The work comes first, and the harvest only arrives at a certain point.\n\nWhat are you planting right now that you can't see growing yet?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #success #mindset",
    "bytes": 15989920,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "facebook": "held - Facebook spaced 3h apart",
+    "tiktok": "held - Tiktok spaced 3h apart"
+   },
    "cta_kind": "question",
    "t5_best": 6.0,
    "t5_from": null,
@@ -11958,7 +11964,14 @@
    "scheduled_at": "2026-12-15T12:37",
    "cta_keyword": "GOALS",
    "cta_variant": 1,
-   "cine_v": 20
+   "cine_v": 20,
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dg-mQpJhI3O/",
+    "youtube": "https://youtube.com/shorts/w1KR6HvV_84"
+   },
+   "caption_at_post": "Nobody wants to hear how money really works.\n\nKevin Trudeau says that if you want a harvest, you have to plant seeds first. You till the soil, put the seed in, pull weeds for months and water it, and sometimes see nothing for months.\n\nHe says business and making money work the same way. The work comes first, and the harvest only arrives at a certain point.\n\nWhat are you planting right now that you can't see growing yet?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #success #mindset",
+   "posted_at": "2026-12-15T12:48"
   },
   {
    "file": "KT_TRUTH/01_nobodyinventedit_48s.mp4",

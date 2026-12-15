@@ -1380,7 +1380,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '2026102214001647440EF48595F401E059'}"
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-10-22T09:08",
@@ -1398,7 +1398,9 @@
    "caption_at_post": "You can't change a habit you never even notice.\n\nKevin Trudeau describes a one-on-one session where a man said something and Kevin stopped him. He asked the man to repeat what he had just said. The man couldn't.\n\nKevin then repeated the eight words for him. They were a statement that he was going to fail. The man had no idea, because it was pure habit.\n\nKevin's point: the first step is noticing what you say out of habit.\n\nWhat do you catch yourself saying without thinking?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #habits #success #mindset",
    "posted_at": "2026-10-22T10:00",
    "tiktok_file": "KT_SUCCESS3--02_eightwords_45s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-15T17:23",
+   "tt_extra_slot": "fill 17:23"
   },
   {
    "file": "KT_SUCCESS3/02_loveyourlife_52s.mp4",

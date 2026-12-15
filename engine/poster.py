@@ -867,6 +867,38 @@ def set_cover(vid, cover, tok):
         pass
 
 
+# ONE DESCRIPTION PER SHORT (15 Dec 2026, the owner said yes to "a unique
+# description on each Short"). Studio showed the same club line ("If you're
+# looking to improve your finances, improve your health...") on all 439 Shorts:
+# YouTube reads that as mass-reposted content, and "improve your health" breaks
+# the no-health-claims rule. YouTube now opens with the clip's own hook and ends
+# with the free audiobook link (a link works in a YouTube description).
+YT_FREE_URL = os.environ.get("YT_FREE_URL", "https://freeyourwish.kevintrudeau.com/?ref=ftad8p")
+_YT_DROP = re.compile(r"improve your finances|improve your health|watch the full video free|"
+                      r"in my highlights|link in (my|the) (bio|channel)|\bdm\b|^comment ", re.I)
+
+
+def yt_desc(caption):
+    lines = [l.rstrip() for l in (caption or "").split("\n")]
+    tags = [l for l in lines if l.strip().startswith("#")]
+    body = [l for l in lines if not l.strip().startswith("#") and not _YT_DROP.search(l)]
+    out, blank = [], False
+    for l in body:
+        if not l.strip():
+            if out and not blank:
+                out.append("")
+            blank = True
+        else:
+            out.append(l)
+            blank = False
+    while out and not out[-1].strip():
+        out.pop()
+    out += ["", "\U0001F3A7 FREE audiobook - Kevin Trudeau's Your Wish Is Your Command: " + YT_FREE_URL]
+    if tags:
+        out += ["", tags[-1]]
+    return "\n".join(out)
+
+
 def youtube(path, caption, public_url, clip=None):
     """Uploads the 59-second cut when one exists, otherwise the full clip.
 
@@ -916,6 +948,7 @@ def youtube(path, caption, public_url, clip=None):
     # also infers it from the aspect ratio and length, but the tag removes the
     # doubt and costs nothing.
     title = (yt_title(title_for(path, caption)) + " #Shorts")[:95]
+    caption = yt_desc(caption)
     body = {"snippet": {"title": title, "description": caption[:4900],
                         "categoryId": "22"},
             "status": {"privacyStatus": "public", "madeForKids": False,

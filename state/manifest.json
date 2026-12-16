@@ -11991,8 +11991,14 @@
    "file": "KT_TRUTH/01_nobodyinventedit_48s.mp4",
    "caption": "Nobody invented the secret to a better life. Kevin says so.\n\nKevin Trudeau points out that no scientist invented DNA. No researcher created the atom. No astronomer made a new planet. They discovered what was always there.\n\nHe says the same goes for electricity and quantum physics. Discovery, not invention, is how real truth shows up.\n\nWhen did you last learn something that felt like you had always known it?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
    "bytes": 11116782,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "cta_kind": "question",
    "t5_best": 35.1,
    "t5_from": null,
@@ -12004,7 +12010,16 @@
    "scheduled_at": "2026-12-16T06:41",
    "cta_keyword": "GOALS",
    "cta_variant": 3,
-   "cine_v": 20
+   "cine_v": 20,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1163109886063044/",
+    "instagram": "https://www.instagram.com/reel/DhAkFf6hgx4/",
+    "youtube": "https://youtube.com/shorts/E_Ug-pCcfM0",
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7719872565447085330"
+   },
+   "caption_at_post": "Nobody invented the secret to a better life. Kevin says so.\n\nKevin Trudeau points out that no scientist invented DNA. No researcher created the atom. No astronomer made a new planet. They discovered what was always there.\n\nHe says the same goes for electricity and quantum physics. Discovery, not invention, is how real truth shows up.\n\nWhen did you last learn something that felt like you had always known it?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
+   "posted_at": "2026-12-16T07:11"
   },
   {
    "file": "KT_TRUTH/02_cantbewrong_34s.mp4",

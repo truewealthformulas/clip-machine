@@ -12107,7 +12107,13 @@
    "caption": "How the wealthy defined financial freedom a century ago.\n\nKevin Trudeau explains how he went looking for the original definition. Back in the 1920s and 30s, a wealthy person held stocks or bonds that paid interest every year, so their money covered life without them trading hours for it.\n\nHe then brings that idea up to today's scale to put it in perspective.\n\nThe point, Kevin says, is money working for you so you are free from working just to cover your bills. Which part of that idea surprises you most?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #freedom #kevintrudeau",
    "bytes": 13251304,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "facebook": "held - Facebook spaced 3h apart",
+    "tiktok": "held - Tiktok spaced 3h apart"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-16T12:30",
    "cta_keyword": "GOALS",
@@ -12117,7 +12123,14 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cine_v": 20
+   "cine_v": 20,
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhBJ9WLqT6M/",
+    "youtube": "https://youtube.com/shorts/xCV4hyJ0NF0"
+   },
+   "caption_at_post": "How the wealthy defined financial freedom a century ago.\n\nKevin Trudeau explains how he went looking for the original definition. Back in the 1920s and 30s, a wealthy person held stocks or bonds that paid interest every year, so their money covered life without them trading hours for it.\n\nHe then brings that idea up to today's scale to put it in perspective.\n\nThe point, Kevin says, is money working for you so you are free from working just to cover your bills. Which part of that idea surprises you most?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #freedom #kevintrudeau",
+   "posted_at": "2026-12-16T12:39"
   },
   {
    "file": "KT_TRUTH2/01_nooneowns_51s.mp4",

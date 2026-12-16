@@ -1473,7 +1473,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261023182422D199385181E3DA41E72A'}"
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-10-23T13:58",
@@ -1491,7 +1491,9 @@
    "caption_at_post": "An old belief about money can quietly work against you.\n\nKevin Trudeau explains that someone in a family line may have absorbed the belief that money is the root of all evil. He says that kind of belief can sit in the background for generations.\n\nIn his teaching, it works as a hidden counter intention: you say you want wealth while an old belief says wealth is bad.\n\nWhat belief about money did you grow up hearing?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #mindset #success",
    "posted_at": "2026-10-23T14:24",
    "tiktok_file": "KT_MINDSET15--01_moneyrootevil_54s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-16T13:22",
+   "tt_extra_slot": "fill 13:22"
   },
   {
    "file": "KT_MINDSET15/02_beautywave_68s.mp4",

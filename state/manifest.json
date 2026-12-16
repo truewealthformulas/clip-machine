@@ -12139,7 +12139,13 @@
    "caption": "Great teachers never stop learning. Here is how to tell.\n\nKevin Trudeau shares signs to look for in anyone who teaches success or self-improvement. He points to appreciation, and to whether they still read books or believe they already know it all.\n\nHe calls that a low teachability index. As an example, he says the Dalai Lama reads every day and learns something new each day.\n\nWho do you listen to, and are they still learning?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits",
    "bytes": 11589120,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "held - Youtube spaced 5h apart",
+    "facebook": "held - Facebook spaced 3h apart",
+    "tiktok": "held - Tiktok spaced 3h apart"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-16T09:43",
    "cta_keyword": "GOALS",
@@ -12149,7 +12155,13 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cine_v": 20
+   "cine_v": 20,
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhA2I8nuCP6/"
+   },
+   "caption_at_post": "Great teachers never stop learning. Here is how to tell.\n\nKevin Trudeau shares signs to look for in anyone who teaches success or self-improvement. He points to appreciation, and to whether they still read books or believe they already know it all.\n\nHe calls that a low teachability index. As an example, he says the Dalai Lama reads every day and learns something new each day.\n\nWho do you listen to, and are they still learning?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits",
+   "posted_at": "2026-12-16T09:45"
   },
   {
    "file": "KT_WEALTH61/01_grabnowifi_53s.mp4",

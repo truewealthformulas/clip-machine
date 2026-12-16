@@ -12170,7 +12170,12 @@
    "caption": "The Grab founder had no air conditioning, no Wi-Fi and no pay.\n\nKevin Trudeau tells the story of how he built a super app. He worked 15 to 20 hours a day, seven days a week, in a hot, humid Malaysian room with no ventilation, tethering to his phone to get online.\n\nKevin's point is simple: the man was willing to do whatever it took. Most people are not, and that is the difference.\n\nWhat would you put up with to build something of your own?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #business #success #mindset",
    "bytes": 11785845,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "youtube": "held - Youtube spaced 5h apart",
+    "tiktok": "held - Tiktok spaced 3h apart",
+    "instagram": "held - Instagram spaced 2.5h apart while under review"
+   },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-16T11:36",
    "cta_keyword": "GOALS",
@@ -12180,7 +12185,13 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cine_v": 20
+   "cine_v": 20,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1542620334397017/"
+   },
+   "caption_at_post": "The Grab founder had no air conditioning, no Wi-Fi and no pay.\n\nKevin Trudeau tells the story of how he built a super app. He worked 15 to 20 hours a day, seven days a week, in a hot, humid Malaysian room with no ventilation, tethering to his phone to get online.\n\nKevin's point is simple: the man was willing to do whatever it took. Most people are not, and that is the difference.\n\nWhat would you put up with to build something of your own?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #business #success #mindset",
+   "posted_at": "2026-12-16T11:43"
   }
  ],
  "replan_v": 3

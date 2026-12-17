@@ -1,6 +1,6 @@
-# Posting health - Wed 16 Dec 2026 16:25
+# Posting health - Thu 17 Dec 2026 01:41
 
-- Posted today: **5** (target 5)
+- Posted today: **0** (target 5)
 - Queue: **2** clip(s) = 0.4 days, folders: KT_MINDSET62, KT_TRUTH2
 - Login problems: none
 - Retried once (upload glitches): 0

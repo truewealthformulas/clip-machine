@@ -1,0 +1,89 @@
+name: react
+# REACT TEMPLATE (17 Dec 2026, owner: "love it"): owner's voice hook + headline,
+# Kevin, the reactor moving like the owner, "Comment AUDIO" end card.
+# mode test  = make them and put them in the avatar release as REACT-TEST--... (nothing posts)
+# mode apply = replace the clip in the media release so every platform posts the new version
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test or apply"
+        default: "test"
+      count:
+        description: "How many queued clips (when files is empty)"
+        default: "3"
+      files:
+        description: "Optional: clip files, comma separated"
+        default: ""
+
+concurrency:
+  group: post
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MODE: ${{ github.event.inputs.mode }}
+      COUNT: ${{ github.event.inputs.count }}
+      FILES: ${{ github.event.inputs.files }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q pillow numpy
+      - run: sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Get the reactor, the owner's voice lines and the fonts
+        run: |
+          mkdir -p work && cd work
+          gh release download avatar -R "$GITHUB_REPOSITORY" -p "AVATAR--motion-blazer.mp4" -p "voz*.mp4" --clobber
+          mv AVATAR--motion-blazer.mp4 reactor.mp4
+          curl -sL -o Anton.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
+          cp ../factory/assets/Montserrat.ttf Inter.ttf
+          ls -la
+      - name: Pick the clips
+        run: |
+          python - <<'PY'
+          import json, os
+          m = json.load(open("state/manifest.json"))["clips"]
+          files = [f.strip() for f in os.environ.get("FILES", "").split(",") if f.strip()]
+          if not files:
+              q = [c for c in m if not c.get("done") and not c.get("dropped") and not c.get("react_v")
+                   and not str((c.get("status") or {}).get("instagram", "")).startswith("posted")]
+              q.sort(key=lambda c: c.get("scheduled_at") or "")
+              files = [c["file"] for c in q[: int(os.environ.get("COUNT") or 3)]]
+          open("work/files.txt", "w").write("\n".join(files))
+          print("\n".join(files))
+          PY
+      - name: Make the videos
+        working-directory: work
+        run: MANIFEST=../state/manifest.json python ../factory/react_template.py out $(cat files.txt)
+      - name: Test - save for review
+        if: env.MODE != 'apply'
+        working-directory: work
+        run: |
+          for f in out/*.mp4; do b=$(basename "$f"); cp "$f" "REACT-TEST--$b"; gh release upload avatar -R "$GITHUB_REPOSITORY" "REACT-TEST--$b" --clobber; done
+          { echo "### Test videos (avatar release)"; for f in out/*.mp4; do echo "- REACT-TEST--$(basename "$f")"; done; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Apply - swap into the posting queue
+        if: env.MODE == 'apply'
+        run: |
+          for f in work/out/*.mp4; do gh release upload media -R "$GITHUB_REPOSITORY" "$f" --clobber; done
+          python - <<'PY'
+          import json, os
+          rep = json.load(open("work/out/report.json"))
+          p = "state/manifest.json"; m = json.load(open(p))
+          for c in m["clips"]:
+              if c["file"] in rep:
+                  c["react_v"] = 1; c["react"] = rep[c["file"]]
+                  c.pop("tiktok_file", None); c.pop("yt_file", None)
+                  c["bytes"] = os.path.getsize("work/out/" + c["file"].replace("/", "--"))
+          json.dump(m, open(p, "w"), indent=1)
+          PY
+          git config user.name "clip-machine"; git config user.email "clip-machine@users.noreply.github.com"
+          git add state/manifest.json && git commit -m "react template: $(wc -l < work/files.txt) clips" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

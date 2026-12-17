@@ -1,0 +1,106 @@
+name: motion
+# Copies the owner's head movements (a short video of him listening) onto the
+# reactor's face with LivePortrait (free Hugging Face space). 16 Dec 2026, the
+# owner: "Look at my movement and emulate it to the avatar".
+# Upload the two files to the "avatar" release first (drag and drop), then run.
+on:
+  workflow_dispatch:
+    inputs:
+      src:
+        description: "Reactor photo in the avatar release"
+        default: "motion_source.jpg"
+      drv:
+        description: "Owner's movement video in the avatar release"
+        default: "motion_driving.mp4"
+      out:
+        description: "Name of the result"
+        default: "AVATAR--motion-blazer.mp4"
+      space:
+        description: "Hugging Face space"
+        default: "KwaiVGI/LivePortrait"
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      SRC: ${{ github.event.inputs.src }}
+      DRV: ${{ github.event.inputs.drv }}
+      OUT: ${{ github.event.inputs.out }}
+      SPACE: ${{ github.event.inputs.space }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q gradio_client
+      - run: sudo apt-get install -y -qq ffmpeg > /dev/null || true
+      - name: Get the two files
+        run: |
+          gh release download avatar -R "$GITHUB_REPOSITORY" -p "$SRC" -p "$DRV" --clobber
+          ls -la
+      - name: Copy the movement onto the face
+        run: |
+          python - <<'PY'
+          import os, json, shutil, glob
+          from gradio_client import Client, handle_file
+          src, drv, out, space = os.environ["SRC"], os.environ["DRV"], os.environ["OUT"], os.environ["SPACE"]
+          tok = os.environ.get("HF_TOKEN") or None
+          c = Client(space, hf_token=tok) if tok else Client(space)
+          api = c.view_api(return_format="dict", print_info=False)
+          eps = api.get("named_endpoints", {})
+          print("endpoints:", list(eps))
+          # the video-driven endpoint: has an image input and a video input
+          best = None
+          for name, ep in eps.items():
+              ps = ep.get("parameters", [])
+              kinds = " ".join(json.dumps(p.get("python_type", {})) + " " + str(p.get("label", "")) for p in ps).lower()
+              score = ("driving" in kinds) + ("video" in kinds) * 2 + ("image" in kinds) + ("source" in kinds)
+              if "video" in name.lower():
+                  score += 2
+              print(f"  {name}: {len(ps)} params, score {score}")
+              if best is None or score > best[0]:
+                  best = (score, name, ps)
+          _, name, ps = best
+          print("using", name)
+          kw = {}
+          for p in ps:
+              pn = p.get("parameter_name"); lab = str(p.get("label", "")).lower(); pt = json.dumps(p.get("python_type", {})).lower()
+              blob = (str(pn) + " " + lab).lower()
+              is_file = "filepath" in pt or "file" in pt or "dict" in pt
+              if is_file and "source" in blob and "video" not in blob:
+                  kw[pn] = handle_file(src)
+              elif is_file and "driving" in blob and "video" in blob and "pickle" not in blob:
+                  kw[pn] = {"video": handle_file(drv)} if "dict" in pt else handle_file(drv)
+              elif p.get("parameter_has_default"):
+                  kw[pn] = p.get("parameter_default")
+              else:
+                  kw[pn] = None
+              print(f"    {pn} [{lab}] <- {str(kw[pn])[:60]}")
+          res = c.predict(api_name=name, **kw)
+          print("result:", str(res)[:400])
+          files = []
+          def walk(x):
+              if isinstance(x, str) and os.path.exists(x):
+                  files.append(x)
+              elif isinstance(x, dict):
+                  for v in x.values(): walk(v)
+              elif isinstance(x, (list, tuple)):
+                  for v in x: walk(v)
+          walk(res)
+          vids = [f for f in files if f.lower().endswith((".mp4", ".mov", ".webm"))]
+          print("videos:", vids)
+          if not vids:
+              raise SystemExit("no video came back")
+          # first video = the animated face alone (the second is usually side by side)
+          shutil.copy(vids[0], out)
+          if len(vids) > 1:
+              shutil.copy(vids[1], out.replace(".mp4", "-compare.mp4"))
+          PY
+      - name: Save the result
+        run: |
+          ls -la "$OUT"*
+          for f in "$OUT" "${OUT%.mp4}-compare.mp4"; do [ -f "$f" ] && gh release upload avatar -R "$GITHUB_REPOSITORY" "$f" --clobber; done
+          echo "### Done: $OUT is in the avatar release" >> "$GITHUB_STEP_SUMMARY"

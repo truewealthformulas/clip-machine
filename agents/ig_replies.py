@@ -76,17 +76,28 @@ def main():
                          "post": (m.get("caption") or "")[:300]})
     # 9 Dec 2026, the owner: "Comment BOOK" -> the free e-book link by private DM
     # (Instagram private reply to a comment; allowed once per comment, within 7 days).
-    kw = os.environ.get("IG_DM_KW", "BOOK").strip()
-    url = os.environ.get("OFFER_URL", "").strip()
-    if kw and url:
-        hit = re.compile(rf"\b{re.escape(kw)}\b", re.I)
+    # 17 Dec 2026: the new videos end on "Comment AUDIO" (free audiobook). BOOK keeps
+    # sending the e-book link. Each keyword has its own link and message.
+    kws = [k.strip().upper() for k in os.environ.get("IG_DM_KW", "AUDIO,BOOK").split(",") if k.strip()]
+    links = {"AUDIO": os.environ.get("AUDIO_URL", "").strip(), "BOOK": os.environ.get("OFFER_URL", "").strip()}
+    kws = [k for k in kws if links.get(k) or os.environ.get("OFFER_URL")]
+    if kws:
+        hit = re.compile(r"\b(" + "|".join(re.escape(k) for k in kws) + r")\b", re.I)
         dm_state = set(state.get("dm", []))
         for c in [t for t in todo if hit.search(t["text"]) and t["id"] not in dm_state]:
+            k = hit.search(c["text"]).group(1).upper()
+            url = links.get(k) or os.environ.get("OFFER_URL", "").strip()
             es = bool(re.search(r"[áéíóúñ¿¡]|\b(gracias|quiero|libro|por favor|hola)\b", c["text"], re.I))
-            msg = (f"¡Aquí tienes el e-book gratis de Kevin! \U0001F4D6 {url}\n(Enlace de afiliado.) "
-                   f"¿Qué idea del video te llegó más?" if es else
-                   f"Here's Kevin's free e-book, as promised \U0001F4D6 {url}\n(Affiliate link.) "
-                   f"Which idea from the video hit you most?")
+            if k == "AUDIO":
+                msg = (f"¡Aquí tienes el audiolibro gratis de Kevin, Your Wish Is Your Command! \U0001F3A7 {url}\n"
+                       f"(Enlace de afiliado.) ¿Qué idea del video te llegó más?" if es else
+                       f"Here's Kevin's free audiobook, Your Wish Is Your Command \U0001F3A7 {url}\n"
+                       f"(Affiliate link.) Which idea from the video hit you most?")
+            else:
+                msg = (f"¡Aquí tienes el e-book gratis de Kevin! \U0001F4D6 {url}\n(Enlace de afiliado.) "
+                       f"¿Qué idea del video te llegó más?" if es else
+                       f"Here's Kevin's free e-book, as promised \U0001F4D6 {url}\n(Affiliate link.) "
+                       f"Which idea from the video hit you most?")
             print(f"DM to @{c['user']} for comment {c['text'][:60]!r}")
             dm_state.add(c["id"])
             done.add(c["id"])

@@ -4,6 +4,9 @@ name: react
 # mode test  = make them and put them in the avatar release as REACT-TEST--... (nothing posts)
 # mode apply = replace the clip in the media release so every platform posts the new version
 on:
+  workflow_run:             # 17 Dec: right after the factory adds new clips, before their first post
+    workflows: ["factory"]
+    types: [completed]
   schedule:
     - cron: "41 9 * * *"   # 17 Dec, owner OK: every morning convert the next 6 clips
   workflow_dispatch:
@@ -57,7 +60,9 @@ jobs:
           if not files:
               q = [c for c in m if not c.get("done") and not c.get("dropped") and not c.get("react_v")
                    and not str((c.get("status") or {}).get("instagram", "")).startswith("posted")]
-              q.sort(key=lambda c: c.get("scheduled_at") or "")
+              # 17 Dec: brand-new clips first (never posted anywhere), so EVERY platform
+              # gets the new format from the first post; then the rest by date.
+              q.sort(key=lambda c: (bool(c.get("posted_at")), c.get("scheduled_at") or ""))
               files = [c["file"] for c in q[: int(os.environ.get("COUNT") or 3)]]
           open("work/files.txt", "w").write("\n".join(files))
           print("\n".join(files))

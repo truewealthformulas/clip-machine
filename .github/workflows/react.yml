@@ -4,6 +4,8 @@ name: react
 # mode test  = make them and put them in the avatar release as REACT-TEST--... (nothing posts)
 # mode apply = replace the clip in the media release so every platform posts the new version
 on:
+  schedule:
+    - cron: "41 9 * * *"   # 17 Dec, owner OK: every morning convert the next 6 clips
   workflow_dispatch:
     inputs:
       mode:
@@ -29,8 +31,8 @@ jobs:
     timeout-minutes: 120
     env:
       GH_TOKEN: ${{ github.token }}
-      MODE: ${{ github.event.inputs.mode }}
-      COUNT: ${{ github.event.inputs.count }}
+      MODE: ${{ github.event.inputs.mode || 'apply' }}
+      COUNT: ${{ github.event.inputs.count || '6' }}
       FILES: ${{ github.event.inputs.files }}
     steps:
       - uses: actions/checkout@v4

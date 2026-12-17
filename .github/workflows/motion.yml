@@ -39,7 +39,7 @@ jobs:
           git clone --depth 1 https://github.com/KwaiVGI/LivePortrait lp
           pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
           pip install -q -r lp/requirements_base.txt
-          pip install -q onnxruntime huggingface_hub
+          pip install -q onnxruntime huggingface_hub requests
           cd lp && python -c "from huggingface_hub import snapshot_download as s; s('KwaiVGI/LivePortrait', local_dir='pretrained_weights', ignore_patterns=['*.git*', 'README.md', 'docs/*'])"
           ls -R pretrained_weights | head -40
           grep -n "force_cpu\|flag_crop_driving_video\|flag_relative" src/config/argument_config.py || true
@@ -50,8 +50,8 @@ jobs:
       - name: Copy the movement onto the face (CPU)
         working-directory: lp
         run: |
-          python inference.py -s "in/$SRC" -d "in/$DRV" -o out --flag_force_cpu --flag_crop_driving_video \
-            || python inference.py -s "in/$SRC" -d "in/$DRV" -o out --flag-force-cpu --flag-crop-driving-video
+          python inference.py -s "in/$SRC" -d "in/$DRV" -o out --flag_force_cpu --flag_crop_driving_video --no_flag_use_half_precision \
+            || python inference.py -s "in/$SRC" -d "in/$DRV" -o out --flag-force-cpu --flag-crop-driving-video --no-flag-use-half-precision
           ls -la out
       - name: Save the result
         run: |

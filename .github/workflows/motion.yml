@@ -39,8 +39,9 @@ jobs:
           git clone --depth 1 https://github.com/KwaiVGI/LivePortrait lp
           pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
           pip install -q -r lp/requirements_base.txt
-          pip install -q onnxruntime "huggingface_hub[cli]"
-          cd lp && huggingface-cli download KwaiVGI/LivePortrait --local-dir pretrained_weights --exclude "*.git*" "README.md" "docs"
+          pip install -q onnxruntime huggingface_hub
+          cd lp && python -c "from huggingface_hub import snapshot_download as s; s('KwaiVGI/LivePortrait', local_dir='pretrained_weights', ignore_patterns=['*.git*', 'README.md', 'docs/*'])"
+          ls -R pretrained_weights | head -40
           grep -n "force_cpu\|flag_crop_driving_video\|flag_relative" src/config/argument_config.py || true
       - name: Get the two files
         run: |

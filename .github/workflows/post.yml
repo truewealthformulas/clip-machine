@@ -94,15 +94,15 @@ jobs:
           KT_TZ: America/New_York
           # 5 a day, 5 Nov 2026, the owner: "lets post 5 per day".
           KT_SLOTS: "07:00,08:30,10:00,11:45,12:30,13:45,16:00,19:00,20:30,21:30"   # 18 Nov: 10 a day (YouTube + TikTok)
-          YTFB_PER_DAY: "4"    # 11 Dec: owner "lets post 4 a day, we want it to go viral, 1000+ views"
+          YTFB_PER_DAY: "2"    # 17 Dec: owner OK, fewer better posts (was 4)
           YT_PER_DAY: "2"       # 15 Dec: owner "yes" to 2 a day, best story clips only (was 7)
           YT_MIN_GAP_H: "5"
-          YTFB_MIN_GAP_H: "3"
-          TT_PER_DAY: "4"      # 11 Dec: owner "post 4 a day" (was 10)
-          TT_MIN_GAP_H: "3"
+          YTFB_MIN_GAP_H: "6"
+          TT_PER_DAY: "3"      # 17 Dec: owner OK, fewer better posts (was 4)
+          TT_MIN_GAP_H: "4"
           # Instagram on every slot again (was 3 a day, 4 h apart, while under review).
-          IG_PER_DAY: "5"        # 7 Dec: owner "5 in instagram" (trial reels, beside 3 carousels)
-          IG_MIN_GAP_H: "2.5"
+          IG_PER_DAY: "3"        # 17 Dec: owner OK, fewer better posts (was 5)
+          IG_MIN_GAP_H: "4"
           IG_REELS_PAUSE_UNTIL: "2026-11-24"
           AR_SLOTS: ${{ secrets.AR_SLOTS }}
           KT_PLATFORMS: ${{ secrets.KT_PLATFORMS }}
@@ -148,11 +148,11 @@ jobs:
           # 5 a day, 5 Nov 2026, the owner: "lets post 5 per day".
           KT_SLOTS: "07:00,08:30,10:00,11:45,12:30,13:45,16:00,19:00,20:30,21:30"   # 18 Nov: 10 a day (YouTube + TikTok)
           TT_EXTRA_SLOTS: ""   # 7 Dec: empty = FILL MODE - backlog tops TikTok up to TT_PER_DAY
-          TT_PER_DAY: "4"
-          TT_MIN_GAP_H: "3"
+          TT_PER_DAY: "3"
+          TT_MIN_GAP_H: "4"
           # Instagram on every slot again (was 3 a day, 4 h apart, while under review).
-          IG_PER_DAY: "5"        # 7 Dec: owner "5 in instagram" (trial reels, beside 3 carousels)
-          IG_MIN_GAP_H: "2.5"
+          IG_PER_DAY: "3"        # 17 Dec: owner OK, fewer better posts (was 5)
+          IG_MIN_GAP_H: "4"
           IG_REELS_PAUSE_UNTIL: "2026-11-24"
           AR_SLOTS: ${{ secrets.AR_SLOTS }}
           KT_PLATFORMS: ${{ secrets.KT_PLATFORMS }}

@@ -19,7 +19,7 @@ on:
         default: ""
 
 concurrency:
-  group: post
+  group: react   # own group: a new post run cancels whatever sits in "post"
   cancel-in-progress: false
 
 permissions:

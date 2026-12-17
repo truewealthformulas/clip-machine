@@ -1710,7 +1710,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202610221514339B61F7462AF33206BA62'}"
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-10-22T10:42",
@@ -1728,7 +1728,9 @@
    "caption_at_post": "You can't plant tomato seeds and expect oranges.\n\nKevin Trudeau says success is planting seeds and cultivating the crop. If you want oranges, you have to plant an orange tree seed. Then you can't expect fruit tomorrow.\n\nYou water it, you fertilize it, you trim it as it grows, and you let it become a tree. Kevin explains that there is a time for planting and a time for harvest.\n\nThe point is to plant the right seed and give it time.\n\nWhat seed are you planting right now?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset",
    "posted_at": "2026-10-22T11:14",
    "tiktok_file": "KT_MINDSET19--01_orangetree_46s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-17T11:39",
+   "tt_extra_slot": "fill 11:39"
   },
   {
    "file": "KT_MINDSET19/01_winnersteam_55s.mp4",

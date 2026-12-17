@@ -57,11 +57,27 @@ def speech(p):
 
 
 def strip_rows(p):
-    sh("ffmpeg", "-v", "error", "-y", "-ss", str(dur(p) * 0.4), "-i", p, "-frames:v", "1", "_f.png")
-    a = np.array(Image.open("_f.png").convert("L")).astype(int)
-    rows = np.where(a.mean(1) > 10)[0]
-    top = int(rows.min()); h = int(min(rows.max() - top + 1, 608))
-    return top, h - h % 2
+    """Where Kevin's video sits. Black bars above/below: use them. A blurred copy
+    behind him instead (older clips): use the two sharp edges of his frame."""
+    d, e, bars = dur(p), None, []
+    for t in (0.25, 0.45, 0.65):
+        sh("ffmpeg", "-v", "error", "-y", "-ss", f"{d * t:.2f}", "-i", p, "-frames:v", "1", "_f.png")
+        a = np.array(Image.open("_f.png").convert("L")).astype(float)
+        r = np.where(a.mean(1) > 10)[0]
+        if len(r):
+            bars.append((int(r.min()), int(r.max())))
+        x = np.abs(np.diff(a, axis=0)).mean(1); e = x if e is None else e + x
+    if bars:
+        top = min(b[0] for b in bars); bot = max(b[1] for b in bars)
+        if top > 200 and 450 <= bot - top + 1 <= 700:
+            return top, 608
+    best = None
+    for i in range(300, 1300):
+        for j in range(i + 450, min(i + 700, 1700)):
+            sc = (e[i] + e[j]) * (1 - abs((j - i) - 608) / 608)
+            if best is None or sc > best[0]:
+                best = (sc, i + 1, j + 1)
+    h = min(608, best[2] - best[1]); return best[1], h - h % 2
 
 
 def cut_point(p):

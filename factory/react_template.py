@@ -1,0 +1,213 @@
+"""REACT TEMPLATE (17 Dec 2026, owner: "love it").
+Every clip becomes: owner's voice hook + big white/black headline, Kevin's strip,
+the reactor (moving like the owner) below, "Comment AUDIO" end card.
+Usage: python factory/react_template.py OUTDIR file1 [file2 ...]
+Needs in CWD: reactor.mp4, voz01.mp4..voz20.mp4, Anton.ttf, Inter.ttf."""
+import os, sys, json, re, hashlib, subprocess
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+W, H, FPS = 1080, 1920, "24000/1001"
+WHITE, BLACK = (255, 255, 255), (0, 0, 0)
+ANTON, INTER = "Anton.ttf", "Inter.ttf"
+KY, RY, RH = 600, 1222, 698
+KMIN, KMAX = 22.0, 34.0
+TAG = "KEVIN TRUDEAU  \u2022  THE SUCCESS CLUB"
+INTROS = {1: "This idea changed how I think about money. Listen.",
+          2: "Most people get this backwards. Kevin explains it in twenty seconds.",
+          3: "If you only remember one thing today, make it this.",
+          4: "I wish someone had told me this ten years ago.",
+          5: "This is the part nobody teaches you in school.",
+          6: "Watch this before you set your next goal.",
+          7: "Kevin says this is why most people stay stuck.",
+          8: "Save this one. You'll want to hear it again.",
+          9: "Here's a story I can't stop thinking about.",
+          10: "Stop scrolling for twenty seconds. This is worth it.",
+          12: "Most people never hear this. Now you will."}
+KEYS = {"nobody": 1, "school": 1, "backwards": 1, "one": 1, "ten": 1, "money": 1, "story": 1,
+        "stuck": 1, "save": 1, "stop": 1, "never": 1, "goal": 1, "remember": 1}
+
+
+def sh(*a):
+    subprocess.run(a, check=True)
+
+
+def dur(p):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
+                                capture_output=True, text=True).stdout.strip() or 0)
+
+
+def pick_intro(file, caption):
+    t = (caption or "").lower()
+    if re.search(r"\b(money|rich|wealth|millionaire|income|debt|broke|cash|bank)\b", t):
+        return 1
+    if re.search(r"\b(prison|years ago|when i was|story|told me|once)\b", t):
+        return 9
+    pool = [2, 3, 4, 5, 6, 7, 8, 10, 12]
+    return pool[int(hashlib.md5(file.encode()).hexdigest(), 16) % len(pool)]
+
+
+def speech(p):
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-ac", "1", "-ar", "8000", "-f", "s16le", "-"],
+                         capture_output=True).stdout
+    a = np.frombuffer(raw, np.int16).astype(float); w = 400
+    e = np.array([np.sqrt((a[i:i + w] ** 2).mean()) for i in range(0, len(a) - w, w)])
+    on = np.where(e > e.max() * 0.12)[0]
+    return max(0, on[0] * w / 8000 - 0.12), min(len(a) / 8000, (on[-1] + 1) * w / 8000 + 0.2)
+
+
+def strip_rows(p):
+    sh("ffmpeg", "-v", "error", "-y", "-ss", str(dur(p) * 0.4), "-i", p, "-frames:v", "1", "_f.png")
+    a = np.array(Image.open("_f.png").convert("L")).astype(int)
+    rows = np.where(a.mean(1) > 10)[0]
+    top = int(rows.min()); h = int(min(rows.max() - top + 1, 608))
+    return top, h - h % 2
+
+
+def cut_point(p):
+    log = subprocess.run(["ffmpeg", "-i", p, "-af", "silencedetect=n=-32dB:d=0.30", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    starts = [float(x) for x in re.findall(r"silence_start: ([0-9.]+)", log)]
+    ok = [s for s in starts if KMIN <= s <= KMAX]
+    d = dur(p)
+    return min(d, ok[-1] + 0.15) if ok else min(d, KMAX)
+
+
+def font(sz, f=ANTON):
+    return ImageFont.truetype(f, sz)
+
+
+def shadow_text(d, xy, s, f, fill):
+    d.text((xy[0] + 4, xy[1] + 6), s, font=f, fill=(0, 0, 0, 170)); d.text(xy, s, font=f, fill=fill)
+
+
+def wrap(d, words, f, maxw):
+    lines, cur = [], []
+    for w in words:
+        if cur and d.textlength(" ".join(cur + [w]), font=f) > maxw:
+            lines.append(cur); cur = [w]
+        else:
+            cur.append(w)
+    return lines + [cur]
+
+
+def top_layer(hook, path):
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    words = hook.upper().split()
+    for sz in (112, 100, 90, 80, 72, 64):
+        f = font(sz); lines = wrap(d, words, f, W - 120); lh = int(sz * 1.14)
+        if len(lines) <= 3 and len(lines) * lh <= 365:
+            break
+    y = 215 + (370 - len(lines) * lh) // 2
+    for i, ln in enumerate(lines):
+        s = " ".join(ln); tw = d.textlength(s, font=f); x = (W - tw) / 2
+        if i == len(lines) - 1:
+            d.rounded_rectangle([x - 24, y + 10, x + tw + 24, y + int(sz * 1.12)], radius=14, fill=WHITE)
+            d.text((x, y), s, font=f, fill=BLACK)
+        else:
+            shadow_text(d, (x, y), s, f, WHITE)
+        y += lh
+    ft = font(30, INTER); tw = d.textlength(TAG, font=ft)
+    d.rounded_rectangle([(W - tw) / 2 - 24, 140, (W + tw) / 2 + 24, 196], radius=28, fill=(0, 0, 0, 160))
+    d.text(((W - tw) / 2, 150), TAG, font=ft, fill=WHITE)
+    d.rectangle([0, RY - 6, W, RY], fill=(255, 255, 255, 230))
+    im.save(path)
+
+
+def word_pngs(text, prefix):
+    f = font(78); d0 = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    words = text.upper().split(); lines = wrap(d0, words, f, W - 140)
+    pos, y = [], 1712 if len(lines) <= 2 else 1640
+    for ln in lines:
+        x = (W - d0.textlength(" ".join(ln), font=f)) / 2
+        for w in ln:
+            pos.append((w, x, y)); x += d0.textlength(w + " ", font=f)
+        y += 90
+    outs = []
+    for k in range(len(words)):
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        for w, x, y in pos[:k + 1]:
+            if re.sub(r"[^a-z]", "", w.lower()) in KEYS:
+                ww = d.textlength(w, font=f)
+                d.rounded_rectangle([x - 10, y + 8, x + ww + 10, y + 98], radius=10, fill=WHITE)
+                d.text((x, y), w, font=f, fill=BLACK)
+            else:
+                shadow_text(d, (x, y), w, f, WHITE)
+        p = f"{prefix}{k:02d}.png"; im.save(p); outs.append(p)
+    return words, outs
+
+
+def end_card(path):
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([70, 1660, W - 70, 1890], radius=34, fill=(255, 255, 255, 250))
+    for y, s, f in ((1680, "THE FULL TEACHING: HIS FREE AUDIOBOOK", font(54)), (1765, "COMMENT \u201cAUDIO\u201d", font(80))):
+        d.text(((W - d.textlength(s, font=f)) / 2, y), s, font=f, fill=BLACK)
+    im.save(path)
+
+
+def base(kv, rv, top, h):
+    fy = KY + (608 - h) // 2
+    return (f"color=c=black:s={W}x{H}:r={FPS}[bk];[{kv}]crop=1080:{h}:0:{top},setsar=1[k];"
+            f"[{rv}]fps={FPS},split[ra][rb];"
+            f"[ra]scale=1080:1080,crop=1080:{RH}:0:120,boxblur=24:3,eq=brightness=-0.10,setsar=1[rbg];"
+            f"[rb]scale=840:840,crop=840:{RH}:0:20,setsar=1[rfg];[rbg][rfg]overlay=120:0[r];"
+            f"[bk][k]overlay=0:{fy}:shortest=1[a];[a][r]overlay=0:{RY}:shortest=1[base]")
+
+
+ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-r", FPS]
+
+
+def make(clip, file, caption, out, slot):
+    top, h = strip_rows(clip)
+    hook = (caption or "").strip().split("\n")[0].strip() or "Kevin Trudeau"
+    n = pick_intro(file, caption); voice = f"voz{n:02d}.mp4"
+    v0, v1 = speech(voice); hd = v1 - v0
+    kend = cut_point(clip); kd = kend
+    top_layer(hook, "_top.png"); end_card("_end.png")
+    words, pngs = word_pngs(INTROS[n], "_w")
+    rd = dur("reactor.mp4"); r0 = (slot * 7.3) % max(1.0, rd - 1)
+    sh("ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-ss", f"{r0:.2f}", "-i", "reactor.mp4",
+       "-t", f"{hd + kd + 1:.2f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "_r.mp4")
+    L = [len(w) + 2 for w in words]; tot = sum(L); t = 0.08; st = []
+    for l in L:
+        st.append(t); t += (hd - 0.35) * l / tot
+    broll = max(0.0, dur(clip) * 0.5)
+    ins = ["-ss", f"{broll:.2f}", "-t", f"{hd:.3f}", "-i", clip, "-i", "_r.mp4", "-loop", "1", "-i", "_top.png"]
+    for p in pngs:
+        ins += ["-loop", "1", "-i", p]
+    fc = base("0:v", "1:v", top, h) + ";[base][2:v]overlay=0:0[b0];"; last = "b0"
+    for i, s0 in enumerate(st):
+        e = st[i + 1] if i + 1 < len(st) else hd + 1
+        fc += f"[{last}][{i + 3}:v]overlay=0:0:enable='between(t,{s0:.3f},{e:.3f})'[b{i + 1}];"; last = f"b{i + 1}"
+    k = len(pngs) + 3
+    fc += (f"[{last}]format=yuv420p[v];[{k}:a]atrim={v0:.3f}:{v1:.3f},asetpts=PTS-STARTPTS,aresample=48000,"
+           f"pan=stereo|c0=c0|c1=c0,loudnorm=I=-14:TP=-1.5[au]")
+    sh("ffmpeg", "-v", "error", "-y", *ins, "-i", voice, "-filter_complex", fc, "-map", "[v]", "-map", "[au]",
+       "-t", f"{hd:.3f}", *ENC, "_p1.mp4")
+    sh("ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anoisesrc=d=0.4:c=pink:a=0.5:r=48000", "-af",
+       "highpass=f=400,lowpass=f=6000,afade=t=in:d=0.25,afade=t=out:st=0.25:d=0.15,volume=0.3,pan=stereo|c0=c0|c1=c0",
+       "_wh.wav")
+    fc = (base("0:v", "1:v", top, h) + ";[base][2:v]overlay=0:0[b1];"
+          f"[b1][3:v]overlay=0:0:enable='gte(t,{kd - 3.6:.2f})',fade=t=in:st=0:d=0.10:color=white,format=yuv420p[v];"
+          "[0:a]loudnorm=I=-14:TP=-1.5[kk];[4:a][kk]amix=inputs=2:duration=longest:normalize=0[au]")
+    sh("ffmpeg", "-v", "error", "-y", "-t", f"{kd:.3f}", "-i", clip, "-ss", f"{hd:.3f}", "-i", "_r.mp4",
+       "-loop", "1", "-i", "_top.png", "-loop", "1", "-i", "_end.png", "-i", "_wh.wav", "-filter_complex", fc,
+       "-map", "[v]", "-map", "[au]", "-t", f"{kd:.3f}", *ENC, "_p2.mp4")
+    open("_l.txt", "w").write("file _p1.mp4\nfile _p2.mp4\n")
+    sh("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", "_l.txt", "-c", "copy",
+       "-movflags", "+faststart", out)
+    return {"intro": n, "hook": hook, "kevin_s": round(kd, 1), "total_s": round(dur(out), 1)}
+
+
+if __name__ == "__main__":
+    outdir = sys.argv[1]; os.makedirs(outdir, exist_ok=True)
+    man = json.load(open(os.environ.get("MANIFEST", "state/manifest.json")))["clips"]
+    by = {c["file"]: c for c in man}
+    report = {}
+    for i, f in enumerate(sys.argv[2:]):
+        c = by[f]; asset = f.replace("/", "--")
+        sh("gh", "release", "download", "media", "-R", os.environ["GITHUB_REPOSITORY"], "-p", asset, "--clobber")
+        out = os.path.join(outdir, asset)
+        report[f] = make(asset, f, c.get("caption"), out, i)
+        print(f, report[f], flush=True)
+    json.dump(report, open(os.path.join(outdir, "report.json"), "w"), indent=1)

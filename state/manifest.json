@@ -12093,8 +12093,14 @@
    "file": "KT_MINDSET62/02_boatcontrol_66s.mp4",
    "caption": "Is your life steering you, or are you steering it?\n\nKevin Trudeau uses a boat. With no rudder and no engine, wind and current control you. You are at effect.\n\nThen you realize you have an engine, a key and a steering wheel. Now no matter the wind or the current, you can go where you want to go.\n\nKevin says that is the difference between being at cause and being at effect over your environment.\n\nWhere in your life do you feel you are just drifting?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
    "bytes": 18910486,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "sent to Buffer - publishing by itself, not confirmed live after 2.5 min (Buffer post 6b23d5f61628344e26776c3f)"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-17T07:23",
    "cta_keyword": "GOALS",
@@ -12104,7 +12110,15 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cine_v": 20
+   "cine_v": 20,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1158268670137606/",
+    "instagram": "https://www.instagram.com/reel/DhDLRC0MYIp/",
+    "youtube": "https://youtube.com/shorts/_9SCp7Zb8-w"
+   },
+   "caption_at_post": "Is your life steering you, or are you steering it?\n\nKevin Trudeau uses a boat. With no rudder and no engine, wind and current control you. You are at effect.\n\nThen you realize you have an engine, a key and a steering wheel. Now no matter the wind or the current, you can go where you want to go.\n\nKevin says that is the difference between being at cause and being at effect over your environment.\n\nWhere in your life do you feel you are just drifting?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
+   "posted_at": "2026-12-17T07:33"
   },
   {
    "file": "KT_MINDSET63/02_financialfreedomdef_54s.mp4",

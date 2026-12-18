@@ -133,6 +133,12 @@ def main():
     changed = engine.plan(man)
     if changed:
         log(f"scheduled {changed} clip(s)")
+    try:
+        sw = prime_time(man, engine, poster)
+        if sw:
+            log(f"prime time: {sw} strong clip(s) moved to the evening slots")
+    except Exception as e:
+        log(f"prime time skipped: {e}")
 
     idxs, moved = engine.due_clips(man)
     if dry:
@@ -346,6 +352,47 @@ def main():
         engine.save(m2)
         log(f"{clip['file']}: {result}")
     return 0
+
+
+def prime_time(man, engine, poster):
+    """STRONGEST CLIPS AT 7-9:59 PM (18 Dec 2026, owner: "yes"). Reels get most
+    of their reach in the first hours, and the evening is when the most people
+    scroll. Within each day, the clips not yet posted swap times so the ones
+    with the strongest hooks take that day's evening slots. Only clips booked
+    at least 20 minutes ahead move, and only within their own day."""
+    from datetime import timedelta
+    lo, hi = os.environ.get("KT_PRIME", "19:00-21:59").split("-")
+    now = engine.now_local().replace(tzinfo=None)
+    soon = (now + timedelta(minutes=20)).strftime("%Y-%m-%dT%H:%M")
+
+    def strength(c):
+        return poster.story_score(c.get("caption") or "") + (1 if c.get("react_v") else 0)
+
+    days = {}
+    for i, c in enumerate(man["clips"]):
+        sa = (c.get("scheduled_at") or "")[:16]
+        if not sa or sa <= soon or c.get("posted_at") or c.get("done") or c.get("posting") \
+                or c.get("retry_only"):
+            continue
+        days.setdefault(sa[:10], []).append(i)
+    moved = 0
+    for d, idxs in days.items():
+        if len(idxs) < 2:
+            continue
+        times = sorted(man["clips"][i]["scheduled_at"][:16] for i in idxs)
+        prime = [t for t in times if lo <= t[11:16] <= hi]
+        if not prime:
+            continue
+        rest = [t for t in times if t not in prime]
+        ranked = sorted(idxs, key=lambda i: -strength(man["clips"][i]))
+        want = dict(zip(ranked, prime + rest))
+        for i, t in want.items():
+            if man["clips"][i]["scheduled_at"][:16] != t:
+                man["clips"][i]["scheduled_at"] = t
+                moved += 1
+    if moved:
+        engine.save(man)
+    return moved
 
 
 def ig_times_today(clips, today):

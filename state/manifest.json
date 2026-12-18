@@ -1835,7 +1835,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202610231713423C6721984579EE4D2670'}"
+    "tiktok": "sent to Buffer - publishing by itself, not confirmed live after 2.5 min (Buffer post 6b255aad818e37f1e72cfc9a)"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-10-23T12:39",
@@ -1853,7 +1853,9 @@
    "caption_at_post": "Why do ads make us spend money we don't have?\n\nKevin Trudeau says people get hypnotized by advertising and keep using their credit cards even when they can't afford it. He points to buying things we don't need to impress people we don't even like.\n\nHis point is that the issue is often spending habits, not only what comes in.\n\nWhat is one purchase you made just to impress someone?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #debt #money #kevintrudeau",
    "posted_at": "2026-10-23T13:13",
    "tiktok_file": "KT_DEBT--01_hypnotized_40s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "failed - sent to Buffer - publishing by itself, not confirmed live after 2.5 min (Buffer ",
+   "tt_extra_at": "2026-12-18T11:08",
+   "tt_extra_slot": "fill 11:08"
   },
   {
    "file": "KT_DEBT/01_usuryrule_54s.mp4",

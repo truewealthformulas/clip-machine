@@ -94,16 +94,31 @@ def check(mp4):
         if tag == "equal":
             for k in range(i2 - i1):
                 h2c[i1 + k] = j1 + k
-    err = []
-    for t in onsets:
-        idx = [n for n, x in enumerate(heard) if t - 0.6 <= x[0] <= t + 0.6]
-        if not idx:
-            continue
-        hi = min(idx, key=lambda n: abs(heard[n][0] - t))
-        ci = h2c.get(hi)
-        if ci is None or cap_words[ci][1] is None:
-            continue                     # the word at this pause does not open a caption
-        err.append((cap_words[ci][1] + LEAD_IN) - t)
+    def anchored(onsets):
+        err = []
+        for t in onsets:
+            idx = [n for n, x in enumerate(heard) if t - 0.6 <= x[0] <= t + 0.6]
+            if not idx:
+                continue
+            hi = min(idx, key=lambda n: abs(heard[n][0] - t))
+            ci = h2c.get(hi)
+            if ci is None or cap_words[ci][1] is None:
+                continue                 # the word at this pause does not open a caption
+            err.append((cap_words[ci][1] + LEAD_IN) - t)
+        return err
+    err = anchored(onsets)
+    # 18 Dec 2026: 95 of 168 clips came back "too few to judge" - Kevin talks
+    # without long stops, so -38dB/0.25s found only 2-4 pauses and the factory
+    # queued nothing for a day. Shorter, slightly louder pauses are still real
+    # word onsets; listen for those before giving up.
+    for noise, dur in (("-34dB", 0.18), ("-30dB", 0.12)):
+        if len(err) >= 5:
+            break
+        r2 = subprocess.run([FF, "-i", tmp + ".wav", "-af", f"silencedetect=noise={noise}:d={dur}",
+                             "-f", "null", "-"], capture_output=True, text=True).stderr
+        more = anchored([float(x) for x in re.findall(r"silence_end: ([\d.]+)", r2)])
+        if len(more) > len(err):
+            err = more
     if len(err) < 5:
         return None, f"only {len(err)} pause-anchored captions - too few to judge"
     med = st.median(err)

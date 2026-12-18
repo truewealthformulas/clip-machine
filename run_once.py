@@ -173,6 +173,25 @@ def main():
         if (hr >= qf or hr < qt) if qf > qt else (qf <= hr < qt):
             log(f"quiet hours ({qf}:00-{qt}:00) - {len(idxs)} clip(s) wait for the morning")
             idxs = []
+    # INSTAGRAM BACKFILL (18 Dec 2026, owner: "yes do that"). 94 clips went to
+    # Facebook/YouTube but were held on Instagram, and a clip with posted_at is
+    # never looked at again - so on days the factory made nothing, nothing
+    # posted. When nothing new is due, send ONE held clip to Instagram only
+    # (new react format first), inside the same daily cap and gap.
+    if not idxs and not dry and os.environ.get("IG_BACKFILL", "1") == "1" \
+            and "instagram" in poster.ENABLED:
+        try:
+            pick = ig_backfill_pick(man)
+        except Exception as e:
+            pick = None
+            log(f"instagram backfill skipped: {e}")
+        if pick is not None:
+            c = man["clips"][pick]
+            c["retry_only"] = ["instagram"]
+            c["ig_backfill"] = True
+            c["done"] = False
+            idxs = [pick]
+            log(f"instagram backfill: {c['file']}")
     if not idxs:
         engine.save(man)
         log("nothing due this run")
@@ -209,9 +228,7 @@ def main():
             from datetime import datetime
             now = engine.now_local()
             today = now.strftime("%Y-%m-%d")
-            ig = [c.get("posted_at") or "" for c in engine.load()["clips"]
-                  if (c.get("status") or {}).get("instagram") == "posted"
-                  and (c.get("posted_at") or "").startswith(today)]
+            ig = ig_times_today(engine.load()["clips"], today)
             last = max(ig) if ig else ""
             gap_h = float(os.environ.get("IG_MIN_GAP_H", "4"))
             mins = ((now.replace(tzinfo=None) - datetime.strptime(last[:16], "%Y-%m-%dT%H:%M"))
@@ -329,6 +346,57 @@ def main():
         engine.save(m2)
         log(f"{clip['file']}: {result}")
     return 0
+
+
+def ig_times_today(clips, today):
+    """When Instagram got a reel today: new clips (posted_at) and backfills (ig_posted_at)."""
+    out = []
+    for c in clips:
+        if (c.get("status") or {}).get("instagram") != "posted":
+            continue
+        for t in (c.get("posted_at") or "", c.get("ig_posted_at") or ""):
+            if t.startswith(today):
+                out.append(t)
+    return out
+
+
+def ig_backfill_pick(man):
+    """One already-posted clip Instagram never got, if the cap and gap allow it now."""
+    from datetime import datetime
+    import main as engine                 # main() already put engine/ on sys.path
+    hr = engine.now_local().hour
+    qf, qt = int(os.environ.get("KT_QUIET_FROM", "23")), int(os.environ.get("KT_QUIET_TO", "7"))
+    if (hr >= qf or hr < qt) if qf > qt else (qf <= hr < qt):
+        return None
+    now = engine.now_local()
+    today = now.strftime("%Y-%m-%d")
+    cap = int(os.environ.get("IG_PER_DAY", "3") or 0)
+    gap_h = float(os.environ.get("IG_MIN_GAP_H", "4"))
+    ig = ig_times_today(man["clips"], today)
+    if cap > 0 and len(ig) >= cap:
+        return None
+    if ig:
+        last = datetime.strptime(max(ig)[:16], "%Y-%m-%dT%H:%M")
+        if (now.replace(tzinfo=None) - last).total_seconds() < gap_h * 3600:
+            return None
+    if any(c.get("posting") or c.get("retry_only") for c in man["clips"]):
+        return None
+    flagged = {k for k in json.load(open(os.path.join(HERE, "factory", "flagged_sources.json")))
+               if not k.startswith("_")}
+    series = json.load(open(os.path.join(HERE, "factory", "kt_series.json")))
+    bad_brands = {v.get("brand") for v in series.values()
+                  if str(v.get("source", ""))[:-4] in flagged}
+    cands = []
+    for i, c in enumerate(man["clips"]):
+        st = str((c.get("status") or {}).get("instagram") or "")
+        if c.get("dropped") or not c.get("posted_at") or "flagged" in st:
+            continue
+        if st and not (st.startswith("held") or st.startswith("could not fetch")):
+            continue
+        if c["file"].split("/", 1)[0] in bad_brands:
+            continue
+        cands.append((1 if c.get("react_v") else 0, c.get("scheduled_at") or "", i))
+    return max(cands)[2] if cands else None
 
 
 if __name__ == "__main__":

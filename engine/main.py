@@ -546,7 +546,12 @@ def record(man, i, result, links):
     c["posting"] = False
     c.pop("posting_at", None)          # the lock is released with the flag
     c.pop("retry_only", None)          # one retry, not a standing instruction
-    c["posted_at"] = now_local().strftime("%Y-%m-%dT%H:%M")
+    if c.pop("ig_backfill", None):
+        # 18 Dec 2026: an Instagram backfill keeps the clip's first posted_at, so
+        # the YouTube/Facebook/TikTok daily counts do not see it as a new post.
+        c["ig_posted_at"] = now_local().strftime("%Y-%m-%dT%H:%M")
+    else:
+        c["posted_at"] = now_local().strftime("%Y-%m-%dT%H:%M")
     auto = [p for p in poster.ENABLED if p != "tiktok"]
     if auto and all(result.get(p) == "posted" for p in auto):
         c["done"] = True

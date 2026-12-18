@@ -906,6 +906,13 @@ def yt_desc(caption):
     return "\n".join(out)
 
 
+
+def ai_label(clip):
+    """Clips that show the AI reactor (new format, react_v) carry the AI label.
+    AI_LABEL_ALL=1 labels every post."""
+    return bool((clip or {}).get("react_v")) or os.environ.get("AI_LABEL_ALL") == "1"
+
+
 def youtube(path, caption, public_url, clip=None):
     """Uploads the 59-second cut when one exists, otherwise the full clip.
 
@@ -960,6 +967,8 @@ def youtube(path, caption, public_url, clip=None):
                         "categoryId": "22"},
             "status": {"privacyStatus": "public", "madeForKids": False,
                        "selfDeclaredMadeForKids": False}}
+    if ai_label(clip):                       # 18 Dec 2026: AI reactor -> altered/synthetic disclosure
+        body["status"]["containsSyntheticMedia"] = True
     init = requests.post(
         "https://www.googleapis.com/upload/youtube/v3/videos",
         params={"uploadType": "resumable", "part": "snippet,status"},
@@ -1117,9 +1126,22 @@ def instagram(path, caption, public_url, clip=None, trial=False):
     # disclosure. IG_PAID_LABEL=1 puts the label back.
     if PAID_LABEL:
         body["is_paid_partnership"] = "true"
+    # AI INFO LABEL. 18 Dec 2026: Instagram stopped recommending the account to
+    # non-followers: "your content must include an AI label". The new format's
+    # reactor is an AI avatar, so those reels say so at publish time
+    # (is_ai_generated, Content Publishing API, Jun 2026). It cannot be added
+    # through the API after publishing.
+    if ai_label(clip):
+        body["is_ai_generated"] = "true"
     r = requests.post(f"https://graph.facebook.com/v21.0/{ig}/media", timeout=T,
                       data=body)
     d = _j(r)
+    if not d.get("id") and body.get("is_ai_generated") and "is_ai_generated" in str(d):
+        print(f"  instagram: AI label refused ({str(d)[:120]}) - retried without it", flush=True)
+        body.pop("is_ai_generated", None)
+        r = requests.post(f"https://graph.facebook.com/v21.0/{ig}/media", timeout=T,
+                          data=body)
+        d = _j(r)
     if not d.get("id") and body.get("cover_url"):   # cover refused: keep the label, drop the cover
         body.pop("cover_url", None)
         r = requests.post(f"https://graph.facebook.com/v21.0/{ig}/media", timeout=T,
@@ -1235,11 +1257,15 @@ def instagram_story(path, public_url, clip=None):
         except Exception:
             pass
     sbody = {"media_type": "STORIES", "video_url": story_url, "access_token": tok}
+    if ai_label(clip):
+        sbody["is_ai_generated"] = "true"     # 18 Dec 2026: AI reactor
     if PAID_LABEL:
         sbody["is_paid_partnership"] = "true"        # same label as the reel
     r = _j(requests.post(f"https://graph.facebook.com/v21.0/{ig}/media", timeout=T, data=sbody))
     if not r.get("id") and PAID_LABEL:
         sbody.pop("is_paid_partnership")
+        r = _j(requests.post(f"https://graph.facebook.com/v21.0/{ig}/media", timeout=T, data=sbody))
+    if not r.get("id") and sbody.pop("is_ai_generated", None):
         r = _j(requests.post(f"https://graph.facebook.com/v21.0/{ig}/media", timeout=T, data=sbody))
     cid = r.get("id")
     if not cid:

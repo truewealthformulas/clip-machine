@@ -440,11 +440,12 @@ BIO_LINE = os.environ.get(
 # where the link really is. KT_CLUB=0 takes it off.
 CLUB_LINE = os.environ.get(
     "KT_CLUB_LINE",
-    "If you\u2019re looking to improve your finances, improve your health, create great "
-    "long-lasting relationships with like-minded people and feel better about yourself "
-    "\u2192 {where}")
+    # 17 Dec 2026, the owner: "the most important thing is the offer" - ONE offer on every
+    # platform, the free audiobook. The old line ("improve your health ...") broke the
+    # no-health-claims rule.
+    "\U0001F3A7 Kevin\u2019s audiobook Your Wish Is Your Command is FREE \u2192 {where}")
 CLUB_WHERE = {"instagram": "link in my bio \u2b06\ufe0f", "facebook": "link in my bio \u2b06\ufe0f",
-              "tiktok": "DM \u201cclub\u201d",   # owner 8 Nov: TikTok ends with DM "club"
+              "tiktok": "tap the Instagram icon on my profile \U0001F446",   # 17 Dec: free audiobook (TikTok bio has no link)
               "youtube": "link in the channel \u2b06\ufe0f"}   # owner 8 Nov
 
 
@@ -463,7 +464,8 @@ WATCH_LINE = {
 
 
 def _watch(platform, out):
-    if os.environ.get("KT_WATCH", "1") != "1":
+    # 17 Dec 2026, the owner: the free audiobook is the offer again (not Kevin's YouTube).
+    if os.environ.get("KT_WATCH", "0") != "1":
         return out
     new = WATCH_LINE.get(platform, WATCH_LINE["instagram"])
     lines, done = [], False
@@ -487,6 +489,9 @@ def with_club(platform, out, brand=""):
     out = _watch(platform, out)
     line = CLUB_LINE.format(where=CLUB_WHERE.get(platform, "link in my bio"))
     if line in out:
+        return out
+    # 17 Dec 2026: ONE offer line - when the caption already offers the free audiobook, add nothing.
+    if re.search(r"(?im)^.*(free|gratis).*your wish is your command|^.*your wish is your command.*(free|gratis)", out):
         return out
     # 11 Dec 2026 (YouTube at 0 views since 2 Dec, 70% swiped away): YouTube
     # gets the TikTok treatment - the hook opens, the club line goes last.
@@ -564,9 +569,10 @@ def ig_clean(caption):
     out = [first] + (["", question] if question else [])
     # 9 Dec 2026, the owner: comment-to-DM like the big Kevin fan page. The ask
     # sits in the caption with NO link; agents/ig_replies.py sends the link by DM.
-    kw = os.environ.get("IG_DM_KW", "BOOK").strip()
+    # 17 Dec 2026: matches the video's end card - AUDIO gets the free audiobook by DM.
+    kw = os.environ.get("IG_DM_KW", "AUDIO").strip()
     if kw:
-        out += ["", f"\U0001F4D6 Comment {kw} and I\u2019ll send you Kevin\u2019s free e-book"]
+        out += ["", f"\U0001F3A7 Comment {kw} and I\u2019ll send you Kevin\u2019s audiobook FREE"]
     return "\n".join(out + ([""," ".join(tags)] if tags else []))
 
 
@@ -875,7 +881,8 @@ def set_cover(vid, cover, tok):
 # with the free audiobook link (a link works in a YouTube description).
 YT_FREE_URL = os.environ.get("YT_FREE_URL", "https://freeyourwish.kevintrudeau.com/?ref=ftad8p")
 _YT_DROP = re.compile(r"improve your finances|improve your health|watch the full video free|"
-                      r"in my highlights|link in (my|the) (bio|channel)|\bdm\b|^comment ", re.I)
+                      r"in my highlights|link in (my|the) (bio|channel)|\bdm\b|^comment |^get access here|"
+                      r"audio training|instagram icon", re.I)
 
 
 def yt_desc(caption):

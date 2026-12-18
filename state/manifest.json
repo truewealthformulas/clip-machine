@@ -6156,9 +6156,10 @@
    "bytes": 5852513,
    "status": {
     "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "held - Tiktok spaced 3h apart",
-    "instagram": "held - Instagram spaced 2.5h apart while under review"
+    "tiktok": "held - Tiktok spaced 3h apart"
    },
    "cta_kind": "question",
    "cta_keyword": "GOALS",
@@ -6176,7 +6177,8 @@
    "posting": false,
    "links": {
     "facebook": "https://facebook.com/reel/2308806426643911/",
-    "youtube": "https://youtube.com/shorts/kFxomVH5bgc"
+    "youtube": "https://youtube.com/shorts/kFxomVH5bgc",
+    "instagram": "https://www.instagram.com/reel/DhGDjxQN5Vu/"
    },
    "caption_at_post": "Seeing is believing? Kevin says it works the other way around.\n\nKevin Trudeau explains that you have to believe first, when nothing is visible yet. Then the how shows up.\n\nHe describes faith, belief and confidence as knowing something is there even when you cannot see it yet, and says the how will always present itself.\n\nWhat would you go after if you stopped waiting for proof?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #confidence #success #mindset",
    "posted_at": "2026-12-01T12:55",
@@ -6187,7 +6189,9 @@
     "hook": "Seeing is believing? Kevin says it works the other way around.",
     "kevin_s": 30.2,
     "total_s": 33.9
-   }
+   },
+   "done": true,
+   "ig_posted_at": "2026-12-18T10:18"
   },
   {
    "file": "KT_ADVERSITY13/01_defeatsuccess_39s.mp4",

@@ -156,7 +156,8 @@ def word_pngs(text, prefix):
 def end_card(path):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([70, 1660, W - 70, 1890], radius=34, fill=(255, 255, 255, 250))
-    for y, s, f in ((1680, "THE FULL TEACHING: HIS FREE AUDIOBOOK", font(54)), (1765, "COMMENT \u201cAUDIO\u201d", font(80))):
+    # 17 Dec 2026: one offer everywhere - works on every platform (bio / profile link, or the AUDIO DM)
+    for y, s, f in ((1678, "GET KEVIN\u2019S AUDIOBOOK FREE", font(84)), (1790, "LINK ON MY PROFILE  \u2022  COMMENT \u201cAUDIO\u201d", font(50))):
         d.text(((W - d.textlength(s, font=f)) / 2, y), s, font=f, fill=BLACK)
     im.save(path)
 

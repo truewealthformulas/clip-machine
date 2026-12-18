@@ -6952,9 +6952,10 @@
    "bytes": 8982029,
    "status": {
     "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "in your TikTok inbox - open TikTok and tap post",
-    "instagram": "held - Instagram spaced 2.5h apart while under review"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "cta_kind": "question",
    "cta_keyword": "GOALS",
@@ -6972,7 +6973,8 @@
    "posting": false,
    "links": {
     "facebook": "https://facebook.com/reel/1722452876219599/",
-    "youtube": "https://youtube.com/shorts/ZHDEiZuf4H4"
+    "youtube": "https://youtube.com/shorts/ZHDEiZuf4H4",
+    "instagram": "https://www.instagram.com/reel/DhGfsdTzjqU/"
    },
    "caption_at_post": "Your head and your heart aren't where this feeling lives.\n\nKevin says to put your attention in your solar plexus and ask what emotion is there. Is it contracted, like anger or fear? Neutral, like satisfied? Or positive, like happy, excited and inspired?\n\nHe calls it your emotional guidance system and says having access to it is the first step to being lucky.\n\nWhat emotion is there for you right now?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #luck #kevintrudeau",
    "posted_at": "2026-12-03T14:13",
@@ -6983,7 +6985,9 @@
     "hook": "Your head and your heart aren't where this feeling lives.",
     "kevin_s": 32.8,
     "total_s": 36.1
-   }
+   },
+   "done": true,
+   "ig_posted_at": "2026-12-18T14:24"
   },
   {
    "file": "KT_MILLIONAIRE3/01_mouthmoney_50s.mp4",

@@ -49,7 +49,7 @@ def main():
     cat = json.load(open(os.path.join(HERE, "rumble_catalog.json")))
     have = {e.get("rumble") for e in idx.values()}
     pick = [(u, e) for u, e in sorted(cat.items(), key=lambda x: x[1]["date"], reverse=True)
-            if not e["short"] and e["dur"] >= 1200 and e["height"] >= 1080
+            if not e["short"] and e["dur"] >= 900 and e["height"] >= 1080   # 18 Dec: 15-20 min episodes count
             and u not in have and norm(e["title"])[:40] not in used]
     # THE MONTH'S LIST COMES FIRST (factory/source_plan.json, chosen with the owner).
     sp = os.path.join(HERE, "source_plan.json")

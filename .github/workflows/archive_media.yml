@@ -1,0 +1,24 @@
+name: archive-media
+on:
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "Only count what would move"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "47 8 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: archive-media
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: python agents/archive_media.py ${{ inputs.dry && '--dry' || '' }}

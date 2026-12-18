@@ -1803,7 +1803,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202610221916498271CC313D797B19B7ED'}"
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-10-22T14:34",
@@ -1821,7 +1821,9 @@
    "caption_at_post": "Positive thinkers often skip this important step.\n\nKevin Trudeau says the spiritual masters did two things when hard times came. First, they acknowledged how they felt instead of denying it. Kevin says most people deny their feelings, especially positive thinkers who try to reframe everything.\n\nSecond, they welcomed the challenge instead of resisting it. What you resist will persist.\n\nAre you resisting something in your life right now, or welcoming it?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #confidence",
    "posted_at": "2026-10-22T15:16",
    "tiktok_file": "KT_MINDSET21--02_acknowledgewelcome_42s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-18T07:01",
+   "tt_extra_slot": "fill 07:01"
   },
   {
    "file": "KT_DEBT/01_hypnotized_40s.mp4",

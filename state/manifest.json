@@ -12754,7 +12754,7 @@
   {
    "file": "KT_MILLIONAIRE2/01_peptalk_32s.mp4",
    "caption": "What do you say to yourself when nobody is around?\n\nKevin Trudeau says rich people give themselves out loud pep talks. \"I'm a winner. I'm going to make this happen.\" They don't say it in front of others. They say it to themselves.\n\nHe says most of us do the opposite and berate ourselves with our own words.\n\nWhich one sounds more like your inner voice?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #wealth #confidence",
-   "bytes": 13057572,
+   "bytes": 6954898,
    "done": false,
    "status": {},
    "cta_kind": "offer",
@@ -12764,12 +12764,17 @@
    "cover": "KT_MILLIONAIRE2--01_peptalk_32s__cover20.jpg",
    "cover_v": 4,
    "cine_cover": 20,
-   "tiktok_file": "KT_MILLIONAIRE2--01_peptalk_32s__tt.mp4",
    "ig_file": "KT_MILLIONAIRE2--01_peptalk_32s__ig.mp4",
-   "yt_file": "KT_MILLIONAIRE2--01_peptalk_32s__yt.mp4",
    "style": "T5",
    "t5_v": 5,
-   "cine_v": 20
+   "cine_v": 20,
+   "react_v": 1,
+   "react": {
+    "intro": 1,
+    "hook": "What do you say to yourself when nobody is around?",
+    "kevin_s": 31.5,
+    "total_s": 36.1
+   }
   },
   {
    "file": "KT_MINDSET10/01_nailpain_47s.mp4",
@@ -12814,7 +12819,7 @@
   {
    "file": "KT_MINDSET18/01_fedupformula_43s.mp4",
    "caption": "Wanting something starts with knowing what you're done with.\n\nKevin explains that before the vision and the goal comes a simpler step. Ask what in your life you will no longer tolerate and are fed up with.\n\nHe runs through everyday examples: the car, the home, the clothes, the bank balance, the maxed-out credit cards. His point is that you need some pain to get you to move.\n\nWhat are you most ready to stop tolerating?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #success #goals",
-   "bytes": 12973545,
+   "bytes": 6522208,
    "done": false,
    "status": {},
    "cta_kind": "question",
@@ -12824,17 +12829,22 @@
    "cover": "KT_MINDSET18--01_fedupformula_43s__cover20.jpg",
    "cover_v": 4,
    "cine_cover": 20,
-   "tiktok_file": "KT_MINDSET18--01_fedupformula_43s__tt.mp4",
    "ig_file": "KT_MINDSET18--01_fedupformula_43s__ig.mp4",
-   "yt_file": "KT_MINDSET18--01_fedupformula_43s__yt.mp4",
    "style": "T5",
    "t5_v": 5,
-   "cine_v": 20
+   "cine_v": 20,
+   "react_v": 1,
+   "react": {
+    "intro": 1,
+    "hook": "Wanting something starts with knowing what you're done with.",
+    "kevin_s": 31.3,
+    "total_s": 35.9
+   }
   },
   {
    "file": "KT_MINDSET18/01_pianotalent_39s.mp4",
    "caption": "Two people take the same class. Only one becomes great.\n\nKevin Trudeau gives an example. Two friends learn piano together, five days a week for a year. One plays fantastic and the other plays just okay. He says it comes down to natural ability.\n\nThe same goes for sports, where one kid always seems a natural. Kevin says we can all improve our abilities, but some people simply start with more.\n\nWhere do you think your natural ability lies?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #habits",
-   "bytes": 12668509,
+   "bytes": 7033568,
    "done": false,
    "status": {},
    "cta_kind": "question",
@@ -12844,12 +12854,17 @@
    "cover": "KT_MINDSET18--01_pianotalent_39s__cover20.jpg",
    "cover_v": 4,
    "cine_cover": 20,
-   "tiktok_file": "KT_MINDSET18--01_pianotalent_39s__tt.mp4",
    "ig_file": "KT_MINDSET18--01_pianotalent_39s__ig.mp4",
-   "yt_file": "KT_MINDSET18--01_pianotalent_39s__yt.mp4",
    "style": "T5",
    "t5_v": 5,
-   "cine_v": 20
+   "cine_v": 20,
+   "react_v": 1,
+   "react": {
+    "intro": 3,
+    "hook": "Two people take the same class. Only one becomes great.",
+    "kevin_s": 34.1,
+    "total_s": 37.9
+   }
   },
   {
    "file": "KT_MINDSET18/02_happybeforemoney_44s.mp4",
@@ -12912,7 +12927,7 @@
   {
    "file": "KT_MINDSET34/01_selfsabotage_50s.mp4",
    "caption": "Why do people get in their own way right before winning?\n\nKevin Trudeau says a hidden counter-intention can stop someone or make them sabotage themselves. It shows up as an irrational emotion or thought pattern when something pushes their buttons or they feel triggered.\n\nHe says different traditions give these blocks different names, but the pattern is the same. It works against goals and dreams, and unless it is cleared, a challenge is coming.\n\nWhen did you last get in your own way?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #goals #kevintrudeau",
-   "bytes": 16944819,
+   "bytes": 6587702,
    "done": false,
    "status": {},
    "cta_kind": "offer",
@@ -12921,7 +12936,14 @@
    "cta_variant": 15,
    "style": "T5",
    "t5_v": 5,
-   "cine_v": 20
+   "cine_v": 20,
+   "react_v": 1,
+   "react": {
+    "intro": 4,
+    "hook": "Why do people get in their own way right before winning?",
+    "kevin_s": 26.9,
+    "total_s": 30.8
+   }
   },
   {
    "file": "KT_MINDSET43/01_askeduniverse_47s.mp4",
@@ -12975,7 +12997,7 @@
   {
    "file": "KT_MINDSET46/02_bradyattitude_57s.mp4",
    "caption": "Knowledge is not what wins. Tom Brady says so.\n\nKevin Trudeau shares a Tom Brady interview. A team with eight five-star recruits beat a team with fifty. Brady said the difference isn't the numbers. It's how a player handles adversity, like three interceptions in a row.\n\nKevin says the same is true of trading and of making money. Mental and emotional toughness decide the outcome, not knowledge. Your attitude, not your aptitude, determines your altitude.\n\nHow do you react when things go wrong?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
-   "bytes": 14322761,
+   "bytes": 7634763,
    "done": false,
    "status": {},
    "cta_kind": "question",
@@ -12984,7 +13006,14 @@
    "cta_variant": 11,
    "style": "T5",
    "t5_v": 5,
-   "cine_v": 20
+   "cine_v": 20,
+   "react_v": 1,
+   "react": {
+    "intro": 1,
+    "hook": "Knowledge is not what wins. Tom Brady says so.",
+    "kevin_s": 34.0,
+    "total_s": 38.6
+   }
   },
   {
    "file": "KT_MINDSET52/01_liberace_37s.mp4",
@@ -13003,7 +13032,7 @@
   {
    "file": "KT_MINDSET52/01_richwave_33s.mp4",
    "caption": "Most people think on the wrong frequency, and nobody told them.\n\nKevin Trudeau says most people broadcast on the beta brainwave, which he calls the slave wave or the poverty wave.\n\nHe says his team found studies from major universities showing that rich people broadcast on the alpha-theta brainwave, and that their hippocampus is bigger and more active.\n\nKevin's point: the state your brain is in decides what you broadcast.\n\nDo you ever stop to notice what state your mind is in?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #wealth #mindset #kevintrudeau",
-   "bytes": 12980166,
+   "bytes": 7210571,
    "done": false,
    "status": {},
    "cta_kind": "offer",
@@ -13012,7 +13041,14 @@
    "cta_variant": 2,
    "style": "T5",
    "t5_v": 5,
-   "cine_v": 20
+   "cine_v": 20,
+   "react_v": 1,
+   "react": {
+    "intro": 1,
+    "hook": "Most people think on the wrong frequency, and nobody told them.",
+    "kevin_s": 31.0,
+    "total_s": 35.6
+   }
   },
   {
    "file": "KT_MINDSET56/01_raykroc_38s.mp4",

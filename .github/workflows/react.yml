@@ -51,7 +51,8 @@ jobs:
           # where the head tips right back and the face is hidden.
           cp AVATAR--motion-blazer.mp4 reactor.mp4
           cp AVATAR--motion-blazer.mp4 reactor_blazer.mp4
-          [ -f AVATAR--motion-smile.mp4 ] && cp AVATAR--motion-smile.mp4 reactor_smile.mp4
+          # 19 Dec 2026: owner - the smile reactor looks fake (face warps, eyes too open). Off until the redo is approved.
+          if [ -f AVATAR--motion-smile.mp4 ] && [ "${REACT_SMILE:-0}" = "1" ]; then cp AVATAR--motion-smile.mp4 reactor_smile.mp4; fi
           if [ -f AVATAR--motion-think.mp4 ]; then
             ffmpeg -v error -y -i AVATAR--motion-think.mp4 -filter_complex \
               "[0:v]trim=0:14.5,setpts=PTS-STARTPTS[a];[0:v]trim=start=20,setpts=PTS-STARTPTS[b];[a][b]concat=n=2:v=1[v]" \

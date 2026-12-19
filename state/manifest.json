@@ -12449,7 +12449,10 @@
     "hook": "Think the successful never had it rough? Look closer.",
     "kevin_s": 30.8,
     "total_s": 35.4
-   }
+   },
+   "scheduled_at": "2026-12-22T19:08",
+   "cta_keyword": "GOALS",
+   "cta_variant": 34
   },
   {
    "file": "KT_BUSINESS8/01_dressedupwealth_37s.mp4",
@@ -12464,7 +12467,10 @@
     "hook": "Nice clothes, a fedora, and a stranger asking if he was filming a movie.",
     "kevin_s": 26.4,
     "total_s": 31.0
-   }
+   },
+   "scheduled_at": "2026-12-24T20:34",
+   "cta_keyword": "GOALS",
+   "cta_variant": 51
   },
   {
    "file": "KT_CONTROL/01_awarenessfirst_45s.mp4",
@@ -12479,7 +12485,10 @@
     "hook": "You can't be controlled by something you actually notice.",
     "kevin_s": 28.6,
     "total_s": 32.0
-   }
+   },
+   "scheduled_at": "2026-12-25T07:09",
+   "cta_keyword": "GOALS",
+   "cta_variant": 64
   },
   {
    "file": "KT_HABITS/01_cantstopahabit_43s.mp4",
@@ -12494,7 +12503,10 @@
     "hook": "All that success training may never work. Here is why.",
     "kevin_s": 33.5,
     "total_s": 36.6
-   }
+   },
+   "scheduled_at": "2026-12-22T07:04",
+   "cta_keyword": "GOALS",
+   "cta_variant": 35
   },
   {
    "file": "KT_HAPPINESS2/01_pastwinsfocus_54s.mp4",
@@ -12509,7 +12521,10 @@
     "hook": "Part of being happy is where you point your attention.",
     "kevin_s": 32.3,
     "total_s": 35.3
-   }
+   },
+   "scheduled_at": "2026-12-23T06:51",
+   "cta_keyword": "GOALS",
+   "cta_variant": 46
   },
   {
    "file": "KT_HAPPINESS3/01_shyindna_40s.mp4",
@@ -12524,7 +12539,10 @@
     "hook": "Two shy parents and a new baby. Will the child be shy too?",
     "kevin_s": 25.5,
     "total_s": 28.4
-   }
+   },
+   "scheduled_at": "2026-12-25T08:15",
+   "cta_keyword": "GOALS",
+   "cta_variant": 66
   },
   {
    "file": "KT_LUCK11/01_fivemachines_41s.mp4",
@@ -12532,7 +12550,10 @@
    "bytes": 18302215,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-22T20:30",
+   "cta_keyword": "GOALS",
+   "cta_variant": 36
   },
   {
    "file": "KT_MANIFESTING10/01_richdoonething_41s.mp4",
@@ -12540,7 +12561,10 @@
    "bytes": 14224332,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-24T21:50",
+   "cta_keyword": "GOALS",
+   "cta_variant": 57
   },
   {
    "file": "KT_MANIFESTING11/01_whybookfail_44s.mp4",
@@ -12548,7 +12572,10 @@
    "bytes": 14669409,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-24T08:25",
+   "cta_keyword": "GOALS",
+   "cta_variant": 55
   },
   {
    "file": "KT_MANIFESTING35/01_manifestwrong_49s.mp4",
@@ -12556,7 +12583,10 @@
    "bytes": 15085282,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-22T10:05",
+   "cta_keyword": "GOALS",
+   "cta_variant": 37
   },
   {
    "file": "KT_MEMORY5/01_failingcalculus_58s.mp4",
@@ -12564,7 +12594,10 @@
    "bytes": 22728116,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-19T19:20",
+   "cta_keyword": "GOALS",
+   "cta_variant": 8
   },
   {
    "file": "KT_MEMORY7/01_shortlong_45s.mp4",
@@ -12572,7 +12605,10 @@
    "bytes": 15861486,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-23T11:33",
+   "cta_keyword": "GOALS",
+   "cta_variant": 47
   },
   {
    "file": "KT_MEMORY9/01_brainmuscle_31s.mp4",
@@ -12580,7 +12616,10 @@
    "bytes": 11869343,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-19T08:43",
+   "cta_keyword": "GOALS",
+   "cta_variant": 9
   },
   {
    "file": "KT_MILLIONAIRE/01_networthnotsales_40s.mp4",
@@ -12588,7 +12627,10 @@
    "bytes": 14693818,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-24T12:22",
+   "cta_keyword": "GOALS",
+   "cta_variant": 52
   },
   {
    "file": "KT_MILLIONAIRE2/01_peptalk_32s.mp4",
@@ -12596,7 +12638,10 @@
    "bytes": 11723737,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-20T07:30",
+   "cta_keyword": "GOALS",
+   "cta_variant": 12
   },
   {
    "file": "KT_MINDSET10/01_nailpain_47s.mp4",
@@ -12604,7 +12649,10 @@
    "bytes": 10065619,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-22T09:02",
+   "cta_keyword": "GOALS",
+   "cta_variant": 38
   },
   {
    "file": "KT_MINDSET17/01_fineintheend_31s.mp4",
@@ -12612,7 +12660,10 @@
    "bytes": 9303960,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-20T19:53",
+   "cta_keyword": "GOALS",
+   "cta_variant": 13
   },
   {
    "file": "KT_MINDSET18/01_fedupformula_43s.mp4",
@@ -12620,7 +12671,10 @@
    "bytes": 9190205,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-20T09:38",
+   "cta_keyword": "GOALS",
+   "cta_variant": 10
   },
   {
    "file": "KT_MINDSET18/01_pianotalent_39s.mp4",
@@ -12628,7 +12682,10 @@
    "bytes": 8908038,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-19T20:38",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_MINDSET18/02_happybeforemoney_44s.mp4",
@@ -12636,7 +12693,10 @@
    "bytes": 8923941,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-25T13:10",
+   "cta_keyword": "GOALS",
+   "cta_variant": 62
   },
   {
    "file": "KT_MINDSET2/01_glassesanalogy_57s.mp4",
@@ -12644,7 +12704,10 @@
    "bytes": 23938272,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-20T21:47",
+   "cta_keyword": "GOALS",
+   "cta_variant": 14
   },
   {
    "file": "KT_MINDSET20/01_dreambigsteps_50s.mp4",
@@ -12652,7 +12715,10 @@
    "bytes": 16571625,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-25T14:04",
+   "cta_keyword": "GOALS",
+   "cta_variant": 67
   },
   {
    "file": "KT_MINDSET34/01_selfsabotage_50s.mp4",
@@ -12660,7 +12726,10 @@
    "bytes": 17318105,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-20T11:49",
+   "cta_keyword": "GOALS",
+   "cta_variant": 15
   },
   {
    "file": "KT_MINDSET43/01_askeduniverse_47s.mp4",
@@ -12668,7 +12737,10 @@
    "bytes": 14866702,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-22T12:59",
+   "cta_keyword": "GOALS",
+   "cta_variant": 39
   },
   {
    "file": "KT_MINDSET46/01_rockefellerpipe_59s.mp4",
@@ -12676,7 +12748,10 @@
    "bytes": 21035460,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-21T19:30",
+   "cta_keyword": "GOALS",
+   "cta_variant": 20
   },
   {
    "file": "KT_MINDSET46/01_teachable_39s.mp4",
@@ -12684,7 +12759,10 @@
    "bytes": 12609565,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-19T10:34",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   },
   {
    "file": "KT_MINDSET46/02_bradyattitude_57s.mp4",
@@ -12692,7 +12770,10 @@
    "bytes": 17711756,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-20T08:45",
+   "cta_keyword": "GOALS",
+   "cta_variant": 11
   },
   {
    "file": "KT_MINDSET52/01_liberace_37s.mp4",
@@ -12700,7 +12781,10 @@
    "bytes": 11963849,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-23T08:52",
+   "cta_keyword": "GOALS",
+   "cta_variant": 48
   },
   {
    "file": "KT_MINDSET52/01_richwave_33s.mp4",
@@ -12708,7 +12792,10 @@
    "bytes": 10973768,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-19T21:43",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   },
   {
    "file": "KT_MINDSET56/01_raykroc_38s.mp4",
@@ -12716,7 +12803,10 @@
    "bytes": 12453033,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-20T12:03",
+   "cta_keyword": "GOALS",
+   "cta_variant": 16
   },
   {
    "file": "KT_MONEY14/01_easiermoney_60s.mp4",
@@ -12724,7 +12814,10 @@
    "bytes": 24591111,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-25T09:51",
+   "cta_keyword": "GOALS",
+   "cta_variant": 60
   },
   {
    "file": "KT_MONEY21/01_cutexpenses_35s.mp4",
@@ -12732,7 +12825,10 @@
    "bytes": 13566723,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-20T13:20",
+   "cta_keyword": "GOALS",
+   "cta_variant": 17
   },
   {
    "file": "KT_MONEY25/01_dreamwatch_54s.mp4",
@@ -12740,7 +12836,10 @@
    "bytes": 17954890,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-23T19:03",
+   "cta_keyword": "GOALS",
+   "cta_variant": 40
   },
   {
    "file": "KT_PRAYER4/01_hoarding_41s.mp4",
@@ -12748,7 +12847,10 @@
    "bytes": 17571591,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-20T15:34",
+   "cta_keyword": "GOALS",
+   "cta_variant": 18
   },
   {
    "file": "KT_PRAYER5/01_beaker_36s.mp4",
@@ -12756,7 +12858,10 @@
    "bytes": 13224215,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-24T06:22",
+   "cta_keyword": "GOALS",
+   "cta_variant": 59
   },
   {
    "file": "KT_PRIORITIES/01_schedulefun_49s.mp4",
@@ -12764,7 +12869,10 @@
    "bytes": 14491561,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-20T18:28",
+   "cta_keyword": "GOALS",
+   "cta_variant": 19
   },
   {
    "file": "KT_PRIORITIES5/01_protectday_54s.mp4",
@@ -12772,7 +12880,10 @@
    "bytes": 17055619,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-24T09:47",
+   "cta_keyword": "GOALS",
+   "cta_variant": 53
   },
   {
    "file": "KT_PRIORITIES9/01_scheduleeverything_51s.mp4",
@@ -12780,7 +12891,10 @@
    "bytes": 13682196,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-21T12:20",
+   "cta_keyword": "GOALS",
+   "cta_variant": 21
   },
   {
    "file": "KT_PRIORITIES9/02_pencilplan_41s.mp4",
@@ -12788,7 +12902,10 @@
    "bytes": 14631723,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-19T12:04",
+   "cta_keyword": "GOALS",
+   "cta_variant": 5
   },
   {
    "file": "KT_RELATIONSHIPS14/01_karmicgiftpeople_39s.mp4",
@@ -12796,7 +12913,10 @@
    "bytes": 12537926,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-23T09:59",
+   "cta_keyword": "GOALS",
+   "cta_variant": 41
   },
   {
    "file": "KT_RELATIONSHIPS14/02_mastermindonetrait_32s.mp4",
@@ -12804,7 +12924,10 @@
    "bytes": 10516052,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-19T06:42",
+   "cta_keyword": "GOALS",
+   "cta_variant": 3
   },
   {
    "file": "KT_RELATIONSHIPS9/01_changeyourself_39s.mp4",
@@ -12812,7 +12935,10 @@
    "bytes": 12986533,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-21T07:20",
+   "cta_keyword": "GOALS",
+   "cta_variant": 22
   },
   {
    "file": "KT_SECRET/01_richbeauty_49s.mp4",
@@ -12820,7 +12946,10 @@
    "bytes": 17521834,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-23T12:56",
+   "cta_keyword": "GOALS",
+   "cta_variant": 49
   },
   {
    "file": "KT_SUCCESS2/02_memoryinstitute_37s.mp4",
@@ -12828,7 +12957,10 @@
    "bytes": 11474425,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-21T13:08",
+   "cta_keyword": "GOALS",
+   "cta_variant": 23
   },
   {
    "file": "KT_SUCCESS29/02_degreememory_55s.mp4",
@@ -12836,7 +12968,10 @@
    "bytes": 15259502,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-25T11:43",
+   "cta_keyword": "GOALS",
+   "cta_variant": 63
   },
   {
    "file": "KT_SUCCESS50/01_failurehabits_32s.mp4",
@@ -12844,7 +12979,10 @@
    "bytes": 10140525,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-21T21:01",
+   "cta_keyword": "GOALS",
+   "cta_variant": 24
   },
   {
    "file": "KT_SUCCESS51/01_writingbeatstyping_30s.mp4",
@@ -12852,7 +12990,10 @@
    "bytes": 11430353,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-23T14:05",
+   "cta_keyword": "GOALS",
+   "cta_variant": 42
   },
   {
    "file": "KT_SUCCESS54/01_knowingnothing_38s.mp4",
@@ -12860,7 +13001,10 @@
    "bytes": 10097244,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-21T15:45",
+   "cta_keyword": "GOALS",
+   "cta_variant": 25
   },
   {
    "file": "KT_SUCCESS58/01_givingback_31s.mp4",
@@ -12868,7 +13012,10 @@
    "bytes": 10281412,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-24T13:08",
+   "cta_keyword": "GOALS",
+   "cta_variant": 56
   },
   {
    "file": "KT_SUCCESS76/01_seerking_61s.mp4",
@@ -12876,7 +13023,10 @@
    "bytes": 22119262,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-21T21:38",
+   "cta_keyword": "GOALS",
+   "cta_variant": 26
   },
   {
    "file": "KT_TRUTH3/01_fastestpath_35s.mp4",
@@ -12884,7 +13034,10 @@
    "bytes": 8344181,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-25T15:50",
+   "cta_keyword": "GOALS",
+   "cta_variant": 61
   },
   {
    "file": "KT_WEALTH17/01_skiingfishing_54s.mp4",
@@ -12892,7 +13045,10 @@
    "bytes": 23599153,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-21T08:13",
+   "cta_keyword": "GOALS",
+   "cta_variant": 27
   },
   {
    "file": "KT_WEALTH26/01_directvlaugh_65s.mp4",
@@ -12900,7 +13056,10 @@
    "bytes": 21071406,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-23T19:59",
+   "cta_keyword": "GOALS",
+   "cta_variant": 43
   },
   {
    "file": "KT_WEALTH29/01_jetbroke_55s.mp4",
@@ -12908,7 +13067,10 @@
    "bytes": 19381997,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-21T10:15",
+   "cta_keyword": "GOALS",
+   "cta_variant": 28
   },
   {
    "file": "KT_WEALTH3/01_safeworthy_54s.mp4",
@@ -12916,7 +13078,10 @@
    "bytes": 20767786,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-24T16:19",
+   "cta_keyword": "GOALS",
+   "cta_variant": 50
   },
   {
    "file": "KT_WEALTH31/01_speakoutloud_33s.mp4",
@@ -12924,7 +13089,10 @@
    "bytes": 10644523,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-21T12:13",
+   "cta_keyword": "GOALS",
+   "cta_variant": 29
   },
   {
    "file": "KT_WEALTH32/01_lounging_48s.mp4",
@@ -12932,7 +13100,10 @@
    "bytes": 12600278,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-24T18:23",
+   "cta_keyword": "GOALS",
+   "cta_variant": 58
   },
   {
    "file": "KT_WEALTH34/01_sandcastle_37s.mp4",
@@ -12940,7 +13111,10 @@
    "bytes": 9347415,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-19T12:11",
+   "cta_keyword": "GOALS",
+   "cta_variant": 6
   },
   {
    "file": "KT_WEALTH34/02_threepillars_54s.mp4",
@@ -12948,7 +13122,10 @@
    "bytes": 18076266,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-22T11:55",
+   "cta_keyword": "GOALS",
+   "cta_variant": 30
   },
   {
    "file": "KT_WEALTH37/01_debtfreedream_35s.mp4",
@@ -12956,7 +13133,10 @@
    "bytes": 11595047,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-23T15:41",
+   "cta_keyword": "GOALS",
+   "cta_variant": 44
   },
   {
    "file": "KT_WEALTH41/01_memorycred_41s.mp4",
@@ -12964,7 +13144,10 @@
    "bytes": 12546999,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-22T21:31",
+   "cta_keyword": "GOALS",
+   "cta_variant": 31
   },
   {
    "file": "KT_WEALTH42/01_workharderfixmoney_39s.mp4",
@@ -12972,7 +13155,10 @@
    "bytes": 13210802,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-19T13:43",
+   "cta_keyword": "GOALS",
+   "cta_variant": 4
   },
   {
    "file": "KT_WEALTH42/02_quittingnotfailure_53s.mp4",
@@ -12980,7 +13166,10 @@
    "bytes": 16250165,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-24T11:25",
+   "cta_keyword": "GOALS",
+   "cta_variant": 54
   },
   {
    "file": "KT_WEALTH45/01_dontwant_49s.mp4",
@@ -12988,7 +13177,10 @@
    "bytes": 15179131,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-22T13:07",
+   "cta_keyword": "GOALS",
+   "cta_variant": 32
   },
   {
    "file": "KT_WEALTH50/01_notquitting_55s.mp4",
@@ -12996,7 +13188,10 @@
    "bytes": 16749753,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-25T19:22",
+   "cta_keyword": "GOALS",
+   "cta_variant": 65
   },
   {
    "file": "KT_WEALTH50/02_dreamkillers_51s.mp4",
@@ -13004,7 +13199,10 @@
    "bytes": 17711833,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-19T15:30",
+   "cta_keyword": "GOALS",
+   "cta_variant": 7
   },
   {
    "file": "KT_WEALTH54/01_nomoneynodegree_34s.mp4",
@@ -13012,7 +13210,10 @@
    "bytes": 12471289,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-22T16:13",
+   "cta_keyword": "GOALS",
+   "cta_variant": 33
   },
   {
    "file": "KT_WEALTH63/01_coursesfail_55s.mp4",
@@ -13020,7 +13221,10 @@
    "bytes": 19629510,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-23T22:04",
+   "cta_keyword": "GOALS",
+   "cta_variant": 45
   }
  ],
  "replan_v": 3

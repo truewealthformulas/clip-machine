@@ -17,6 +17,9 @@ on:
       out:
         description: "Name of the result"
         default: "AVATAR--motion-blazer.mp4"
+      args:
+        description: "Extra LivePortrait options, e.g. --driving_multiplier 0.7 (softer face)"
+        default: ""
 
 permissions:
   contents: write
@@ -30,6 +33,7 @@ jobs:
       SRC: ${{ github.event.inputs.src }}
       DRV: ${{ github.event.inputs.drv }}
       OUT: ${{ github.event.inputs.out }}
+      ARGS: ${{ github.event.inputs.args }}
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: "3.10" }
@@ -50,7 +54,7 @@ jobs:
       - name: Copy the movement onto the face (CPU)
         working-directory: lp
         run: |
-          python inference.py -s "in/$SRC" -d "in/$DRV" -o out --flag_force_cpu --flag_crop_driving_video --no_flag_use_half_precision \
+          python inference.py -s "in/$SRC" -d "in/$DRV" -o out --flag_force_cpu --flag_crop_driving_video --no_flag_use_half_precision $ARGS \
             || python inference.py -s "in/$SRC" -d "in/$DRV" -o out --flag-force-cpu --flag-crop-driving-video --no-flag-use-half-precision
           ls -la out
       - name: Save the result

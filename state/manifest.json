@@ -12629,7 +12629,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-24T08:25",
+   "scheduled_at": "2026-12-24T09:47",
    "cta_keyword": "GOALS",
    "cta_variant": 55,
    "cover": "KT_MANIFESTING11--01_whybookfail_44s__cover20.jpg",
@@ -12738,7 +12738,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-24T12:22",
+   "scheduled_at": "2026-12-24T13:08",
    "cta_keyword": "GOALS",
    "cta_variant": 52,
    "cover": "KT_MILLIONAIRE--01_networthnotsales_40s__cover20.jpg",
@@ -13167,7 +13167,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-24T09:47",
+   "scheduled_at": "2026-12-24T11:25",
    "cta_keyword": "GOALS",
    "cta_variant": 53,
    "style": "T5",
@@ -13564,7 +13564,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-24T11:25",
+   "scheduled_at": "2026-12-24T12:22",
    "cta_keyword": "GOALS",
    "cta_variant": 54,
    "style": "T5",
@@ -13654,7 +13654,10 @@
    "bytes": 21694444,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-24T08:25",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   },
   {
    "file": "KT_WEALTH64/02_shinyobject_56s.mp4",
@@ -13662,7 +13665,10 @@
    "bytes": 18675715,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-22T10:05",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   }
  ],
  "replan_v": 3

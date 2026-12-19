@@ -46,8 +46,17 @@ jobs:
       - name: Get the reactor, the owner's voice lines and the fonts
         run: |
           mkdir -p work && cd work
-          gh release download avatar -R "$GITHUB_REPOSITORY" -p "AVATAR--motion-blazer.mp4" -p "voz*.mp4" --clobber
-          mv AVATAR--motion-blazer.mp4 reactor.mp4
+          gh release download avatar -R "$GITHUB_REPOSITORY" -p "AVATAR--motion-*.mp4" -p "voz*.mp4" --clobber
+          # 19 Dec 2026: three reactors (owner's own movements). "think" skips 14.5-20s,
+          # where the head tips right back and the face is hidden.
+          cp AVATAR--motion-blazer.mp4 reactor.mp4
+          cp AVATAR--motion-blazer.mp4 reactor_blazer.mp4
+          [ -f AVATAR--motion-smile.mp4 ] && cp AVATAR--motion-smile.mp4 reactor_smile.mp4
+          if [ -f AVATAR--motion-think.mp4 ]; then
+            ffmpeg -v error -y -i AVATAR--motion-think.mp4 -filter_complex \
+              "[0:v]trim=0:14.5,setpts=PTS-STARTPTS[a];[0:v]trim=start=20,setpts=PTS-STARTPTS[b];[a][b]concat=n=2:v=1[v]" \
+              -map "[v]" -an -c:v libx264 -preset veryfast -crf 18 reactor_think.mp4
+          fi
           curl -sL -o Anton.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
           cp ../factory/assets/Montserrat.ttf Inter.ttf
           ls -la

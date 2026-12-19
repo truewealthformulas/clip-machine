@@ -42,8 +42,11 @@ THEMES = [  # background, accent, soft text
     ((18, 14, 10), (226, 176, 98), (214, 204, 190)),
     ((10, 24, 20), (214, 190, 120), (196, 214, 204)),
 ]
-CLUB = ("If you’re looking to improve your finances, improve your health, create great long-lasting "
-        "relationships with like-minded people and feel better about yourself → link in my bio ⬆️")
+# 18 Dec 2026, the owner: "the carousels too have to match the offer". ONE
+# offer everywhere: Kevin's audiobook Your Wish Is Your Command, free. Comment
+# AUDIO -> agents/ig_replies.py DMs the link (it reads comments on every post).
+CLUB = "🎧 Kevin’s audiobook “Your Wish Is Your Command” is FREE → comment AUDIO and I’ll send it to you, or tap the link in my bio ⬆️"
+FB_CLUB = "🎧 Kevin’s audiobook “Your Wish Is Your Command” is FREE → link on my page ⬆️"
 
 
 def font(name, size, w=None):
@@ -155,15 +158,15 @@ def render(c, out_dir, seed):
     paths.append(im)
     # CTA
     im, d = canvas(theme, seed + 10)
-    t = "  ".join("SAVE THIS FOR LATER")
+    t = "  ".join("FREE FOR YOU")
     d.text(((W - d.textlength(t, font=SANS(30, 700))) / 2, 380), t, font=SANS(30, 700), fill=soft)
     d.line((W / 2 - 120, 440, W / 2 + 120, 440), fill=acc, width=4)
-    for j, line in enumerate(["The full lesson,", "free on YouTube"]):
+    for j, line in enumerate(["Kevin's audiobook,", "free"]):
         fl = SER(104)
         d.text(((W - d.textlength(line, font=fl)) / 2, 480 + j * 135), line, font=fl, fill=acc)
-    block(d, "Kevin Trudeau's full talks & training", SANS(40, 600), 800, (240, 240, 240), center=True)
-    block(d, "Link in my bio", BLACK(56), 930, (255, 255, 255), center=True)
-    block(d, "Share it with someone who needs it today.", SANS(34, 500), 1060, soft, center=True)
+    block(d, "Your Wish Is Your Command", SANS(40, 600), 800, (240, 240, 240), center=True)
+    block(d, "Comment AUDIO", BLACK(56), 930, (255, 255, 255), center=True)
+    block(d, "or tap the link in my bio", SANS(34, 500), 1060, soft, center=True)
     footer(d, tot, tot, theme)
     paths.append(im)
     out = []
@@ -309,7 +312,7 @@ def render_two(c, photos, out_dir):
             d.text((120, y), ln, font=fq, fill=(255, 255, 255))
             y += lh
         if i:
-            d.text((120, y + 24), "Hear the rest free on Kevin's YouTube · link in bio", font=SANS(32, 700),
+            d.text((120, y + 24), "Kevin's audiobook FREE · comment AUDIO", font=SANS(32, 700),
                    fill=(232, 190, 92))
         d.text((100, 1262), HANDLE, font=SANS(30, 600), fill=(210, 210, 210))
         t = "Swipe  →" if not i else "2/2"
@@ -368,11 +371,11 @@ def render_photo(c, photos, out_dir):
     im = _cover_crop(Image.open(photos[-1]).convert("RGB"), W, H)
     im = _fade(im, int(H * 0.25), int(H * 0.60), 240)
     d = ImageDraw.Draw(im)
-    label(d, "THE FULL TALKS", 120, 820)
+    label(d, "FREE AUDIOBOOK", 120, 820)
     d.rectangle((90, 880, 98, 1100), fill=RED)
-    d.text((120, 870), "HEAR THE REST", font=BLACK(92), fill=(255, 255, 255))
-    d.text((120, 980), "free on Kevin's YouTube.", font=SER(62), fill=(240, 236, 228))
-    d.text((120, 1070), "Link in my bio", font=SANS(44, 700), fill=(232, 190, 92))
+    d.text((120, 870), "GET IT FREE", font=BLACK(92), fill=(255, 255, 255))
+    d.text((120, 980), "Your Wish Is Your Command.", font=SER(62), fill=(240, 236, 228))
+    d.text((120, 1070), "Comment AUDIO · link in my bio", font=SANS(44, 700), fill=(232, 190, 92))
     footer(d, tot, tot, ((0, 0, 0), (0, 0, 0), (200, 200, 200)))
     slides.append(im)
     out = []
@@ -400,7 +403,7 @@ BOOK = os.environ.get("BOOK_TITLE", "Your Wish Is Your Command")
 
 def write_pain(rng):
     sysmsg = ("You write ORIGINAL Instagram carousels for The Success Club, a self-improvement page that "
-              "recommends Kevin Trudeau's book 'Your Wish Is Your Command'. Warm, direct, plain words, "
+              "shares Kevin Trudeau's audiobook 'Your Wish Is Your Command', free. Warm, direct, plain words, "
               "second person. NEVER promise or imply results: no money, income, health, healing or cure "
               "claims, no 'this book will fix'. You only name the feeling honestly. Return JSON only.")
     pains = "\n".join(f"- {k}: {q}" for k, q in PAINS)
@@ -409,8 +412,8 @@ def write_pain(rng):
             "per pain below, in this order: 'q' = the question (you may reword it slightly, max 8 words) and "
             "'body' = ONE punchy line (max 8 words) that names how it feels, so the reader thinks "
             "'that's me' - no advice, no promise.\n" + pains + "\n"
-            "Then caption: 3-4 sentences, opens with a question, names the feelings, says Kevin Trudeau "
-            "wrote '" + BOOK + "' about how he thinks about getting what you want in life (no promises), "
+            "Then caption: 3-4 sentences, opens with a question, names the feelings, says Kevin Trudeau's "
+            "audiobook '" + BOOK + "' is about how he thinks about getting what you want in life (no promises), "
             "asks readers to comment which question hit home, then 4 relevant hashtags.\n"
             'Reply: {"kicker":"","title":"","subtitle":"","pains":[{"q":"","body":""}],"caption":""}')
     c = AC.ask_json(sysmsg, user, max_tokens=2000)
@@ -494,12 +497,12 @@ def render_pain(c, out_dir, seed, photos=None):
         fl = SER(124)
         d.text(((W - d.textlength(line, font=fl)) / 2, y), line, font=fl, fill=acc)
         y += 150
-    block(d, "The book by Kevin Trudeau", SANS(40, 600), y + 10, (255, 255, 255), center=True)
+    block(d, "Kevin Trudeau's audiobook", SANS(40, 600), y + 10, (255, 255, 255), center=True)
     bw, bh, by = 640, 118, y + 110
     d.rounded_rectangle(((W - bw) / 2, by, (W + bw) / 2, by + bh), radius=59, fill=acc)
-    bt, bf = "GET THE BOOK", BLACK(52)
+    bt, bf = "GET IT FREE", BLACK(52)
     d.text(((W - d.textlength(bt, font=bf)) / 2, by + 30), bt, font=bf, fill=bg)
-    block(d, "Tap the link in my bio", SANS(38, 700), by + bh + 34, (255, 255, 255), center=True)
+    block(d, "Comment AUDIO or tap the link in my bio", SANS(38, 700), by + bh + 34, (255, 255, 255), center=True)
     _foot(d, tot, tot)
     ims.append(im)
     out = []
@@ -597,7 +600,8 @@ def fb_post(urls, caption):
         if not r.get("id"):
             raise RuntimeError(f"facebook photo refused: {str(r)[:200]}")
         ids.append(r["id"])
-    data = {"message": caption.replace("link in my bio ⬆️", "link on my page ⬆️"), "access_token": tok}
+    data = {"message": caption.replace(CLUB, FB_CLUB).replace("link in my bio ⬆️", "link on my page ⬆️"),
+            "access_token": tok}
     for i, pid in enumerate(ids):
         data[f"attached_media[{i}]"] = json.dumps({"media_fbid": pid})
     r = requests.post(f"{G}/{page}/feed", data=data, timeout=90).json()
@@ -656,9 +660,9 @@ def main():
         pics = pick_photos(state, len(c["pains"][:5]) + 2, rng) if os.path.isdir(GIN) else None
         paths = render_pain(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600, pics)
     if photo:
-        caption = c["caption"].strip() + "\n\n" + CLUB + "\n\n🎬 Watch the full video free on Kevin’s YouTube → link in my bio ⬆️"
+        caption = c["caption"].strip() + "\n\n" + CLUB
     else:   # a sales post: say so (#ad), link in bio
-        caption = (c["caption"].strip() + "\n\n📖 " + BOOK + " by Kevin Trudeau → link in my bio ⬆️\n\n#ad")
+        caption = (c["caption"].strip() + "\n\n" + CLUB + "\n\n#ad")
     try:  # 20 Nov 2026: one line from the audiobook too
         sys.path.insert(0, os.path.join(ROOT, "engine"))
         from poster import with_book

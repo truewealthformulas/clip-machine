@@ -1931,7 +1931,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "token refresh failed 200: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '2026102315151136F56A0AFF420D454F62'}"
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-10-23T10:41",
@@ -1949,7 +1949,9 @@
    "caption_at_post": "Paying on the due date and paying before the reporting date are not the same.\n\nKevin Trudeau explains that he keeps a mortgage and a car payment on purpose to support a good credit rating. He also uses a few credit cards, pays them off, and always pays before the reporting date, not the due date.\n\nHe is describing his own routine, not a promise for anyone else.\n\nDid you know your card has both dates?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #credit #money #kevintrudeau",
    "posted_at": "2026-10-23T11:15",
    "tiktok_file": "KT_DEBT--02_reportdate_39s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-19T16:21",
+   "tt_extra_slot": "fill 16:21"
   },
   {
    "file": "KT_SUCCESS4/01_whatpainmoves_64s.mp4",

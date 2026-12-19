@@ -47,6 +47,27 @@ def pick_intro(file, caption):
     return pool[int(hashlib.md5(file.encode()).hexdigest(), 16) % len(pool)]
 
 
+REACTORS = ["blazer", "think", "smile"]   # 19 Dec 2026: three reactor motions, all the owner's own movements
+
+
+def pick_reactor(file, caption, intro, last=None):
+    """Match the reactor to the clip's mood, and never the same one twice in a row.
+    think = story / "why" clips, smile = lessons and good news, blazer = the rest."""
+    hook = (caption or "").strip().split("\n")[0].lower()
+    if intro == 9 or re.search(r"\bwhy\b|\?", hook):
+        r = "think"
+    elif re.search(r"\b(secret|lesson|learn|habit|happy|happiness|success|win|winner|better|truth|rule|key)\b", hook):
+        r = "smile"
+    else:
+        r = "blazer"
+    have = [x for x in REACTORS if os.path.exists(f"reactor_{x}.mp4")] or ["blazer"]
+    if r not in have:
+        r = have[0]
+    if r == last and len(have) > 1:
+        r = have[(have.index(r) + 1 + int(hashlib.md5(file.encode()).hexdigest(), 16) % (len(have) - 1)) % len(have)]
+    return r
+
+
 def speech(p):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-ac", "1", "-ar", "8000", "-f", "s16le", "-"],
                          capture_output=True).stdout
@@ -174,7 +195,7 @@ def base(kv, rv, top, h):
 ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-r", FPS]
 
 
-def make(clip, file, caption, out, slot):
+def make(clip, file, caption, out, slot, last_reactor=None):
     top, h = strip_rows(clip)
     hook = (caption or "").strip().split("\n")[0].strip() or "Kevin Trudeau"
     n = pick_intro(file, caption); voice = f"voz{n:02d}.mp4"
@@ -182,8 +203,10 @@ def make(clip, file, caption, out, slot):
     kend = cut_point(clip); kd = kend
     top_layer(hook, "_top.png"); end_card("_end.png")
     words, pngs = word_pngs(INTROS[n], "_w")
-    rd = dur("reactor.mp4"); r0 = (slot * 7.3) % max(1.0, rd - 1)
-    sh("ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-ss", f"{r0:.2f}", "-i", "reactor.mp4",
+    rx = pick_reactor(file, caption, n, last_reactor)
+    rfile = f"reactor_{rx}.mp4" if os.path.exists(f"reactor_{rx}.mp4") else "reactor.mp4"
+    rd = dur(rfile); r0 = (slot * 7.3) % max(1.0, rd - 1)
+    sh("ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-ss", f"{r0:.2f}", "-i", rfile,
        "-t", f"{hd + kd + 1:.2f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "_r.mp4")
     L = [len(w) + 2 for w in words]; tot = sum(L); t = 0.08; st = []
     for l in L:
@@ -213,7 +236,7 @@ def make(clip, file, caption, out, slot):
     open("_l.txt", "w").write("file _p1.mp4\nfile _p2.mp4\n")
     sh("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", "_l.txt", "-c", "copy",
        "-movflags", "+faststart", out)
-    return {"intro": n, "hook": hook, "kevin_s": round(kd, 1), "total_s": round(dur(out), 1)}
+    return {"intro": n, "reactor": rx, "hook": hook, "kevin_s": round(kd, 1), "total_s": round(dur(out), 1)}
 
 
 if __name__ == "__main__":
@@ -221,10 +244,12 @@ if __name__ == "__main__":
     man = json.load(open(os.environ.get("MANIFEST", "state/manifest.json")))["clips"]
     by = {c["file"]: c for c in man}
     report = {}
+    last = None
     for i, f in enumerate(sys.argv[2:]):
         c = by[f]; asset = f.replace("/", "--")
         sh("gh", "release", "download", "media", "-R", os.environ["GITHUB_REPOSITORY"], "-p", asset, "--clobber")
         out = os.path.join(outdir, asset)
-        report[f] = make(asset, f, c.get("caption"), out, i)
+        report[f] = make(asset, f, c.get("caption"), out, i, last)
+        last = report[f].get("reactor")
         print(f, report[f], flush=True)
     json.dump(report, open(os.path.join(outdir, "report.json"), "w"), indent=1)

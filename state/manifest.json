@@ -13017,7 +13017,8 @@
    "done": false,
    "status": {
     "facebook": "held - Facebook limited to 2 a day",
-    "instagram": "held - Instagram limited to 3 a day while under review",
+    "instagram": "posted",
+    "instagram_story": "story posted",
     "youtube": "held - Youtube spaced 5h apart",
     "tiktok": "held - Tiktok limited to 3 a day"
    },
@@ -13039,9 +13040,12 @@
    "links": {
     "facebook": "https://facebook.com/reel/1486025137055314/",
     "youtube": "https://youtube.com/shorts/Ve1oWIyHOIU",
-    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7721212984453909780"
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7721212984453909780",
+    "instagram": "https://www.instagram.com/reel/DhK2qVRhxuE/"
    },
-   "posted_at": "2026-12-19T21:52"
+   "posted_at": "2026-12-19T21:52",
+   "caption_at_post": "You think you know it all? Kevin Trudeau was once the same.\n\nHe says you have to be teachable. Kevin was taught to have a high teachability index: a willingness to learn and a willingness to accept change.\n\nHe meets people in their twenties who think they know everything. He admits he felt the same at 22 and 23, when the old guys seemed to know nothing. Now he's the old guy. His advice is to be an empty vessel, open to learning and change.\n\nWhen did you last change your mind about something important?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
+   "ig_posted_at": "2026-12-20T07:02"
   },
   {
    "file": "KT_MINDSET46/02_bradyattitude_57s.mp4",

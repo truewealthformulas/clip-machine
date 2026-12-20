@@ -12855,7 +12855,8 @@
    "done": false,
    "status": {
     "facebook": "held - Facebook spaced 6h apart",
-    "instagram": "held - Instagram spaced 4h apart while under review",
+    "instagram": "posted",
+    "instagram_story": "story posted",
     "youtube": "held - Youtube spaced 5h apart",
     "tiktok": "held - Tiktok spaced 4h apart"
    },
@@ -12881,9 +12882,12 @@
    "links": {
     "facebook": "https://facebook.com/reel/1849864209414780/",
     "youtube": "https://youtube.com/shorts/QD0CqOb-JTg",
-    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7721396534469840148"
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7721396534469840148",
+    "instagram": "https://www.instagram.com/reel/DhLTSWLsud4/"
    },
-   "posted_at": "2026-12-20T09:55"
+   "posted_at": "2026-12-20T09:55",
+   "caption_at_post": "Wanting something starts with knowing what you're done with.\n\nKevin explains that before the vision and the goal comes a simpler step. Ask what in your life you will no longer tolerate and are fed up with.\n\nHe runs through everyday examples: the car, the home, the clothes, the bank balance, the maxed-out credit cards. His point is that you need some pain to get you to move.\n\nWhat are you most ready to stop tolerating?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #success #goals",
+   "ig_posted_at": "2026-12-20T11:12"
   },
   {
    "file": "KT_MINDSET18/01_pianotalent_39s.mp4",

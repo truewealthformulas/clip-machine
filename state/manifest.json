@@ -12518,7 +12518,7 @@
     "kevin_s": 28.6,
     "total_s": 32.0
    },
-   "scheduled_at": "2026-12-25T07:09",
+   "scheduled_at": "2026-12-25T20:00",
    "cta_keyword": "GOALS",
    "cta_variant": 64,
    "cover": "KT_CONTROL--01_awarenessfirst_45s__cover20.jpg",
@@ -12599,7 +12599,7 @@
     "kevin_s": 25.5,
     "total_s": 28.4
    },
-   "scheduled_at": "2026-12-25T08:15",
+   "scheduled_at": "2026-12-25T21:48",
    "cta_keyword": "GOALS",
    "cta_variant": 66,
    "cover": "KT_HAPPINESS3--01_shyindna_40s__cover20.jpg",
@@ -12932,7 +12932,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-25T13:10",
+   "scheduled_at": "2026-12-25T09:51",
    "cta_keyword": "GOALS",
    "cta_variant": 62,
    "cover": "KT_MINDSET18--02_happybeforemoney_44s__cover20.jpg",
@@ -12985,7 +12985,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-25T14:04",
+   "scheduled_at": "2026-12-25T11:43",
    "cta_keyword": "GOALS",
    "cta_variant": 67,
    "cover": "KT_MINDSET20--01_dreambigsteps_50s__cover20.jpg",
@@ -13218,7 +13218,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-25T09:51",
+   "scheduled_at": "2026-12-25T07:09",
    "cta_keyword": "GOALS",
    "cta_variant": 60,
    "style": "T5",
@@ -13489,7 +13489,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-25T11:43",
+   "scheduled_at": "2026-12-25T08:15",
    "cta_keyword": "GOALS",
    "cta_variant": 63,
    "style": "T5",
@@ -13571,7 +13571,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-25T15:50",
+   "scheduled_at": "2026-12-25T13:10",
    "cta_keyword": "GOALS",
    "cta_variant": 61,
    "style": "T5",
@@ -13960,7 +13960,10 @@
    "bytes": 12773192,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-25T14:04",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_MONEY32/01_dnabeliefs_45s.mp4",
@@ -13968,7 +13971,10 @@
    "bytes": 12914690,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-25T15:50",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   }
  ],
  "replan_v": 3

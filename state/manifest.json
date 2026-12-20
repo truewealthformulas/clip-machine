@@ -12784,7 +12784,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-20T19:53",
+   "scheduled_at": "2026-12-20T21:47",
    "cta_keyword": "GOALS",
    "cta_variant": 12,
    "cover": "KT_MILLIONAIRE2--01_peptalk_32s__cover20.jpg",
@@ -12829,7 +12829,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-20T21:47",
+   "scheduled_at": "2026-12-20T19:53",
    "cta_keyword": "GOALS",
    "cta_variant": 13,
    "cover": "KT_MINDSET17--01_fineintheend_31s__cover20.jpg",
@@ -12853,7 +12853,12 @@
    "caption": "Wanting something starts with knowing what you're done with.\n\nKevin explains that before the vision and the goal comes a simpler step. Ask what in your life you will no longer tolerate and are fed up with.\n\nHe runs through everyday examples: the car, the home, the clothes, the bank balance, the maxed-out credit cards. His point is that you need some pain to get you to move.\n\nWhat are you most ready to stop tolerating?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #success #goals",
    "bytes": 6522208,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "held - Facebook spaced 6h apart",
+    "instagram": "held - Instagram spaced 4h apart while under review",
+    "youtube": "held - Youtube spaced 5h apart",
+    "tiktok": "held - Tiktok spaced 4h apart"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-20T09:38",
    "cta_keyword": "GOALS",
@@ -12871,7 +12876,14 @@
     "hook": "Wanting something starts with knowing what you're done with.",
     "kevin_s": 31.3,
     "total_s": 35.9
-   }
+   },
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1849864209414780/",
+    "youtube": "https://youtube.com/shorts/QD0CqOb-JTg",
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7721396534469840148"
+   },
+   "posted_at": "2026-12-20T09:55"
   },
   {
    "file": "KT_MINDSET18/01_pianotalent_39s.mp4",
@@ -13389,7 +13401,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-21T07:20",
+   "scheduled_at": "2026-12-21T21:01",
    "cta_keyword": "GOALS",
    "cta_variant": 22,
    "style": "T5",
@@ -13453,7 +13465,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-21T21:01",
+   "scheduled_at": "2026-12-21T21:38",
    "cta_keyword": "GOALS",
    "cta_variant": 24,
    "style": "T5",
@@ -13507,7 +13519,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-21T21:38",
+   "scheduled_at": "2026-12-21T07:20",
    "cta_keyword": "GOALS",
    "cta_variant": 26,
    "style": "T5",

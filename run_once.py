@@ -130,6 +130,10 @@ def main():
         log(f"re-planning {cleared} clip(s)" + (" (new rules)" if replan else " (missed slots)"))
         engine.save(man)
 
+    fixed = repair_held_but_live(man)
+    if fixed:
+        engine.save(man)
+        log(f"repaired {fixed} platform status(es) that said held but were live")
     changed = engine.plan(man)
     if changed:
         log(f"scheduled {changed} clip(s)")
@@ -260,7 +264,7 @@ def main():
             srcs = {str(v.get("source", ""))[:-4] for v in series.values() if v.get("brand") == brand}
             if srcs & flagged and not clip.get("retry_only"):
                 meta_held = "held - this source was flagged by Instagram (rights match)"
-                only = [p for p in (only or poster.ENABLED) if p not in ("instagram", "facebook")]
+                only = [p for p in (poster.ENABLED if only is None else only) if p not in ("instagram", "facebook")]
                 log(f"flagged source {sorted(srcs & flagged)}: skipping Instagram and Facebook")
         except Exception as e:
             log(f"flagged-source check skipped: {e}")
@@ -337,8 +341,23 @@ def main():
                             side_held[plat] = ("held - YouTube saves its spot for a stronger clip ("
                                                + ", ".join(weak) + ")")
             if side_held:
-                only = [p for p in (only or poster.ENABLED) if p not in side_held]
+                only = [p for p in (poster.ENABLED if only is None else only) if p not in side_held]
                 log(f"youtube/facebook gate: {side_held}")
+        # HELD EVERYWHERE -> WAIT (21 Dec 2026). An empty list used to mean "no
+        # filter", so a clip held on all four platforms went out on all four
+        # (9 TikTok, 8 Facebook, 7-8 YouTube a day on 19-20 Dec, recorded as
+        # "held"). Now it keeps its place and goes out tomorrow at the same time.
+        if only is not None and not [p for p in only if p in poster.ENABLED]:
+            from datetime import timedelta
+            m2 = engine.load()
+            c2 = m2["clips"][i]
+            c2.pop("posting", None)
+            c2.pop("posting_at", None)
+            c2["scheduled_at"] = (engine.now_local().replace(tzinfo=None)
+                                  + timedelta(days=1)).strftime("%Y-%m-%dT%H:%M")
+            engine.save(m2)
+            log(f"{clip['file']}: held on every platform - moved to {c2['scheduled_at']}")
+            continue
         result, links = poster.publish(
             clip, path, media_url(clip["file"]), only=only)
         for plat, why in side_held.items():
@@ -352,6 +371,23 @@ def main():
         engine.save(m2)
         log(f"{clip['file']}: {result}")
     return 0
+
+
+def repair_held_but_live(man):
+    """21 Dec 2026: clips the limit bug posted while recording "held". A link
+    for the platform means it is live: mark it posted, so the Instagram backfill
+    and the TikTok backlog never send it twice."""
+    n = 0
+    for c in man["clips"]:
+        st, links = c.get("status") or {}, c.get("links") or {}
+        for p, v in list(st.items()):
+            if str(v).startswith("held") and links.get(p):
+                st[p] = "posted"
+                n += 1
+        if links.get("tiktok") and c.get("tt_extra") == "ready":
+            c["tt_extra"] = "already live"
+            n += 1
+    return n
 
 
 def prime_time(man, engine, poster):

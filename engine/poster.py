@@ -1202,6 +1202,19 @@ def instagram(path, caption, public_url, clip=None, trial=False):
             return ("posted (trial NOT verifiable - Instagram did not return "
                     "is_trial; open the app and confirm before posting the rest)",
                     link)
+    # FIRST COMMENT = THE OFFER (21 Dec 2026, owner: go viral + the offer). The
+    # weekly report found 0 "AUDIO" comments in a week - the ask sat only at the
+    # end of the caption and the video. Our own first comment puts it right under
+    # the reel; agents/ig_replies.py DMs the audiobook link to everyone who answers.
+    if not trial and os.environ.get("IG_FIRST_COMMENT", "1") == "1":
+        try:
+            requests.post(f"https://graph.facebook.com/v21.0/{mid}/comments", timeout=T, data={
+                "message": os.environ.get("IG_FIRST_COMMENT_TEXT") or
+                ("\U0001F3A7 Want Kevin\u2019s audiobook \u201cYour Wish Is Your Command\u201d FREE? "
+                 "Comment AUDIO below and I\u2019ll send it to you \U0001F447"),
+                "access_token": tok})
+        except Exception as e:
+            print(f"  instagram: first comment failed ({e})", flush=True)
     return "posted", link
 
 

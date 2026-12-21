@@ -104,6 +104,23 @@ Follow the rulebook exactly. Above all:
   Secret Rule Of The Wealthy", "Attract Money In 4 Steps". Still ONLY what Kevin says
   in the clip; never an income promise ("$100,000 a week, no work" is banned), never
   fake urgency.
+- #1 RULE - THE "ONE TRAIT" HOOK (21 Dec 2026, our own Instagram numbers, owner:
+  "our mission is to go viral"). Our best reel by far - 1,243 views, 66 likes, 33
+  saves, 17 shares, people watched 20 s of 32 s (normal: ~130 views, 6-9 s) - was
+  "Only one trait was shared by 100 percent of history's success titans."
+  It wins because it is a SURPRISING, SPECIFIC FACT (a number, "only one", "every",
+  "100 percent", "nobody", a named famous person) that hides a SECRET the clip then
+  reveals. So, for every clip:
+  * pick moments where Kevin states such a fact or reveals "the one thing" -
+    research, a famous name, a number, a list he counts down - FIRST, before others.
+  * the caption's FIRST LINE follows that pattern in Kevin's own facts:
+    "Only one trait was shared by 100 percent of history's success titans." /
+    "Every millionaire Kevin met did this one thing before 8 a.m." /
+    "Nobody taught you the one money rule the Rockefellers lived by."
+    Never invent the number or the fact - it must be what Kevin says in the clip.
+  * the clip OPENS on Kevin saying the surprising line or the question it answers
+    (first 3 seconds decide the watch), and ends right after the reveal.
+  * 30-45 seconds is the sweet spot; the winner was 32 s.
 - hooks: max 6 words (plus an optional short "(Do This Instead)"), max 2 lines,
   Title Case. A bold statement may start with any word; a question starts with
   How/Why/What/When. No full stop. Never a riddle. EVERY hook carries one high-interest word:

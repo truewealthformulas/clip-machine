@@ -13608,7 +13608,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-22T15:54",
+   "scheduled_at": "2026-12-22T13:07",
    "cta_keyword": "GOALS",
    "cta_variant": 25,
    "style": "T5",
@@ -13905,7 +13905,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-22T13:07",
+   "scheduled_at": "2026-12-22T13:25",
    "cta_keyword": "GOALS",
    "cta_variant": 32,
    "style": "T5",
@@ -13968,7 +13968,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-22T13:25",
+   "scheduled_at": "2026-12-22T15:54",
    "cta_keyword": "GOALS",
    "cta_variant": 33,
    "style": "T5",
@@ -14133,7 +14133,10 @@
    "bytes": 17838386,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-28T06:57",
+   "cta_keyword": "GOALS",
+   "cta_variant": 5
   },
   {
    "file": "KT_INFLUENCE/01_stopthinkingmoney_42s.mp4",
@@ -14141,7 +14144,10 @@
    "bytes": 13441250,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-26T07:09",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_INFLUENCE/02_stutterertomaster_59s.mp4",
@@ -14149,7 +14155,10 @@
    "bytes": 18110685,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-27T07:31",
+   "cta_keyword": "GOALS",
+   "cta_variant": 3
   },
   {
    "file": "KT_MANIFESTING39/01_knowthyself_48s.mp4",
@@ -14157,7 +14166,10 @@
    "bytes": 13385703,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-26T08:45",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   },
   {
    "file": "KT_MANIFESTING39/02_miserablehappy_53s.mp4",
@@ -14165,7 +14177,10 @@
    "bytes": 16254991,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-27T08:02",
+   "cta_keyword": "GOALS",
+   "cta_variant": 4
   },
   {
    "file": "KT_MEDITATION4/01_cavesevenmonths_48s.mp4",
@@ -14173,7 +14188,10 @@
    "bytes": 14689288,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-26T10:07",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   }
  ],
  "replan_v": 3

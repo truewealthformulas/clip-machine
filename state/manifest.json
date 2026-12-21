@@ -14199,7 +14199,10 @@
    "bytes": 15107613,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-26T13:01",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   },
   {
    "file": "KT_SUCCESS77/01_memorybreakup_41s.mp4",
@@ -14207,7 +14210,10 @@
    "bytes": 14269217,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-27T09:27",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   },
   {
    "file": "KT_SUCCESS77/02_replacehabit_39s.mp4",
@@ -14215,7 +14221,10 @@
    "bytes": 13559861,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-26T11:48",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   }
  ],
  "replan_v": 3

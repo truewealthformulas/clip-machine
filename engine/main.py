@@ -186,6 +186,10 @@ def due_clips(man):
         if c.get("retry_only") and not c.get("posting"):
             out.append(i)
             continue
+        # 21 Dec 2026, owner: the avatar's neck looks like a machine - no avatar
+        # (react_v) reels go out until it is fixed. AVATAR_HOLD=0 turns them back on.
+        if c.get("react_v") and os.environ.get("AVATAR_HOLD", "1") == "1":
+            continue
         if not when or c.get("done") or c.get("posting") or c.get("posted_at"):
             continue
         try:

@@ -11503,10 +11503,10 @@
    "bytes": 15478378,
    "done": false,
    "status": {
-    "facebook": "held - Facebook spaced 3h apart",
-    "instagram": "held - Instagram spaced 2.5h apart while under review",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no story)",
-    "tiktok": "held - Tiktok spaced 3h apart"
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-11T08:57",
@@ -11532,7 +11532,7 @@
     "tiktok": "https://tiktok.com/@thesuccessclubco/video/7718048670708649237"
    },
    "posted_at": "2026-12-11T09:25",
-   "tt_extra": "ready"
+   "tt_extra": "already live"
   },
   {
    "file": "KT_SPIRITUALITY/01_milkmaids_39s.mp4",
@@ -11894,10 +11894,10 @@
    "bytes": 12990380,
    "done": false,
    "status": {
-    "facebook": "held - Facebook spaced 3h apart",
+    "facebook": "posted",
     "instagram": "held - Instagram spaced 2.5h apart while under review",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no story, no full-screen cut)",
-    "tiktok": "held - Tiktok spaced 3h apart"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-12T08:34",
@@ -11919,7 +11919,7 @@
    },
    "posted_at": "2026-12-12T08:47",
    "tiktok_file": "KT_TEACHABILITY6--01_hollowteachers_45s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "already live"
   },
   {
    "file": "KT_ATTITUDE9/01_drilldeepmoney_56s.mp4",
@@ -11995,9 +11995,9 @@
    "bytes": 18191071,
    "done": false,
    "status": {
-    "facebook": "held - Facebook spaced 3h apart",
+    "facebook": "posted",
     "instagram": "held - Instagram spaced 2.5h apart while under review",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no full-screen cut)",
+    "youtube": "posted",
     "tiktok": "held - Tiktok spaced 3h apart"
    },
    "cta_kind": "question",
@@ -12083,9 +12083,9 @@
    "bytes": 13229187,
    "done": false,
    "status": {
-    "facebook": "held - Facebook spaced 3h apart",
+    "facebook": "posted",
     "instagram": "held - Instagram spaced 2.5h apart while under review",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no full-screen cut)",
+    "youtube": "posted",
     "tiktok": "held - Tiktok spaced 3h apart"
    },
    "cta_kind": "question",
@@ -12279,10 +12279,10 @@
    "bytes": 14596627,
    "done": false,
    "status": {
-    "facebook": "held - Facebook spaced 3h apart",
+    "facebook": "posted",
     "instagram": "held - Instagram spaced 2.5h apart while under review",
-    "youtube": "held - Youtube spaced 5h apart",
-    "tiktok": "held - Tiktok spaced 3h apart"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-16T08:31",
@@ -12304,7 +12304,7 @@
    },
    "posted_at": "2026-12-16T08:39",
    "tiktok_file": "KT_MINDSET62--01_nobadchoices_58s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "already live"
   },
   {
    "file": "KT_MINDSET62/02_boatcontrol_66s.mp4",
@@ -12378,10 +12378,10 @@
    "bytes": 13869393,
    "done": false,
    "status": {
-    "facebook": "held - Facebook spaced 3h apart",
+    "facebook": "posted",
     "instagram": "held - Instagram spaced 2.5h apart while under review",
-    "youtube": "held - Youtube spaced 5h apart",
-    "tiktok": "held - Tiktok spaced 3h apart"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-17T08:18",
@@ -12401,7 +12401,7 @@
    },
    "posted_at": "2026-12-17T08:30",
    "tiktok_file": "KT_TRUTH2--01_nooneowns_51s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "already live"
   },
   {
    "file": "KT_TRUTH2/02_badteacher_41s.mp4",
@@ -12688,10 +12688,10 @@
    "bytes": 8296335,
    "done": false,
    "status": {
-    "facebook": "held - Facebook limited to 2 a day",
+    "facebook": "posted",
     "instagram": "held - Instagram limited to 3 a day while under review",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no full-screen cut)",
-    "tiktok": "held - Tiktok limited to 3 a day"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-19T19:20",
@@ -12745,10 +12745,10 @@
    "bytes": 18882634,
    "done": false,
    "status": {
-    "facebook": "held - Facebook spaced 6h apart",
+    "facebook": "posted",
     "instagram": "held - Instagram spaced 4h apart while under review",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no story)",
-    "tiktok": "held - Tiktok spaced 4h apart"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-19T08:43",
@@ -12856,10 +12856,10 @@
    "bytes": 7974735,
    "done": false,
    "status": {
-    "facebook": "held - Facebook limited to 2 a day",
+    "facebook": "posted",
     "instagram": "held - Instagram limited to 3 a day while under review",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no full-screen cut)",
-    "tiktok": "held - Tiktok limited to 3 a day"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-20T19:53",
@@ -12894,11 +12894,11 @@
    "bytes": 6522208,
    "done": false,
    "status": {
-    "facebook": "held - Facebook spaced 6h apart",
+    "facebook": "posted",
     "instagram": "posted",
     "instagram_story": "story posted",
-    "youtube": "held - Youtube spaced 5h apart",
-    "tiktok": "held - Tiktok spaced 4h apart"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-20T09:38",
@@ -13102,11 +13102,11 @@
    "bytes": 7390270,
    "done": false,
    "status": {
-    "facebook": "held - Facebook limited to 2 a day",
+    "facebook": "posted",
     "instagram": "posted",
     "instagram_story": "story posted",
-    "youtube": "held - Youtube spaced 5h apart",
-    "tiktok": "held - Tiktok limited to 3 a day"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-19T21:43",
@@ -13139,10 +13139,10 @@
    "bytes": 7634763,
    "done": false,
    "status": {
-    "facebook": "held - Facebook spaced 6h apart",
+    "facebook": "posted",
     "instagram": "held - Instagram spaced 4h apart while under review",
-    "youtube": "held - Youtube spaced 5h apart",
-    "tiktok": "held - Tiktok spaced 4h apart"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-20T08:45",
@@ -13186,11 +13186,11 @@
    "bytes": 7210571,
    "done": false,
    "status": {
-    "facebook": "held - Facebook spaced 6h apart",
+    "facebook": "posted",
     "instagram": "posted",
     "instagram_story": "story posted",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no story, no full-screen cut)",
-    "tiktok": "held - Tiktok spaced 4h apart"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-19T10:34",
@@ -13223,10 +13223,10 @@
    "bytes": 7254596,
    "done": false,
    "status": {
-    "facebook": "held - Facebook spaced 6h apart",
+    "facebook": "posted",
     "instagram": "held - Instagram limited to 3 a day while under review",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no story, no full-screen cut)",
-    "tiktok": "held - Tiktok spaced 4h apart"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-20T12:43",
@@ -13318,11 +13318,11 @@
    "bytes": 8102100,
    "done": false,
    "status": {
-    "facebook": "held - Facebook limited to 2 a day",
-    "instagram": "held - Instagram limited to 3 a day while under review",
+    "facebook": "posted",
+    "instagram": "posted",
     "instagram_story": "story posted",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no story, no full-screen cut)",
-    "tiktok": "held - Tiktok spaced 4h apart"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-20T15:34",
@@ -13368,10 +13368,10 @@
    "bytes": 6580048,
    "done": false,
    "status": {
-    "facebook": "held - Facebook limited to 2 a day",
+    "facebook": "posted",
     "instagram": "held - Instagram limited to 3 a day while under review",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no story, no full-screen cut)",
-    "tiktok": "held - Tiktok limited to 3 a day"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-20T18:28",
@@ -13662,10 +13662,10 @@
    "bytes": 22758272,
    "done": false,
    "status": {
-    "facebook": "held - Facebook spaced 6h apart",
+    "facebook": "posted",
     "instagram": "held - Instagram spaced 4h apart while under review",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no story, no full-screen cut)",
-    "tiktok": "held - Tiktok spaced 4h apart"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-21T08:13",
@@ -13702,9 +13702,9 @@
    "bytes": 17592874,
    "done": false,
    "status": {
-    "facebook": "held - Facebook spaced 6h apart",
+    "facebook": "posted",
     "instagram": "held - Instagram spaced 4h apart while under review",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no story, no full-screen cut)",
+    "youtube": "posted",
     "tiktok": "held - Tiktok spaced 4h apart"
    },
    "cta_kind": "question",
@@ -13769,10 +13769,10 @@
    "bytes": 6842990,
    "done": false,
    "status": {
-    "facebook": "held - Facebook spaced 6h apart",
+    "facebook": "posted",
     "instagram": "held - Instagram limited to 3 a day while under review",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no story, no full-screen cut)",
-    "tiktok": "held - Tiktok spaced 4h apart"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-19T12:56",
@@ -13918,11 +13918,11 @@
    "bytes": 8215172,
    "done": false,
    "status": {
-    "facebook": "held - Facebook limited to 2 a day",
-    "instagram": "held - Instagram limited to 3 a day while under review",
+    "facebook": "posted",
+    "instagram": "posted",
     "instagram_story": "story posted",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no story, no full-screen cut)",
-    "tiktok": "held - Tiktok spaced 4h apart"
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-19T15:30",

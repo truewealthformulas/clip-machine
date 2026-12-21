@@ -245,6 +245,8 @@ def main():
                     .total_seconds() / 60) if last else 1e9
             if len(ig) >= cap:
                 held = f"held - Instagram limited to {cap} a day while under review"
+            elif ig_prime_hold(ig, now, cap):
+                held = "held - last Instagram spot saved for 7-10 pm New York"
             elif mins < gap_h * 60:
                 held = f"held - Instagram spaced {gap_h:g}h apart while under review"
             log(f"instagram gate: {len(ig)} today, last {last or '-'}, "
@@ -431,6 +433,19 @@ def prime_time(man, engine, poster):
     return moved
 
 
+def ig_prime_hold(ig, now, cap):
+    """21 Dec 2026, owner yes: Instagram's 3 daily spots were all used by
+    mid-afternoon, so prime time (7-10 pm New York) was never tested. Before
+    7 pm, the LAST spot of the day waits for the evening unless a reel already
+    went out in prime time today."""
+    if os.environ.get("IG_SAVE_PRIME", "1") != "1" or cap < 2:
+        return False
+    lo, hi = os.environ.get("KT_PRIME", "19:00-21:59").split("-")
+    hm = now.strftime("%H:%M")
+    in_prime = [t for t in ig if lo <= t[11:16] <= hi]
+    return len(ig) == cap - 1 and hm < lo and not in_prime
+
+
 def ig_times_today(clips, today):
     """When Instagram got a reel today: new clips (posted_at) and backfills (ig_posted_at)."""
     out = []
@@ -456,7 +471,7 @@ def ig_backfill_pick(man):
     cap = int(os.environ.get("IG_PER_DAY", "3") or 0)
     gap_h = float(os.environ.get("IG_MIN_GAP_H", "4"))
     ig = ig_times_today(man["clips"], today)
-    if cap > 0 and len(ig) >= cap:
+    if cap > 0 and (len(ig) >= cap or ig_prime_hold(ig, now, cap)):
         return None
     if ig:
         last = datetime.strptime(max(ig)[:16], "%Y-%m-%dT%H:%M")

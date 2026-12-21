@@ -2052,7 +2052,7 @@ def publish(clip, path, public_url, only=None):
                 "DUPLICATE"):
             out[name] = "skipped - already published, see Facebook"
             continue
-        if only and name not in only:
+        if only is not None and name not in only:   # 21 Dec 2026: [] means none, not all
             if clip.get("status", {}).get(name):
                 out[name] = clip["status"][name]
             continue

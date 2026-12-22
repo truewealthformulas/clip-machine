@@ -14066,10 +14066,11 @@
    "bytes": 14147331,
    "done": false,
    "status": {
-    "youtube": "posted",
     "facebook": "held - Facebook spaced 6h apart",
-    "tiktok": "held - Tiktok spaced 4h apart",
-    "instagram": "held - Instagram spaced 4h apart while under review"
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "youtube": "posted",
+    "tiktok": "held - Tiktok spaced 4h apart"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-22T09:02",
@@ -14089,10 +14090,12 @@
    "cine_v": 20,
    "posting": false,
    "links": {
-    "youtube": "https://youtube.com/shorts/h3rNcO6onw4"
+    "youtube": "https://youtube.com/shorts/h3rNcO6onw4",
+    "instagram": "https://www.instagram.com/reel/DhQdy9XItvL/"
    },
    "caption_at_post": "You can't ride two horses to the finish line.\n\nKevin Trudeau says there are so many opportunities today that people don't know where to start. They jump at the next shiny object, and he calls that a big mistake.\n\nHis advice is to pick one thing and focus on it. Napoleon Hill called it singleness of purpose. Do the right things consistently for long enough, and most people simply don't wait long enough to see results.\n\nWhat is the one thing you keep almost finishing?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #goals #kevintrudeau",
-   "posted_at": "2026-12-22T09:07"
+   "posted_at": "2026-12-22T09:07",
+   "ig_posted_at": "2026-12-22T11:20"
   },
   {
    "file": "KT_MANIFESTING36/01_dreamvsaim_46s.mp4",

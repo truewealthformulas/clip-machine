@@ -30,9 +30,6 @@ permissions:
 
 jobs:
   make:
-    # 21 Dec 2026, owner: avatar on hold until the neck looks real. Automatic
-    # runs stop; a run started by hand (test mode) still works for the redo.
-    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -50,17 +47,14 @@ jobs:
         run: |
           mkdir -p work && cd work
           gh release download avatar -R "$GITHUB_REPOSITORY" -p "AVATAR--motion-*.mp4" -p "voz*.mp4" --clobber
-          # 19 Dec 2026: three reactors (owner's own movements). "think" skips 14.5-20s,
-          # where the head tips right back and the face is hidden.
+          # 21 Dec 2026: the reactor is the owner's calm recording, two versions (exact and
+          # softer). The head-tip around 21 s is cut (20.5-23 s) and each ends at 27 s.
           cp AVATAR--motion-blazer.mp4 reactor.mp4
-          cp AVATAR--motion-blazer.mp4 reactor_blazer.mp4
-          # 19 Dec 2026: owner - the smile reactor looks fake (face warps, eyes too open). Off until the redo is approved.
-          if [ -f AVATAR--motion-smile.mp4 ] && [ "${REACT_SMILE:-0}" = "1" ]; then cp AVATAR--motion-smile.mp4 reactor_smile.mp4; fi
-          if [ -f AVATAR--motion-think.mp4 ]; then
-            ffmpeg -v error -y -i AVATAR--motion-think.mp4 -filter_complex \
-              "[0:v]trim=0:14.5,setpts=PTS-STARTPTS[a];[0:v]trim=start=20,setpts=PTS-STARTPTS[b];[a][b]concat=n=2:v=1[v]" \
-              -map "[v]" -an -c:v libx264 -preset veryfast -crf 18 reactor_think.mp4
-          fi
+          for k in calm calm-soft; do
+            ffmpeg -v error -y -i AVATAR--motion-$k.mp4 -filter_complex \
+              "[0:v]trim=0:20.5,setpts=PTS-STARTPTS[a];[0:v]trim=start=23,setpts=PTS-STARTPTS[b];[a][b]concat=n=2:v=1,trim=0:27,setpts=PTS-STARTPTS[v]" \
+              -map "[v]" -an -c:v libx264 -preset veryfast -crf 18 reactor_${k#calm-}.mp4
+          done
           curl -sL -o Anton.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
           cp ../factory/assets/Montserrat.ttf Inter.ttf
           ls -la
@@ -99,7 +93,7 @@ jobs:
           p = "state/manifest.json"; m = json.load(open(p))
           for c in m["clips"]:
               if c["file"] in rep:
-                  c["react_v"] = 1; c["react"] = rep[c["file"]]
+                  c["react_v"] = 2; c["react"] = rep[c["file"]]
                   c.pop("tiktok_file", None); c.pop("yt_file", None)
                   c["bytes"] = os.path.getsize("work/out/" + c["file"].replace("/", "--"))
           json.dump(m, open(p, "w"), indent=1)

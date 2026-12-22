@@ -88,16 +88,34 @@ def main():
             k = hit.search(c["text"]).group(1).upper()
             url = links.get(k) or os.environ.get("OFFER_URL", "").strip()
             es = bool(re.search(r"[áéíóúñ¿¡]|\b(gracias|quiero|libro|por favor|hola)\b", c["text"], re.I))
-            if k == "AUDIO":
-                msg = (f"¡Aquí tienes el audiolibro gratis de Kevin, Your Wish Is Your Command! \U0001F3A7 {url}\n"
-                       f"(Enlace de afiliado.) ¿Qué idea del video te llegó más?" if es else
-                       f"Here's Kevin's free audiobook, Your Wish Is Your Command \U0001F3A7 {url}\n"
-                       f"(Affiliate link.) Which idea from the video hit you most?")
-            else:
-                msg = (f"¡Aquí tienes el e-book gratis de Kevin! \U0001F4D6 {url}\n(Enlace de afiliado.) "
-                       f"¿Qué idea del video te llegó más?" if es else
-                       f"Here's Kevin's free e-book, as promised \U0001F4D6 {url}\n(Affiliate link.) "
-                       f"Which idea from the video hit you most?")
+            # 22 Dec 2026, owner: "let's do the same" as the long welcome DM the official
+            # Kevin account sends. Same shape, but honest: we are The Success Club (a fan
+            # page), not Kevin's official account; no money figures, no "$500 value";
+            # affiliate link disclosed. Both keywords get the same gift (AUDIO + e-book).
+            msg = ((f"¡Bienvenido a The Success Club! \U0001F451\n\n"
+                    f"Aquí compartimos cada día las enseñanzas de Kevin Trudeau, autor de bestsellers y una de "
+                    f"las voces más conocidas en manifestación, mentalidad de riqueza y poder personal. Por "
+                    f"décadas ha enseñado sobre éxito, abundancia y cómo liberar el potencial humano a "
+                    f"personas de todo el mundo.\n\n"
+                    f"Como regalo por ver nuestros videos, aquí tienes acceso GRATIS a la legendaria serie de "
+                    f"audio y e-book de Kevin: \"Your Wish Is Your Command\" \U0001F3A7\U0001F4D6\n\n"
+                    f"Es la llave que falta en la Ley de la Atracción: el 'secreto' detrás de 'El Secreto'. "
+                    f"Kevin comparte principios de manifestación, mentalidad, energía y cómo crear la vida "
+                    f"que de verdad deseas.\n\n"
+                    f"\U0001F449 Recíbelo gratis aquí: {url}\n(Enlace de afiliado.)\n\n"
+                    f"¿Qué idea del video te llegó más?") if es else
+                   (f"Welcome to The Success Club! \U0001F451\n\n"
+                    f"Every day we share the teachings of Kevin Trudeau, a bestselling author and one of the "
+                    f"best-known voices in manifestation, wealth mindset and personal empowerment. For "
+                    f"decades Kevin has taught success, abundance and unlocking human potential to people "
+                    f"around the world.\n\n"
+                    f"As a gift for watching, here is FREE access to Kevin's legendary audio series and "
+                    f"e-book: \"Your Wish Is Your Command\" \U0001F3A7\U0001F4D6\n\n"
+                    f"It holds the missing key to the Law of Attraction - the 'Secret' behind 'The Secret'. "
+                    f"Inside, Kevin shares principles on manifestation, mindset, energy and creating the "
+                    f"life you truly desire.\n\n"
+                    f"\U0001F449 Get it free here: {url}\n(Affiliate link.)\n\n"
+                    f"Which idea from the video hit you most?"))
             print(f"DM to @{c['user']} for comment {c['text'][:60]!r}")
             dm_state.add(c["id"])
             done.add(c["id"])

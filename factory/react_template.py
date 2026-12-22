@@ -47,24 +47,15 @@ def pick_intro(file, caption):
     return pool[int(hashlib.md5(file.encode()).hexdigest(), 16) % len(pool)]
 
 
-REACTORS = ["blazer", "think", "smile"]   # 19 Dec 2026: three reactor motions, all the owner's own movements
+REACTORS = ["calm", "soft"]   # 21 Dec 2026: owner's calm recording, exact + softer, both end at 27 s
 
 
 def pick_reactor(file, caption, intro, last=None):
-    """Match the reactor to the clip's mood, and never the same one twice in a row.
-    think = story / "why" clips, smile = lessons and good news, blazer = the rest."""
-    hook = (caption or "").strip().split("\n")[0].lower()
-    if intro == 9 or re.search(r"\bwhy\b|\?", hook):
-        r = "think"
-    elif re.search(r"\b(secret|lesson|learn|habit|happy|happiness|success|win|winner|better|truth|rule|key)\b", hook):
-        r = "smile"
-    else:
-        r = "blazer"
+    """The two versions of the calm reactor take turns - never the same twice in a row."""
     have = [x for x in REACTORS if os.path.exists(f"reactor_{x}.mp4")] or ["blazer"]
-    if r not in have:
-        r = have[0]
+    r = have[int(hashlib.md5(file.encode()).hexdigest(), 16) % len(have)]
     if r == last and len(have) > 1:
-        r = have[(have.index(r) + 1 + int(hashlib.md5(file.encode()).hexdigest(), 16) % (len(have) - 1)) % len(have)]
+        r = have[(have.index(r) + 1) % len(have)]
     return r
 
 
@@ -188,7 +179,10 @@ def base(kv, rv, top, h):
     return (f"color=c=black:s={W}x{H}:r={FPS}[bk];[{kv}]crop=1080:{h}:0:{top},setsar=1[k];"
             f"[{rv}]fps={FPS},split[ra][rb];"
             f"[ra]scale=1080:1080,crop=1080:{RH}:0:120,boxblur=24:3,eq=brightness=-0.10,setsar=1[rbg];"
-            f"[rb]scale=840:840,crop=840:{RH}:0:20,setsar=1[rfg];[rbg][rfg]overlay=120:0[r];"
+            # 21 Dec 2026 realism (owner yes): smaller face (780 wide), a slow handheld drift,
+            # the same soft grain and slightly muted colour as Kevin's real footage.
+            f"[rb]scale=840:840,crop=780:{RH - 40}:'30+9*sin(t*0.63)+4*sin(t*1.71)':'34+7*sin(t*0.47+1.3)+3*sin(t*1.33)',"
+            f"eq=saturation=0.88:contrast=0.96,noise=alls=7:allf=t,setsar=1[rfg];[rbg][rfg]overlay=150:20[r];"
             f"[bk][k]overlay=0:{fy}:shortest=1[a];[a][r]overlay=0:{RY}:shortest=1[base]")
 
 

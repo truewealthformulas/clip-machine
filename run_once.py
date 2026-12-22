@@ -489,8 +489,8 @@ def ig_backfill_pick(man):
         st = str((c.get("status") or {}).get("instagram") or "")
         if c.get("dropped") or not c.get("posted_at") or "flagged" in st:
             continue
-        if c.get("react_v") and os.environ.get("AVATAR_HOLD", "1") == "1":
-            continue                     # 21 Dec 2026: avatar reels on hold (owner)
+        if c.get("react_v") and int(c.get("react_v") or 0) < 2:
+            continue                     # 22 Dec 2026: old-avatar reels never post (owner)
         if st and not (st.startswith("held") or st.startswith("could not fetch")):
             continue
         if c["file"].split("/", 1)[0] in bad_brands:

@@ -45,6 +45,55 @@ def get(path, **params):
     return d
 
 
+def send_dm(ig, recipient, text):
+    """Instagram Send API. Tries the IG account endpoint, then the Facebook Page one
+    (accounts connected through Facebook Login use the Page). Returns the answer."""
+    body = {"recipient": recipient, "message": {"text": text}}
+    tries = [(ig, os.environ["IG_ACCESS_TOKEN"])]
+    page = os.environ.get("FB_PAGE_ID", "").strip()
+    if page:
+        tries += [(page, os.environ["IG_ACCESS_TOKEN"])]
+        if os.environ.get("FB_ACCESS_TOKEN"):
+            tries += [(page, os.environ["FB_ACCESS_TOKEN"])]
+    r = {}
+    for who, tok in tries:
+        r = requests.post(f"{G}/{who}/messages", timeout=60, json=dict(body, access_token=tok)).json()
+        if r.get("message_id") or r.get("recipient_id"):
+            return r
+    return r
+
+
+def read_dms(ig):
+    """{their_id: [(from_id, text, iso_time), ...newest first]} for recent Instagram
+    conversations, or None when this login cannot read messages (then the DM goes
+    out in one step, link included, so nobody is left without it)."""
+    page = os.environ.get("FB_PAGE_ID", "").strip()
+    tries = []
+    if page:
+        tries += [(page, os.environ["IG_ACCESS_TOKEN"])]
+        if os.environ.get("FB_ACCESS_TOKEN"):
+            tries += [(page, os.environ["FB_ACCESS_TOKEN"])]
+    tries += [(ig, os.environ["IG_ACCESS_TOKEN"])]
+    for who, tok in tries:
+        try:
+            d = requests.get(f"{G}/{who}/conversations", timeout=60, params={
+                "platform": "instagram", "limit": 50, "access_token": tok,
+                "fields": "participants,messages.limit(5){message,from,created_time}"}).json()
+        except Exception:
+            continue
+        if "error" in d or "data" not in d:
+            continue
+        out = {}
+        for cv in d["data"]:
+            msgs = [(str((m.get("from") or {}).get("id", "")), m.get("message") or "", m.get("created_time") or "")
+                    for m in (cv.get("messages") or {}).get("data", [])]
+            for p in (cv.get("participants") or {}).get("data", []):
+                if str(p.get("id")) not in (str(ig), page):
+                    out[str(p["id"])] = msgs
+        return out
+    return None
+
+
 def main():
     h = now_ny().hour
     if (h >= 23 or h < 7) and "--force" not in sys.argv:
@@ -84,54 +133,96 @@ def main():
     if kws:
         hit = re.compile(r"\b(" + "|".join(re.escape(k) for k in kws) + r")\b", re.I)
         dm_state = set(state.get("dm", []))
+        dms = read_dms(ig) if os.environ.get("IG_DM_ASK", "1") == "1" else None
+        AC.log("dm mode: " + ("ask first, link after their reply" if dms is not None else "link in the first message"))
+        pending = state.get("pending", {})
+        nowu = dt.datetime.now(dt.timezone.utc)
+        for uid, pd in list(pending.items()):
+            asked = dt.datetime.fromisoformat(pd["t"])
+            if nowu - asked > dt.timedelta(hours=23):     # Instagram's 24h reply window
+                pending.pop(uid)
+                continue
+            if dms is None:
+                continue
+            theirs = [m for m in dms.get(uid, []) if m[0] == uid and
+                      m[2] and dt.datetime.fromisoformat(m[2].replace("+0000", "+00:00")) > asked]
+            if not theirs:
+                continue
+            said = theirs[0][1].strip().lower()
+            pending.pop(uid)
+            if re.match(r"^(no|nope|no thanks|no gracias|not now)\b", said):
+                continue
+            es2 = pd.get("es")
+            link = (f"¡Aquí lo tienes! \U0001F381 \"Your Wish Is Your Command\", la serie de audio y el e-book de "
+                    f"Kevin, gratis:\n\U0001F449 {pd['url']}\n(Enlace de afiliado.)\n\n"
+                    f"¡Disfrútalo! ¿Qué idea del video te llegó más?" if es2 else
+                    f"Here it is! \U0001F381 \"Your Wish Is Your Command\" - Kevin's audio series and e-book, "
+                    f"free:\n\U0001F449 {pd['url']}\n(Affiliate link.)\n\n"
+                    f"Enjoy it! Which idea from the video hit you most?")
+            print(f"link to @{pd.get('user')} (they replied {said[:40]!r})")
+            if not DRY:
+                r = send_dm(ig, {"id": uid}, link)
+                AC.log(("link sent to @" if (r.get("message_id") or r.get("recipient_id")) else "link refused: ")
+                       + (pd.get("user") or "") + ("" if r.get("message_id") else " " + str(r)[:160]))
         for c in [t for t in todo if hit.search(t["text"]) and t["id"] not in dm_state]:
             k = hit.search(c["text"]).group(1).upper()
             url = links.get(k) or os.environ.get("OFFER_URL", "").strip()
             es = bool(re.search(r"[áéíóúñ¿¡]|\b(gracias|quiero|libro|por favor|hola)\b", c["text"], re.I))
-            # 22 Dec 2026, owner: "let's do the same" as the long welcome DM the official
-            # Kevin account sends. Same shape, but honest: we are The Success Club (a fan
-            # page), not Kevin's official account; no money figures, no "$500 value";
-            # affiliate link disclosed. Both keywords get the same gift (AUDIO + e-book).
-            msg = ((f"¡Bienvenido a The Success Club! \U0001F451\n\n"
-                    f"Aquí compartimos cada día las enseñanzas de Kevin Trudeau, autor de bestsellers y una de "
-                    f"las voces más conocidas en manifestación, mentalidad de riqueza y poder personal. Por "
-                    f"décadas ha enseñado sobre éxito, abundancia y cómo liberar el potencial humano a "
-                    f"personas de todo el mundo.\n\n"
-                    f"Como regalo por ver nuestros videos, aquí tienes acceso GRATIS a la legendaria serie de "
-                    f"audio y e-book de Kevin: \"Your Wish Is Your Command\" \U0001F3A7\U0001F4D6\n\n"
-                    f"Es la llave que falta en la Ley de la Atracción: el 'secreto' detrás de 'El Secreto'. "
-                    f"Kevin comparte principios de manifestación, mentalidad, energía y cómo crear la vida "
-                    f"que de verdad deseas.\n\n"
-                    f"\U0001F449 Recíbelo gratis aquí: {url}\n(Enlace de afiliado.)\n\n"
-                    f"¿Qué idea del video te llegó más?") if es else
-                   (f"Welcome to The Success Club! \U0001F451\n\n"
-                    f"Every day we share the teachings of Kevin Trudeau, a bestselling author and one of the "
-                    f"best-known voices in manifestation, wealth mindset and personal empowerment. For "
-                    f"decades Kevin has taught success, abundance and unlocking human potential to people "
-                    f"around the world.\n\n"
-                    f"As a gift for watching, here is FREE access to Kevin's legendary audio series and "
-                    f"e-book: \"Your Wish Is Your Command\" \U0001F3A7\U0001F4D6\n\n"
-                    f"It holds the missing key to the Law of Attraction - the 'Secret' behind 'The Secret'. "
-                    f"Inside, Kevin shares principles on manifestation, mindset, energy and creating the "
-                    f"life you truly desire.\n\n"
-                    f"\U0001F449 Get it free here: {url}\n(Affiliate link.)\n\n"
-                    f"Which idea from the video hit you most?"))
-            print(f"DM to @{c['user']} for comment {c['text'][:60]!r}")
+            # 22 Dec 2026, owner: do it like the official Kevin account - a welcome message
+            # that ASKS "would you like it?", and the link once they answer. Honest version:
+            # we are The Success Club (a fan page), no money figures, affiliate link disclosed.
+            # Instagram allows one message per comment until the person writes back, so the
+            # two steps are used only when this login can read the replies (dms is not None);
+            # otherwise the link goes in the first message.
+            ask = dms is not None
+            if es:
+                intro = ("¡Bienvenido a The Success Club! \U0001F451\n\n"
+                         "Aquí compartimos cada día las enseñanzas de Kevin Trudeau, autor de bestsellers y una de "
+                         "las voces más conocidas en manifestación, mentalidad de riqueza y poder personal. Por "
+                         "décadas ha enseñado sobre éxito, abundancia y cómo liberar el potencial humano a "
+                         "personas de todo el mundo.\n\n"
+                         "Como regalo especial por ver nuestros videos, queremos darte acceso GRATIS a la legendaria "
+                         "serie de audio y e-book de Kevin: \"Your Wish Is Your Command\" \U0001F3A7\U0001F4D6\n\n"
+                         "Es la llave que falta en la Ley de la Atracción: el 'secreto' detrás de 'El Secreto'. "
+                         "Kevin comparte principios de manifestación, mentalidad, energía y cómo crear la vida "
+                         "que de verdad deseas.\n\n")
+                msg = intro + ("¿Quieres que te enviemos la serie de audio y el e-book como regalo? "
+                               "Responde SÍ \U0001F447" if ask else
+                               f"\U0001F449 Recíbelo gratis aquí: {url}\n(Enlace de afiliado.)\n\n"
+                               "¿Qué idea del video te llegó más?")
+            else:
+                intro = ("Welcome to The Success Club! \U0001F451\n\n"
+                         "Every day we share the teachings of Kevin Trudeau, a bestselling author and one of the "
+                         "best-known voices in manifestation, wealth mindset and personal empowerment. For "
+                         "decades Kevin has taught success, abundance and unlocking human potential to people "
+                         "around the world.\n\n"
+                         "As a special gift for watching, we'd like to give you FREE access to Kevin's legendary "
+                         "audio series and e-book: \"Your Wish Is Your Command\" \U0001F3A7\U0001F4D6\n\n"
+                         "It holds the missing key to the Law of Attraction - the 'Secret' behind 'The Secret'. "
+                         "Inside, Kevin shares principles on manifestation, mindset, energy and creating the "
+                         "life you truly desire.\n\n")
+                msg = intro + ("Would you like us to send you the audio series and e-book as a gift? "
+                               "Just reply YES \U0001F447" if ask else
+                               f"\U0001F449 Get it free here: {url}\n(Affiliate link.)\n\n"
+                               "Which idea from the video hit you most?")
+            print(f"DM ({'ask' if ask else 'link'}) to @{c['user']} for comment {c['text'][:60]!r}")
             dm_state.add(c["id"])
             done.add(c["id"])
             if DRY:
                 continue
-            r = requests.post(f"{G}/{ig}/messages", timeout=60, json={
-                "recipient": {"comment_id": c["id"]}, "message": {"text": msg},
-                "access_token": os.environ["IG_ACCESS_TOKEN"]}).json()
+            r = send_dm(ig, {"comment_id": c["id"]}, msg)
             if r.get("message_id") or r.get("recipient_id"):
-                pub = "¡Te lo envié por mensaje! \U0001F4E9" if es else "Sent it to your messages! \U0001F4E9"
+                if ask and r.get("recipient_id"):
+                    pending[str(r["recipient_id"])] = {"t": dt.datetime.now(dt.timezone.utc).isoformat(),
+                                                       "es": es, "url": url, "user": c["user"]}
+                pub = "¡Revisa tus mensajes! \U0001F4E9" if es else "Check your messages! \U0001F4E9"
                 requests.post(f"{G}/{c['id']}/replies", timeout=60,
                               data={"message": pub, "access_token": os.environ["IG_ACCESS_TOKEN"]})
                 AC.log(f"dm sent to @{c['user']}")
             else:
                 AC.log(f"dm refused: {str(r)[:200]}")
         state["dm"] = sorted(dm_state)[-3000:]
+        state["pending"] = pending
         todo = [t for t in todo if t["id"] not in dm_state]
     todo = todo[:MAX_PER_RUN]
     AC.log(f"ig replies: {len(todo)} new comment(s)")

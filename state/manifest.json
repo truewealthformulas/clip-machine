@@ -13578,14 +13578,28 @@
    "caption": "Rich people check off none of these failure habits.\n\nKevin Trudeau explains that you can list a hundred failure habits and tick the ones you do. He says most people say yes to fifty or sixty of them, and that five or more makes money hard to build.\n\nWhen the same list goes to a wealthy person, Kevin says he ticks none. He doesn't procrastinate. He takes action now.\n\nWhich habit on that list would you have to tick first?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #habits #success #money",
    "bytes": 12503313,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "tiktok": "posted",
+    "youtube": "held - YouTube saves its spot for a stronger clip (no full-screen cut)"
+   },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-22T07:04",
    "cta_keyword": "GOALS",
    "cta_variant": 24,
    "style": "T5",
    "t5_v": 5,
-   "cine_v": 20
+   "cine_v": 20,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1861885941783418/",
+    "instagram": "https://www.instagram.com/reel/DhQBXkHowG0/",
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7722100486446288136"
+   },
+   "caption_at_post": "Rich people check off none of these failure habits.\n\nKevin Trudeau explains that you can list a hundred failure habits and tick the ones you do. He says most people say yes to fifty or sixty of them, and that five or more makes money hard to build.\n\nWhen the same list goes to a wealthy person, Kevin says he ticks none. He doesn't procrastinate. He takes action now.\n\nWhich habit on that list would you have to tick first?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #habits #success #money",
+   "posted_at": "2026-12-22T07:16"
   },
   {
    "file": "KT_SUCCESS51/01_writingbeatstyping_30s.mp4",

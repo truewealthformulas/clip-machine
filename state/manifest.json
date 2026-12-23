@@ -13506,14 +13506,27 @@
    "caption": "The person who annoys you most may be there for a reason.\n\nKevin Trudeau says all relationships are karmic. A person who pushes your buttons may push nobody else's.\n\nHe sees that person as a gift. They bring to the surface the old patterns inside you, so you can finally deal with them.\n\nYou can't clear what never gets triggered.\n\nWho is the one person in your life who triggers you, and what might they be showing you?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #relationships #mindset #happiness",
    "bytes": 15965645,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "tiktok": "posted",
+    "youtube": "held - YouTube saves its spot for a stronger clip (no story, no full-screen cut)",
+    "facebook": "held - Facebook spaced 6h apart"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-23T11:33",
    "cta_keyword": "GOALS",
    "cta_variant": 41,
    "style": "T5",
    "t5_v": 5,
-   "cine_v": 20
+   "cine_v": 20,
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhTEe89tkVg/",
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7722539534335888647"
+   },
+   "caption_at_post": "The person who annoys you most may be there for a reason.\n\nKevin Trudeau says all relationships are karmic. A person who pushes your buttons may push nobody else's.\n\nHe sees that person as a gift. They bring to the surface the old patterns inside you, so you can finally deal with them.\n\nYou can't clear what never gets triggered.\n\nWho is the one person in your life who triggers you, and what might they be showing you?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #relationships #mindset #happiness",
+   "posted_at": "2026-12-23T11:40"
   },
   {
    "file": "KT_RELATIONSHIPS14/02_mastermindonetrait_32s.mp4",

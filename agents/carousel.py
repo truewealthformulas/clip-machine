@@ -512,6 +512,116 @@ def render_pain(c, out_dir, seed, photos=None):
         out.append(p)
     return out
 
+# 23 Dec 2026, the owner: "another set of slides promoting Your Wish Is Your Command
+# for free". A carousel that is ALL about the gift. Fixed, reviewed words (no AI
+# writing), a few versions that take turns. No promises: we say what the audiobook
+# is ABOUT, never what it will do for you.
+OFFERS = [
+    {"kicker": "FREE GIFT", "title": "Kevin's audiobook, free.", "subtitle": "Your Wish Is Your Command",
+     "slides": [("Ever feel like wishing isn't enough?", "You set goals. You hope. Nothing moves."),
+                ("There's a missing piece.", "Kevin calls it the 'secret' behind The Secret."),
+                ("What's inside", "• How Kevin thinks about getting what you want\n• Why your thoughts and words matter\n"
+                                  "• The missing key to the Law of Attraction\n• Mindset, energy and how to ask"),
+                ("Listen anywhere.", "In the car, at the gym, on a walk."),
+                ("It costs nothing.", "It's our gift to you for being here.")],
+     "caption": "Have you ever wished for something, worked hard for it... and still felt stuck? 🤔\n\n"
+                "Kevin Trudeau's audiobook \"Your Wish Is Your Command\" is about the piece he says most people "
+                "miss: how your thoughts, words and energy connect to what you ask for in life.\n\n"
+                "It's FREE. Comment AUDIO and I'll send it to you. 🎁\n\n"
+                "#lawofattraction #mindset #manifestation #personalgrowth"},
+    {"kicker": "FOR YOU", "title": "A free audiobook for you.", "subtitle": "No catch. Just listen.",
+     "slides": [("Do you believe in the Law of Attraction?", "Most people try it. Few feel it work."),
+                ("Kevin says something's missing.", "He spent years teaching what it is."),
+                ("What you'll hear", "• The 'secret' behind The Secret\n• How to ask for what you want\n"
+                                     "• Why belief and feeling matter\n• Kevin's own stories"),
+                ("Hours of Kevin's teaching.", "Free. Yours to keep."),
+                ("Who is it for?", "Anyone who feels there's more to life.")],
+     "caption": "Most people have heard of the Law of Attraction. Few say it really worked for them. ✨\n\n"
+                "In \"Your Wish Is Your Command\", Kevin Trudeau shares what he calls the missing key, the "
+                "'secret' behind The Secret, in his own words.\n\n"
+                "Want it free? Comment AUDIO below and I'll send it to you. 🎧\n\n"
+                "#lawofattraction #successmindset #selfimprovement #audiobook"},
+    {"kicker": "SAVE THIS", "title": "Your Wish Is Your Command", "subtitle": "Kevin Trudeau's audiobook, free",
+     "slides": [("What would you ask for?", "If you knew how to ask the right way."),
+                ("Kevin's big idea", "Your thoughts and words are more powerful than you think."),
+                ("Inside the audiobook", "• Kevin's view of how the mind works\n• Goals, desire and focus\n"
+                                         "• Energy and frequency\n• The missing key to the Law of Attraction"),
+                ("Put it on tonight.", "One chapter before bed."),
+                ("Share it", "Send this to someone who needs it.")],
+     "caption": "If you knew how to ask for what you want the right way, what would you ask for? 💭\n\n"
+                "That's the question behind Kevin Trudeau's audiobook \"Your Wish Is Your Command\": his "
+                "teaching on thoughts, words, focus and the Law of Attraction.\n\n"
+                "It's FREE right now. Comment AUDIO and I'll send it to you. 🎁\n\n"
+                "#manifestation #mindset #lawofattraction #motivation"},
+]
+
+
+def write_offer(state):
+    n = sum(1 for x in state.get("posts", []) if str(x.get("file", "")).startswith("offer:"))
+    o = dict(OFFERS[n % len(OFFERS)])
+    o["v"] = n % len(OFFERS)
+    return o
+
+
+def render_offer(c, out_dir, seed, photos=None):
+    bg, acc, soft = PAIN_THEME
+    sl = c["slides"]
+    tot = len(sl) + 2
+    photos = list(photos or [])
+    while len(photos) < tot:
+        photos.append(photos[len(photos) % max(1, len(photos))] if photos else None)
+    os.makedirs(out_dir, exist_ok=True)
+    ims = []
+
+    def base(i, y0=520, y1=900, dim=0.0):
+        if photos[i]:
+            im = _navy(_photo_bg(photos[i], dim), y0, y1)
+        else:
+            im, _ = canvas(PAIN_THEME, seed + i)
+        return im, ImageDraw.Draw(im)
+
+    # cover: the gift
+    im, d = base(0, 380, 760)
+    d.text((80, 700), "  ".join(c["kicker"].upper()), font=SANS(30, 800), fill=acc)
+    f = fit(d, c["title"], SER, 130, 920, 2)
+    y = block(d, c["title"], f, 760, (255, 255, 255), width=920, gap=1.05, x=78)
+    block(d, c["subtitle"], SANS(42, 700), y + 26, acc, width=920, x=80)
+    _foot(d, 1, tot)
+    ims.append(im)
+    for i, (q, body) in enumerate(sl):
+        im, d = base(i + 1, 520, 860)
+        fq = fit(d, q, SER, 112, 920, 1 if "\n" in body else 2)
+        y = block(d, q, fq, 760 if "\n" in body else 850, acc, width=920, gap=1.06, x=78)
+        y += 24
+        for line in body.split("\n"):
+            y = block(d, line, SANS(40 if "\n" in body else 44, 600), y, (245, 245, 245), width=920, x=80) + 10
+        _foot(d, i + 2, tot)
+        ims.append(im)
+    # the ask
+    im, d = base(tot - 1, 160, 640, dim=0.25)
+    t = "  ".join("FREE AUDIOBOOK")
+    d.text(((W - d.textlength(t, font=SANS(30, 800))) / 2, 560), t, font=SANS(30, 800), fill=soft)
+    y = 620
+    for line in ["Your Wish Is", "Your Command"]:
+        fl = SER(124)
+        d.text(((W - d.textlength(line, font=fl)) / 2, y), line, font=fl, fill=acc)
+        y += 150
+    block(d, "by Kevin Trudeau", SANS(40, 600), y + 10, (255, 255, 255), center=True)
+    bw, bh, by = 640, 118, y + 110
+    d.rounded_rectangle(((W - bw) / 2, by, (W + bw) / 2, by + bh), radius=59, fill=acc)
+    bt, bf = "GET IT FREE", BLACK(52)
+    d.text(((W - d.textlength(bt, font=bf)) / 2, by + 30), bt, font=bf, fill=bg)
+    block(d, "Comment AUDIO and I'll send it to you", SANS(38, 700), by + bh + 34, (255, 255, 255), center=True)
+    _foot(d, tot, tot)
+    ims.append(im)
+    out = []
+    for i, im in enumerate(ims):
+        p = os.path.join(out_dir, f"s{i + 1}.jpg")
+        im.save(p, "JPEG", quality=92)
+        out.append(p)
+    return out
+
+
 def pick_source(state):
     man = json.load(open(MAN))
     used = {x["file"] for x in state.get("posts", [])}
@@ -647,7 +757,16 @@ def main():
     photo = "--photo" in sys.argv or (os.path.isdir(GIN) and "--text" not in sys.argv
                                       and len(state.get("posts", [])) % 2 == 1)
     rng = random.Random(time.strftime("%Y%m%d%H"))
-    if photo:
+    # 23 Dec 2026: every 3rd carousel (and --offer by hand) is the free-audiobook offer
+    offer = "--offer" in sys.argv or ("--due" in sys.argv and len(state.get("posts", [])) % 3 == 2)
+    if offer:
+        photo = False
+        c = write_offer(state)
+        clip = {"file": "offer:" + str(c["v"]) + time.strftime(":%Y%m%d%H")}
+        slug = "offer-" + str(c["v"]) + time.strftime("-%m%d%H")
+        pics = pick_photos(state, len(c["slides"]) + 2, rng) if os.path.isdir(GIN) else None
+        paths = render_offer(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600, pics)
+    elif photo:
         c = write_photo(rng)
         clip = {"file": "photo:" + c["source"] + time.strftime(":%Y%m%d%H")}
         slug = "gin-" + re.sub(r"[^a-z0-9]+", "-", c["title"].lower()).strip("-")[:34] + time.strftime("-%m%d%H")
@@ -659,7 +778,9 @@ def main():
         slug = "pain-" + re.sub(r"[^a-z0-9]+", "-", c["title"].lower()).strip("-")[:34] + time.strftime("-%m%d%H")
         pics = pick_photos(state, len(c["pains"][:5]) + 2, rng) if os.path.isdir(GIN) else None
         paths = render_pain(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600, pics)
-    if photo:
+    if offer:
+        caption = c["caption"].strip() + "\n\n(Affiliate link.) #ad"
+    elif photo:
         caption = c["caption"].strip() + "\n\n" + CLUB
     else:   # a sales post: say so (#ad), link in bio
         caption = (c["caption"].strip() + "\n\n" + CLUB + "\n\n#ad")

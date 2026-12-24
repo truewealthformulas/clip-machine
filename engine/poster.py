@@ -1218,6 +1218,55 @@ def instagram(path, caption, public_url, clip=None, trial=False):
     return "posted", link
 
 
+def _story_cut(path, public_url):
+    """24 Dec 2026: stories kept failing ("Fatal", subcode 2207032) on every plain
+    clip. The reels are 62-90 s, there is no __yt59 file any more, so the story got
+    the full clip - Instagram accepts the upload, then refuses to PUBLISH a story
+    over 60 s. Fix: cut a 59-second copy here (ending at a pause), put it in the
+    media release, and give Instagram that. Returns its public URL, or None."""
+    try:
+        ff = _ffmpeg()
+        r = subprocess.run([ff, "-hide_banner", "-i", path, "-af", "silencedetect=noise=-32dB:d=0.25",
+                            "-f", "null", "-"], capture_output=True, text=True, timeout=180)
+        m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", r.stderr)
+        dur = int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3)) if m else 0
+        if dur and dur <= 59.5:
+            return public_url
+        starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r.stderr)]
+        ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
+        cuts = [(a + b) / 2 for a, b in zip(starts, ends) if 35 <= (a + b) / 2 <= 58.5]
+        cut = max(cuts) if cuts else 58.5
+        name = public_url.rsplit("/", 1)[1].replace(".mp4", "__st59.mp4")
+        base = public_url.rsplit("/", 1)[0]
+        if requests.head(f"{base}/{name}", timeout=20, allow_redirects=True).status_code == 200:
+            return f"{base}/{name}"
+        out = os.path.splitext(path)[0] + "__st59.mp4"
+        subprocess.run([ff, "-v", "error", "-y", "-i", path, "-t", f"{cut:.2f}",
+                        "-af", f"afade=t=out:st={max(0, cut - 0.4):.2f}:d=0.4",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out],
+                       check=True, timeout=600)
+        tok, repo = os.environ.get("GH_TOKEN", ""), os.environ.get("GITHUB_REPOSITORY", "")
+        tag = base.rsplit("/", 1)[1]
+        if not (tok and repo):
+            return None
+        h = {"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"}
+        rel = requests.get(f"https://api.github.com/repos/{repo}/releases/tags/{tag}", headers=h, timeout=30).json()
+        with open(out, "rb") as fh:
+            up = requests.post(f"https://uploads.github.com/repos/{repo}/releases/{rel['id']}/assets",
+                               params={"name": name}, data=fh, timeout=600,
+                               headers=dict(h, **{"Content-Type": "video/mp4"}))
+        if up.status_code not in (200, 201):
+            return None
+        for _ in range(12):
+            if requests.head(f"{base}/{name}", timeout=20, allow_redirects=True).status_code == 200:
+                return f"{base}/{name}"
+            time.sleep(5)
+    except Exception:
+        return None
+    return None
+
+
 def instagram_story(path, public_url, clip=None):
     """Also put the reel in STORIES.
 
@@ -1269,6 +1318,11 @@ def instagram_story(path, public_url, clip=None):
                 story_url = alt
         except Exception:
             pass
+    if story_url == public_url and path and os.path.exists(path):
+        cut = _story_cut(path, public_url)
+        if not cut:
+            return "story skipped - clip over 60 s and no 59 s cut could be made"
+        story_url = cut
     sbody = {"media_type": "STORIES", "video_url": story_url, "access_token": tok}
     if ai_label(clip):
         sbody["is_ai_generated"] = "true"     # 18 Dec 2026: AI reactor

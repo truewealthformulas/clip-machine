@@ -13841,14 +13841,28 @@
    "caption": "Why would anyone pay for TV when it's free?\n\nKevin Trudeau tells how he once argued against a satellite TV company. Nobody sits home watching 500 channels, he said. People are out doing things.\n\nThe man pitching it replied, you don't see the future. Kevin asked for the company's name and invested anyway.\n\nHis lesson: listen to people who have what you want and see further than you do.\n\nWhat did you once laugh at that turned out to be huge?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
    "bytes": 15140210,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story publish failed: {'error': {'message': 'Fatal', 'code': -1, 'type': 'OAuthException', 'error_subcode': 2207032, 'is_transient': False, 'e",
+    "tiktok": "posted",
+    "youtube": "held - YouTube saves its spot for a stronger clip (no full-screen cut)"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-24T06:22",
    "cta_keyword": "GOALS",
    "cta_variant": 43,
    "style": "T5",
    "t5_v": 5,
-   "cine_v": 20
+   "cine_v": 20,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1650139619671940/",
+    "instagram": "https://www.instagram.com/reel/DhVJy0fBuDy/",
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7722840049427139848"
+   },
+   "caption_at_post": "Why would anyone pay for TV when it's free?\n\nKevin Trudeau tells how he once argued against a satellite TV company. Nobody sits home watching 500 channels, he said. People are out doing things.\n\nThe man pitching it replied, you don't see the future. Kevin asked for the company's name and invested anyway.\n\nHis lesson: listen to people who have what you want and see further than you do.\n\nWhat did you once laugh at that turned out to be huge?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
+   "posted_at": "2026-12-24T07:05"
   },
   {
    "file": "KT_WEALTH29/01_jetbroke_55s.mp4",

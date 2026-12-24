@@ -12732,7 +12732,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-25T10:13",
+   "scheduled_at": "2026-12-25T10:23",
    "cta_keyword": "GOALS",
    "cta_variant": 47,
    "cover": "KT_MEMORY7--01_shortlong_45s__cover20.jpg",
@@ -12788,7 +12788,12 @@
    "caption": "Big sales do not mean you came out ahead.\n\nKevin Trudeau explains that many people misunderstand what a big milestone in business really means. A company can bring in huge sales, but if expenses are higher, the result is a loss.\n\nHe says the target is profit, not revenue. Sales are a number on a page, while profit is what stays with you.\n\nHave you ever confused being busy with being profitable?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #business #kevintrudeau",
    "bytes": 33078759,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "youtube": "held - Youtube spaced 5h apart",
+    "tiktok": "held - Tiktok spaced 4h apart",
+    "instagram": "held - last Instagram spot saved for 7-10 pm New York"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-24T13:07",
    "cta_keyword": "GOALS",
@@ -12807,7 +12812,13 @@
     "hook": "Big sales do not mean you came out ahead.",
     "kevin_s": 31.8,
     "total_s": 36.4
-   }
+   },
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2252263949030335/"
+   },
+   "caption_at_post": "Big sales do not mean you came out ahead.\n\nKevin Trudeau explains that many people misunderstand what a big milestone in business really means. A company can bring in huge sales, but if expenses are higher, the result is a loss.\n\nHe says the target is profit, not revenue. Sales are a number on a page, while profit is what stays with you.\n\nHave you ever confused being busy with being profitable?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #business #kevintrudeau",
+   "posted_at": "2026-12-24T13:08"
   },
   {
    "file": "KT_MILLIONAIRE2/01_peptalk_32s.mp4",
@@ -13006,7 +13017,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-25T11:43",
+   "scheduled_at": "2026-12-25T12:25",
    "cta_keyword": "GOALS",
    "cta_variant": 62,
    "cover": "KT_MINDSET18--02_happybeforemoney_44s__cover20.jpg",
@@ -13059,7 +13070,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-25T12:25",
+   "scheduled_at": "2026-12-25T12:57",
    "cta_keyword": "GOALS",
    "cta_variant": 67,
    "cover": "KT_MINDSET20--01_dreambigsteps_50s__cover20.jpg",
@@ -13109,7 +13120,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-25T10:23",
+   "scheduled_at": "2026-12-25T11:43",
    "cta_keyword": "GOALS",
    "cta_variant": 39,
    "style": "T5",
@@ -13668,7 +13679,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-24T13:08",
+   "scheduled_at": "2026-12-24T13:53",
    "cta_keyword": "GOALS",
    "cta_variant": 49,
    "style": "T5",
@@ -14207,7 +14218,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-25T12:57",
+   "scheduled_at": "2026-12-25T10:13",
    "cta_keyword": "GOALS",
    "cta_variant": 54,
    "style": "T5",

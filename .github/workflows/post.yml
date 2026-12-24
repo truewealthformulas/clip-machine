@@ -135,6 +135,7 @@ jobs:
           AR_TT_CLIENT_KEY: ${{ secrets.AR_TT_CLIENT_KEY }}
           AR_TT_CLIENT_SECRET: ${{ secrets.AR_TT_CLIENT_SECRET }}
           AR_TT_REFRESH_TOKEN: ${{ secrets.AR_TT_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}    # 24 Dec: upload the 59 s story cut to the media release
         run: python run_once.py
 
       - name: Extra TikTok slots (5 more a day)

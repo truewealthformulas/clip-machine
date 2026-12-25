@@ -13019,7 +13019,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-25T12:25",
+   "scheduled_at": "2026-12-25T12:36",
    "cta_keyword": "GOALS",
    "cta_variant": 62,
    "cover": "KT_MINDSET18--02_happybeforemoney_44s__cover20.jpg",
@@ -14960,7 +14960,10 @@
    "bytes": 12477338,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-26T18:27",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   }
  ],
  "replan_v": 3

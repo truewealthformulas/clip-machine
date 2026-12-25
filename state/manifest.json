@@ -14036,10 +14036,11 @@
    "bytes": 35315251,
    "done": false,
    "status": {
-    "tiktok": "posted",
-    "youtube": "held - YouTube saves its spot for a stronger clip (no story, no full-screen cut)",
     "facebook": "held - Facebook limited to 2 a day",
-    "instagram": "held - last Instagram spot saved for 7-10 pm New York"
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "held - YouTube saves its spot for a stronger clip (no story, no full-screen cut)",
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-24T16:19",
@@ -14058,10 +14059,12 @@
    },
    "posting": false,
    "links": {
-    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7722984940031249672"
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7722984940031249672",
+    "instagram": "https://www.instagram.com/reel/DhWdLkXORLQ/"
    },
    "caption_at_post": "Lounging by the pool sounds like the dream. Kevin Trudeau calls it torture.\n\nHe explains that people who love what they do would rather jump out of bed and go create something. His suggestion is a simple exercise: decide how you want to feel when you wake up in the morning and how you want to feel when you go to bed at night.\n\nKevin says that is how you really define the life you are after.\n\nHow do you want to feel when you wake up tomorrow?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #happiness #goals",
-   "posted_at": "2026-12-24T16:28"
+   "posted_at": "2026-12-24T16:28",
+   "ig_posted_at": "2026-12-24T19:10"
   },
   {
    "file": "KT_WEALTH34/01_sandcastle_37s.mp4",

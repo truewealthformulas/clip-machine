@@ -36,6 +36,25 @@ def log(msg):
     print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
 
 
+def _yt_norm(t):
+    import re as _re
+    t = _re.sub(r"#\w+", "", (t or "").split("\n")[0]).lower()
+    return _re.sub(r"[^a-z0-9]+", " ", t.replace("ad:", "")).strip()[:60]
+
+
+def _yt_dupe(clip, board):
+    """True when this clip (or one with the same first line) is already on YouTube."""
+    me, base = _yt_norm(clip.get("caption")), (clip.get("file") or "").split("/")[-1]
+    for c in board:
+        if c is clip or c.get("file") == clip.get("file") and c.get("posted_at") == clip.get("posted_at"):
+            continue
+        if not str((c.get("status") or {}).get("youtube") or "").lower().startswith("posted"):
+            continue
+        if (c.get("file") or "").split("/")[-1] == base or (me and _yt_norm(c.get("caption")) == me):
+            return True
+    return False
+
+
 def main():
     # BEFORE the import, not after. engine/main.py reads KT_DATA at module level
     # and creates the directory as it loads, so setting the attribute afterwards
@@ -319,6 +338,19 @@ def main():
                     side_held[plat] = f"held - {plat.title()} limited to {cap} a day"
                 elif mins < gap * 60:
                     side_held[plat] = f"held - {plat.title()} spaced {gap:g}h apart"
+                elif plat == "youtube" and _yt_dupe(clip, board):
+                    # 26 Dec 2026: Studio showed the same Short uploaded twice
+                    # (19-20 Dec). Never the same clip or the same hook twice.
+                    side_held[plat] = "held - already on YouTube (same clip or same title)"
+                elif plat == "youtube" and now.strftime("%H:%M") < os.environ.get("YT_EARLIEST", "00:00"):
+                    side_held[plat] = "held - YouTube posts in the evening prime time"
+                elif (plat == "youtube" and os.environ.get("YT_NEED_REACT") == "1"
+                      and int(clip.get("react_v") or 0) < 2
+                      and any(int(c.get("react_v") or 0) >= 2 and not (c.get("status") or {}).get("youtube")
+                              and not c.get("done") and c.get("file") != clip.get("file") for c in board)):
+                    # 26 Dec 2026, owner "yes do all": YouTube only gets the avatar
+                    # version (our face + reaction + white-box title = original content).
+                    side_held[plat] = "held - YouTube waits for the avatar version"
                 elif plat == "youtube" and os.environ.get("YT_PICK_STORIES", "1") == "1":
                     # 11 Dec 2026: YouTube keeps its spots for story clips with a
                     # full-screen short cut, while enough slots are left today.

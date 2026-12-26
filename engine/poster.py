@@ -909,6 +909,9 @@ def yt_desc(caption):
             blank = False
     while out and not out[-1].strip():
         out.pop()
+    # 26 Dec 2026, owner "yes do all": a cleaner description - the first two lines
+    # of the clip (hook + the idea), then the free audiobook once.
+    out = [l for l in out if l.strip()][:2]
     out += ["", "\U0001F3A7 FREE audiobook - Kevin Trudeau's Your Wish Is Your Command: " + YT_FREE_URL]
     if tags:
         out += ["", tags[-1]]
@@ -943,6 +946,8 @@ def youtube(path, caption, public_url, clip=None):
         # 6 Dec 2026: the editorial short (yt_file) first - the look of the best
         # Shorts; the TikTok full-screen cut only when there is none.
         alt = (clip or {}).get("yt_file") or (clip or {}).get("tiktok_file")
+        if int((clip or {}).get("react_v") or 0) >= 2:
+            alt = None   # 26 Dec 2026: the avatar version IS the YouTube Short (short, ours)
         if alt and public_url and "/" in public_url:
             try:
                 rr = requests.get(public_url.rsplit("/", 1)[0] + "/" + alt, timeout=180)
@@ -971,6 +976,25 @@ def youtube(path, caption, public_url, clip=None):
     # also infers it from the aspect ratio and length, but the tag removes the
     # doubt and costs nothing.
     title = (yt_title(title_for(path, caption)) + " #Shorts")[:95]
+    st = ((clip or {}).get("react") or {}).get("title") if isinstance((clip or {}).get("react"), dict) else None
+    if st and 2 <= len(st.split()) <= 8:
+        title = (st.strip() + " #Shorts")[:95]   # 26 Dec 2026: the short curiosity title
+    # 26 Dec 2026: Studio showed Shorts uploaded twice. Ask YouTube itself for the
+    # channel's last 50 uploads and never post a title that is already there.
+    try:
+        ch = _j(requests.get("https://www.googleapis.com/youtube/v3/channels", timeout=T,
+                             params={"part": "contentDetails", "mine": "true"},
+                             headers={"Authorization": f"Bearer {tok}"}))
+        upl = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        pl = _j(requests.get("https://www.googleapis.com/youtube/v3/playlistItems", timeout=T,
+                             params={"part": "snippet", "playlistId": upl, "maxResults": 50},
+                             headers={"Authorization": f"Bearer {tok}"}))
+        norm = lambda t: re.sub(r"[^a-z0-9]+", " ", re.sub(r"#\w+", "", t or "").lower()).strip()  # noqa: E731
+        have = {norm(i["snippet"]["title"]) for i in pl.get("items", [])}
+        if norm(title) in have:
+            return "held - already on YouTube (same title on the channel)"
+    except Exception:
+        pass
     caption = yt_desc(caption)
     body = {"snippet": {"title": title, "description": caption[:4900],
                         "categoryId": "22"},

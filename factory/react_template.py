@@ -119,7 +119,53 @@ def wrap(d, words, f, maxw):
     return lines + [cur]
 
 
-def top_layer(hook, path):
+TITLE_STYLE = os.environ.get("TITLE_STYLE", "box")   # 26 Dec 2026 owner yes: "box" | "big"
+SERIF = "Playfair.ttf"
+STOP = {"the", "a", "an", "to", "of", "and", "or", "on", "in", "for", "your", "is", "are", "that", "with", "at", "by", "my", "but"}
+
+
+def short_title(hook, titles=None, file=None):
+    """3-6 word curiosity title. From titles.json (made by the model in react.yml);
+    if missing, the hook itself when short, else its first clause cut to 6 words."""
+    t = (titles or {}).get(file or "")
+    if t and 2 <= len(t.split()) <= 7:
+        return t.strip()
+    h = re.sub(r"\s+", " ", hook).strip()
+    if len(h.split()) <= 6:
+        return h
+    first = re.split(r"[.?!:;,\u2014-]\s", h)[0]
+    w = (first.split() if len(first.split()) >= 3 else h.split())[:6]
+    while len(w) > 3 and w[-1].lower() in STOP:
+        w.pop()
+    return " ".join(w).rstrip(",;:")
+
+
+def box_layer(title, path):
+    """26 Dec 2026, copied from @kevin_trudeau_student: a short curiosity title,
+    black serif on white boxes (one per line), on the black area above Kevin."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    words = title.split()
+    for sz in (84, 76, 68, 60, 54):
+        f = ImageFont.truetype(SERIF, sz)
+        try:
+            f.set_variation_by_axes([800])
+        except Exception:
+            pass
+        lines = wrap(d, words, f, W - 200)
+        if len(lines) <= 3:
+            break
+    lh = int(sz * 1.5)
+    y = (KY - 40) - len(lines) * lh
+    for ln in lines:
+        s = " ".join(ln); tw = d.textlength(s, font=f); x = (W - tw) / 2
+        d.rounded_rectangle([x - 30, y, x + tw + 30, y + int(sz * 1.36)], radius=16, fill=WHITE)
+        d.text((x, y + int(sz * 0.10)), s, font=f, fill=BLACK)
+        y += lh
+    d.rectangle([0, RY - 6, W, RY], fill=(255, 255, 255, 230))
+    im.save(path)
+
+
+def big_layer(hook, path):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     words = hook.upper().split()
     for sz in (112, 100, 90, 80, 72, 64):
@@ -140,6 +186,13 @@ def top_layer(hook, path):
     d.text(((W - tw) / 2, 150), TAG, font=ft, fill=WHITE)
     d.rectangle([0, RY - 6, W, RY], fill=(255, 255, 255, 230))
     im.save(path)
+
+
+def top_layer(hook, path, title=None):
+    if TITLE_STYLE == "box" and os.path.exists(SERIF):
+        box_layer(title or short_title(hook), path)
+    else:
+        big_layer(hook, path)
 
 
 def word_pngs(text, prefix):
@@ -189,13 +242,14 @@ def base(kv, rv, top, h):
 ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-r", FPS]
 
 
-def make(clip, file, caption, out, slot, last_reactor=None):
+def make(clip, file, caption, out, slot, last_reactor=None, titles=None):
     top, h = strip_rows(clip)
     hook = (caption or "").strip().split("\n")[0].strip() or "Kevin Trudeau"
     n = pick_intro(file, caption); voice = f"voz{n:02d}.mp4"
     v0, v1 = speech(voice); hd = v1 - v0
     kend = cut_point(clip); kd = kend
-    top_layer(hook, "_top.png"); end_card("_end.png")
+    title = short_title(hook, titles, file)
+    top_layer(hook, "_top.png", title); end_card("_end.png")
     words, pngs = word_pngs(INTROS[n], "_w")
     rx = pick_reactor(file, caption, n, last_reactor)
     rfile = f"reactor_{rx}.mp4" if os.path.exists(f"reactor_{rx}.mp4") else "reactor.mp4"
@@ -230,7 +284,7 @@ def make(clip, file, caption, out, slot, last_reactor=None):
     open("_l.txt", "w").write("file _p1.mp4\nfile _p2.mp4\n")
     sh("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", "_l.txt", "-c", "copy",
        "-movflags", "+faststart", out)
-    return {"intro": n, "reactor": rx, "hook": hook, "kevin_s": round(kd, 1), "total_s": round(dur(out), 1)}
+    return {"intro": n, "reactor": rx, "hook": hook, "title": title, "kevin_s": round(kd, 1), "total_s": round(dur(out), 1)}
 
 
 if __name__ == "__main__":
@@ -239,11 +293,12 @@ if __name__ == "__main__":
     by = {c["file"]: c for c in man}
     report = {}
     last = None
+    titles = json.load(open("titles.json")) if os.path.exists("titles.json") else {}
     for i, f in enumerate(sys.argv[2:]):
         c = by[f]; asset = f.replace("/", "--")
         sh("gh", "release", "download", "media", "-R", os.environ["GITHUB_REPOSITORY"], "-p", asset, "--clobber")
         out = os.path.join(outdir, asset)
-        report[f] = make(asset, f, c.get("caption"), out, i, last)
+        report[f] = make(asset, f, c.get("caption"), out, i, last, titles)
         last = report[f].get("reactor")
         print(f, report[f], flush=True)
     json.dump(report, open(os.path.join(outdir, "report.json"), "w"), indent=1)

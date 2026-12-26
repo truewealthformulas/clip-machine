@@ -129,6 +129,10 @@ def main():
     # sending the e-book link. Each keyword has its own link and message.
     kws = [k.strip().upper() for k in os.environ.get("IG_DM_KW", "AUDIO,BOOK").split(",") if k.strip()]
     links = {"AUDIO": os.environ.get("AUDIO_URL", "").strip(), "BOOK": os.environ.get("OFFER_URL", "").strip()}
+    # 26 Dec 2026, owner: captions now open with a topic keyword (WISH, MONEY) like the
+    # big Kevin fan page - they get the same free audiobook as AUDIO.
+    for _k in ("WISH", "MONEY"):
+        links[_k] = links["AUDIO"]
     kws = [k for k in kws if links.get(k) or os.environ.get("OFFER_URL")]
     if kws:
         hit = re.compile(r"\b(" + "|".join(re.escape(k) for k in kws) + r")\b", re.I)

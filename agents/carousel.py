@@ -685,6 +685,83 @@ def render_offer(c, out_dir, seed, photos=None, kw="WISH"):
     return out
 
 
+VALUE_END = ("🎧 Want Kevin\u2019s audiobook \u201cYour Wish Is Your Command\u201d free? "
+             "Comment WISH and I\u2019ll send it to you.")
+
+
+def render_value(c, out_dir, seed, photos=None):
+    """26 Dec 2026, the owner: "2 types of carousel, one adding value, the other offers".
+    The value one TEACHES: our own practical steps from one of Kevin's ideas, in the
+    new look (navy, white-box title, bold serif). No offer bar; one soft line at the end."""
+    pts = c["points"][:5]
+    tot = len(pts) + 3
+    photos = list(photos or [])
+    os.makedirs(out_dir, exist_ok=True)
+    ims = []
+    soft = (190, 200, 222)
+
+    def new():
+        im = Image.new("RGB", (W, H), NAVY)
+        return im, ImageDraw.Draw(im)
+
+    def tag(d, t, y=70):
+        f = SANS(28, 800); t = "  ".join(t.upper()); tw = d.textlength(t, font=f)
+        d.text(((W - tw) / 2, y), t, font=f, fill=GOLD)
+
+    def foot(d, n):
+        d.text((80, H - 80), HANDLE, font=SANS(28, 600), fill=soft)
+        s = "Swipe  \u2192" if n == 1 else (f"{n}/{tot}" if n < tot else "")
+        if s:
+            f = SANS(30, 700)
+            d.text((W - 80 - d.textlength(s, font=f), H - 82), s, font=f, fill=GOLD)
+
+    # 1. cover
+    im, d = new()
+    tag(d, c["kicker"])
+    y = _wbox(d, c["title"], SER(84), 140)
+    if photos:
+        _photo_card(im, photos[0], (90, y + 30, W - 90, H - 260))
+        block(d, c["subtitle"], SANS(36, 600), H - 225, (255, 255, 255), width=900, center=True)
+    else:
+        block(d, c["subtitle"], SANS(46, 600), y + 80, (255, 255, 255), width=900, center=True)
+    foot(d, 1)
+    ims.append(im)
+    # 2..: one step per slide - big gold number, bold head, plain body
+    for i, p in enumerate(pts):
+        im, d = new()
+        fn = ANTON(260)
+        d.text((90, 250), str(i + 1), font=fn, fill=GOLD)
+        fh = fit(d, p["head"], SER, 92, 900, 3)
+        y = block(d, p["head"], fh, 660, (255, 255, 255), width=900, gap=1.12, x=90)
+        block(d, p["body"], SANS(48, 500), y + 40, (225, 230, 240), width=900, gap=1.4, x=92)
+        foot(d, i + 2)
+        ims.append(im)
+    # why it works
+    im, d = new()
+    tag(d, "WHY IT WORKS", 260)
+    fw = fit(d, c["why_head"], SER, 88, 900, 3)
+    y = block(d, c["why_head"], fw, 340, (255, 255, 255), width=900, gap=1.12, center=True)
+    block(d, c["why_body"], SANS(44, 500), y + 50, (225, 230, 240), width=880, gap=1.4, center=True)
+    foot(d, tot - 1)
+    ims.append(im)
+    # last: save + share, then one soft line about the gift
+    im, d = new()
+    y = _wbox(d, "Save this\nfor later", SER(96), 280)
+    block(d, "Send it to someone who needs it today.", SANS(44, 600), y + 50, (255, 255, 255), width=880, center=True)
+    d.line((W / 2 - 120, y + 230, W / 2 + 120, y + 230), fill=GOLD, width=4)
+    block(d, "Free gift: Kevin\u2019s audiobook", SANS(40, 600), y + 280, soft, center=True)
+    block(d, "Your Wish Is Your Command", SER(64), y + 345, GOLD, width=900, center=True)
+    block(d, "Comment WISH and I\u2019ll send it", SANS(40, 700), y + 450, (255, 255, 255), center=True)
+    foot(d, tot)
+    ims.append(im)
+    out = []
+    for i, im in enumerate(ims):
+        p = os.path.join(out_dir, f"s{i + 1}.jpg")
+        im.save(p, "JPEG", quality=92)
+        out.append(p)
+    return out
+
+
 def pick_source(state):
     man = json.load(open(MAN))
     used = {x["file"] for x in state.get("posts", [])}
@@ -821,8 +898,14 @@ def main():
                                       and len(state.get("posts", [])) % 4 == 1)
     rng = random.Random(time.strftime("%Y%m%d%H"))
     # 23 Dec 2026: every 3rd carousel (and --offer by hand) is the free-audiobook offer
-    # 26 Dec 2026 (owner: "like it"): every 2nd carousel is the offer; photo and pain take turns between
+    # 26 Dec 2026 (owner: "like it"): every 2nd carousel is the offer.
+    # 26 Dec, owner: "2 type of carousel one adding value the other one offers" -
+    # in between comes a VALUE carousel (practical steps from one of Kevin's ideas).
     offer = "--offer" in sys.argv or ("--due" in sys.argv and len(state.get("posts", [])) % 2 == 0)
+    value = not offer and "--photo" not in sys.argv and "--pain" not in sys.argv
+    src = pick_source(state) if value else None
+    if value and src:
+        photo = False
     if offer:
         photo = False
         c = write_offer(state)
@@ -830,6 +913,12 @@ def main():
         slug = "offer-" + str(c["v"]) + time.strftime("-%m%d%H")
         pics = pick_photos(state, len(c["slides"]) + 2, rng) if os.path.isdir(GIN) else None
         paths = render_offer(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600, pics)
+    elif value and src:
+        c = write(src)
+        clip = {"file": src["file"]}
+        slug = "value-" + re.sub(r"[^a-z0-9]+", "-", c["title"].lower()).strip("-")[:34] + time.strftime("-%m%d%H")
+        pics = pick_photos(state, 1, rng) if os.path.isdir(GIN) else None
+        paths = render_value(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600, pics)
     elif photo:
         c = write_photo(rng)
         clip = {"file": "photo:" + c["source"] + time.strftime(":%Y%m%d%H")}
@@ -844,6 +933,8 @@ def main():
         paths = render_pain(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600, pics)
     if offer:
         caption = c["caption"].strip() + "\n\n(Affiliate link.) #ad"
+    elif value and src:
+        caption = c["caption"].strip() + "\n\n" + VALUE_END
     elif photo:
         caption = c["caption"].strip() + "\n\n" + CLUB
     else:   # a sales post: say so (#ad), link in bio

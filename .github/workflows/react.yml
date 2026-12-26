@@ -57,6 +57,7 @@ jobs:
           done
           curl -sL -o Anton.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
           cp ../factory/assets/Montserrat.ttf Inter.ttf
+          cp ../factory/assets/PlayfairDisplay.ttf Playfair.ttf
           ls -la
       - name: Pick the clips
         run: |
@@ -73,6 +74,29 @@ jobs:
               files = [c["file"] for c in q[: int(os.environ.get("COUNT") or 3)]]
           open("work/files.txt", "w").write("\n".join(files))
           print("\n".join(files))
+          PY
+      - name: Short curiosity titles (26 Dec, copied from @kevin_trudeau_student)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          pip install -q anthropic
+          python - <<'PY'
+          import json, sys
+          sys.path.insert(0, "agents")
+          from common import ask_json
+          m = {c["file"]: c for c in json.load(open("state/manifest.json"))["clips"]}
+          files = [f for f in open("work/files.txt").read().split() if f]
+          clips = {f: (m[f].get("caption") or "")[:600] for f in files if f in m}
+          if clips:
+              sysmsg = ("You write short curiosity titles for Kevin Trudeau clips on Instagram. "
+                        "Each title: 3 to 6 words, makes people stop and want to hear the answer, "
+                        "true to what the clip says. No money or health promises, no clickbait lies, "
+                        "no hashtags, no emoji, no quotes, sentence case. "
+                        "Reply ONLY with JSON: {\"titles\": {\"<file>\": \"<title>\"}}")
+              out = ask_json(sysmsg, json.dumps(clips, ensure_ascii=False), 2000).get("titles", {})
+              json.dump(out, open("work/titles.json", "w"), indent=1, ensure_ascii=False)
+              print(json.dumps(out, indent=1, ensure_ascii=False))
           PY
       - name: Make the videos
         working-directory: work

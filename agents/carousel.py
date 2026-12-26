@@ -268,8 +268,11 @@ def write_photo(rng):
     raise RuntimeError("could not find 4 exact quotes")
 
 
-def pick_photos(state, n, rng):
-    fs = sorted(f for f in os.listdir(GIN) if f.endswith(".jpg"))
+def pick_photos(state, n, rng, kind="gin"):
+    # 26 Dec 2026: book_*.jpg = people holding / shots of "Your Wish Is Your Command"
+    # (offer carousels); every other photo is an event photo (value carousels).
+    allf = sorted(f for f in os.listdir(GIN) if f.endswith(".jpg"))
+    fs = [f for f in allf if f.startswith("book_") == (kind == "book")] or allf
     used = state.get("gin_used", [])
     fresh = [f for f in fs if f not in used] or fs
     rng.shuffle(fresh)
@@ -911,7 +914,7 @@ def main():
         c = write_offer(state)
         clip = {"file": "offer:" + str(c["v"]) + time.strftime(":%Y%m%d%H")}
         slug = "offer-" + str(c["v"]) + time.strftime("-%m%d%H")
-        pics = pick_photos(state, len(c["slides"]) + 2, rng) if os.path.isdir(GIN) else None
+        pics = pick_photos(state, len(c["slides"]) + 2, rng, "book") if os.path.isdir(GIN) else None
         paths = render_offer(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600, pics)
     elif value and src:
         c = write(src)

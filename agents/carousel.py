@@ -61,7 +61,25 @@ def font(name, size, w=None):
 
 SANS = lambda s, w=700: font("Montserrat.ttf", s, w)  # noqa: E731
 BLACK = lambda s: font("mont_black.ttf", s)  # noqa: E731
-SER = lambda s: font("PlayfairDisplay-Italic.ttf", s)  # noqa: E731
+# 26 Dec 2026, the owner: "change the font too". Upright bold serif (the same as the
+# reels' white-box titles) instead of the thin italic; Anton for the big offer words.
+SER = lambda s: font("PlayfairDisplay.ttf", s, 800)  # noqa: E731
+
+
+def ANTON(s):
+    own = os.path.join(A, "Anton.ttf")
+    if not os.path.exists(own):   # fetched once on the runner (same source as react.yml)
+        try:
+            import requests
+            r = requests.get("https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf", timeout=30)
+            if r.ok and len(r.content) > 50000:
+                open(own, "wb").write(r.content)
+        except Exception:
+            pass
+    for p in (os.path.join(A, "Anton.ttf"), "/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf"):
+        if os.path.exists(p):
+            return ImageFont.truetype(p, s)
+    return BLACK(s)
 
 
 def wrap(d, text, f, width):
@@ -517,7 +535,7 @@ def render_pain(c, out_dir, seed, photos=None):
 # writing), a few versions that take turns. No promises: we say what the audiobook
 # is ABOUT, never what it will do for you.
 OFFERS = [
-    {"kicker": "FREE GIFT", "title": "Kevin's audiobook, free.", "subtitle": "Your Wish Is Your Command",
+    {"kicker": "FREE GIFT", "title": "Why wishing alone never works", "subtitle": "Your Wish Is Your Command",
      "slides": [("Ever feel like wishing isn't enough?", "You set goals. You hope. Nothing moves."),
                 ("There's a missing piece.", "Kevin calls it the 'secret' behind The Secret."),
                 ("What's inside", "• How Kevin thinks about getting what you want\n• Why your thoughts and words matter\n"
@@ -527,9 +545,9 @@ OFFERS = [
      "caption": "Have you ever wished for something, worked hard for it... and still felt stuck? 🤔\n\n"
                 "Kevin Trudeau's audiobook \"Your Wish Is Your Command\" is about the piece he says most people "
                 "miss: how your thoughts, words and energy connect to what you ask for in life.\n\n"
-                "It's FREE. Comment AUDIO and I'll send it to you. 🎁\n\n"
+                "Comment WISH and I'll send it to you. 🎁\n\n"
                 "#lawofattraction #mindset #manifestation #personalgrowth"},
-    {"kicker": "FOR YOU", "title": "A free audiobook for you.", "subtitle": "No catch. Just listen.",
+    {"kicker": "FOR YOU", "title": "The secret behind The Secret", "subtitle": "No catch. Just listen.",
      "slides": [("Do you believe in the Law of Attraction?", "Most people try it. Few feel it work."),
                 ("Kevin says something's missing.", "He spent years teaching what it is."),
                 ("What you'll hear", "• The 'secret' behind The Secret\n• How to ask for what you want\n"
@@ -539,9 +557,9 @@ OFFERS = [
      "caption": "Most people have heard of the Law of Attraction. Few say it really worked for them. ✨\n\n"
                 "In \"Your Wish Is Your Command\", Kevin Trudeau shares what he calls the missing key, the "
                 "'secret' behind The Secret, in his own words.\n\n"
-                "Want it free? Comment AUDIO below and I'll send it to you. 🎧\n\n"
+                "Comment WISH below and I'll send it to you. 🎧\n\n"
                 "#lawofattraction #successmindset #selfimprovement #audiobook"},
-    {"kicker": "SAVE THIS", "title": "Your Wish Is Your Command", "subtitle": "Kevin Trudeau's audiobook, free",
+    {"kicker": "SAVE THIS", "title": "What would you ask for?", "subtitle": "Kevin Trudeau's audiobook, free",
      "slides": [("What would you ask for?", "If you knew how to ask the right way."),
                 ("Kevin's big idea", "Your thoughts and words are more powerful than you think."),
                 ("Inside the audiobook", "• Kevin's view of how the mind works\n• Goals, desire and focus\n"
@@ -551,7 +569,7 @@ OFFERS = [
      "caption": "If you knew how to ask for what you want the right way, what would you ask for? 💭\n\n"
                 "That's the question behind Kevin Trudeau's audiobook \"Your Wish Is Your Command\": his "
                 "teaching on thoughts, words, focus and the Law of Attraction.\n\n"
-                "It's FREE right now. Comment AUDIO and I'll send it to you. 🎁\n\n"
+                "Comment WISH and I'll send it to you. 🎁\n\n"
                 "#manifestation #mindset #lawofattraction #motivation"},
 ]
 
@@ -560,59 +578,104 @@ def write_offer(state):
     n = sum(1 for x in state.get("posts", []) if str(x.get("file", "")).startswith("offer:"))
     o = dict(OFFERS[n % len(OFFERS)])
     o["v"] = n % len(OFFERS)
+    o["caption"] = OFFER_FIRST + "\n\n" + o["caption"]
     return o
 
 
-def render_offer(c, out_dir, seed, photos=None):
-    bg, acc, soft = PAIN_THEME
+# 26 Dec 2026, copied from @kevin_trudeau_student: the offer is the FIRST caption line.
+OFFER_FIRST = "Comment WISH and I\u2019ll send you Kevin\u2019s audiobook \u201cYour Wish Is Your Command\u201d \u2014 free right now 🎧👇"
+NAVY = (10, 20, 46)
+GOLD = (234, 192, 96)
+
+
+def _wbox(d, text, f, y, maxw=900, pad=28):
+    """Black serif on white boxes, one per line, centred (the reels' title look)."""
+    lines = [l for part in text.split("\n") for l in wrap(d, part, f, maxw)]
+    asc = f.getbbox("Hg")
+    lh = int((asc[3] - asc[1]) * 1.55)
+    for ln in lines:
+        tw = d.textlength(ln, font=f); x = (W - tw) / 2
+        d.rounded_rectangle((x - pad, y, x + tw + pad, y + lh - 14), radius=16, fill=(255, 255, 255))
+        d.text((x, y + (lh - 14 - (asc[3] - asc[1])) / 2 - asc[1]), ln, font=f, fill=(0, 0, 0))
+        y += lh
+    return y
+
+
+def _strip(d, kw="WISH"):
+    """The offer on every slide: a gold strip along the bottom."""
+    d.rectangle((0, H - 120, W, H), fill=GOLD)
+    t = f"FREE AUDIOBOOK  \u2022  COMMENT {kw}"
+    f = ANTON(48)
+    d.text(((W - d.textlength(t, font=f)) / 2, H - 100), t, font=f, fill=NAVY)
+
+
+def _photo_card(im, path, box):
+    x0, y0, x1, y1 = box
+    ph = _cover_crop(Image.open(path).convert("RGB"), x1 - x0, y1 - y0)
+    m = Image.new("L", ph.size, 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, ph.width - 1, ph.height - 1), radius=28, fill=255)
+    im.paste(ph, (x0, y0), m)
+
+
+def render_offer(c, out_dir, seed, photos=None, kw="WISH"):
+    """26 Dec 2026 redesign, the owner: "making more as a offer, change the font".
+    Navy, the reel look (short curiosity title in white boxes), a photo card, the
+    free-audiobook strip on EVERY slide, and a last slide that is all offer."""
     sl = c["slides"]
     tot = len(sl) + 2
     photos = list(photos or [])
-    while len(photos) < tot:
-        photos.append(photos[len(photos) % max(1, len(photos))] if photos else None)
     os.makedirs(out_dir, exist_ok=True)
     ims = []
 
-    def base(i, y0=520, y1=900, dim=0.0):
-        if photos[i]:
-            im = _navy(_photo_bg(photos[i], dim), y0, y1)
-        else:
-            im, _ = canvas(PAIN_THEME, seed + i)
+    def new():
+        im = Image.new("RGB", (W, H), NAVY)
         return im, ImageDraw.Draw(im)
 
-    # cover: the gift
-    im, d = base(0, 380, 760)
-    d.text((80, 700), "  ".join(c["kicker"].upper()), font=SANS(30, 800), fill=acc)
-    f = fit(d, c["title"], SER, 130, 920, 2)
-    y = block(d, c["title"], f, 760, (255, 255, 255), width=920, gap=1.05, x=78)
-    block(d, c["subtitle"], SANS(42, 700), y + 26, acc, width=920, x=80)
-    _foot(d, 1, tot)
+    def tag(d, t):
+        f = SANS(28, 800); t = "  ".join(t.upper()); tw = d.textlength(t, font=f)
+        d.text(((W - tw) / 2, 70), t, font=f, fill=GOLD)
+
+    # 1. cover: tag, white-box title, photo, swipe
+    im, d = new()
+    tag(d, c["kicker"])
+    y = _wbox(d, c["title"], SER(84), 140)
+    if photos:
+        _photo_card(im, photos[0], (90, y + 30, W - 90, H - 200))
+    else:
+        block(d, c["subtitle"], SANS(46, 700), y + 60, GOLD, center=True)
+    f = SANS(30, 700); t = "Swipe  \u2192"
+    d.text((W - 90 - d.textlength(t, font=f), H - 172), t, font=f, fill=(255, 255, 255))
+    _strip(d, kw)
     ims.append(im)
+    # 2..n: one idea per slide, short and big
     for i, (q, body) in enumerate(sl):
-        im, d = base(i + 1, 520, 860)
-        fq = fit(d, q, SER, 112, 920, 1 if "\n" in body else 2)
-        y = block(d, q, fq, 760 if "\n" in body else 850, acc, width=920, gap=1.06, x=78)
-        y += 24
+        im, d = new()
+        tag(d, f"{i + 2} / {tot}")
+        if photos and "\n" not in body and i + 1 < len(photos):
+            _photo_card(im, photos[i + 1], (90, 150, W - 90, 800))
+            y = 860
+        else:
+            y = 330 if "\n" in body else 460
+        fq = fit(d, q, SER, 86, 900, 3)
+        y = block(d, q, fq, y, (255, 255, 255), width=900, gap=1.12, center=True) + 30
         for line in body.split("\n"):
-            y = block(d, line, SANS(40 if "\n" in body else 44, 600), y, (245, 245, 245), width=920, x=80) + 10
-        _foot(d, i + 2, tot)
+            y = block(d, line, SANS(48 if "\n" in body else 46, 600), y, GOLD if "\n" not in body else (225, 230, 240),
+                      width=860, center="\n" not in body, x=110) + (34 if "\n" in body else 12)
+        _strip(d, kw)
         ims.append(im)
-    # the ask
-    im, d = base(tot - 1, 160, 640, dim=0.25)
-    t = "  ".join("FREE AUDIOBOOK")
-    d.text(((W - d.textlength(t, font=SANS(30, 800))) / 2, 560), t, font=SANS(30, 800), fill=soft)
-    y = 620
-    for line in ["Your Wish Is", "Your Command"]:
-        fl = SER(124)
-        d.text(((W - d.textlength(line, font=fl)) / 2, y), line, font=fl, fill=acc)
-        y += 150
-    block(d, "by Kevin Trudeau", SANS(40, 600), y + 10, (255, 255, 255), center=True)
-    bw, bh, by = 640, 118, y + 110
-    d.rounded_rectangle(((W - bw) / 2, by, (W + bw) / 2, by + bh), radius=59, fill=acc)
-    bt, bf = "GET IT FREE", BLACK(52)
-    d.text(((W - d.textlength(bt, font=bf)) / 2, by + 30), bt, font=bf, fill=bg)
-    block(d, "Comment AUDIO and I'll send it to you", SANS(38, 700), by + bh + 34, (255, 255, 255), center=True)
-    _foot(d, tot, tot)
+    # last: the offer, nothing else
+    im, d = new()
+    f = ANTON(300); t = "FREE"
+    d.text(((W - d.textlength(t, font=f)) / 2, 90), t, font=f, fill=GOLD)
+    y = _wbox(d, "Your Wish Is\nYour Command", SER(80), 480)
+    block(d, "Kevin Trudeau's audiobook", SANS(42, 600), y + 20, (255, 255, 255), center=True)
+    bw, bh, by = 760, 150, y + 130
+    d.rounded_rectangle(((W - bw) / 2, by, (W + bw) / 2, by + bh), radius=75, fill=(255, 255, 255))
+    bt, bf = f"COMMENT \u201c{kw}\u201d", ANTON(84)
+    d.text(((W - d.textlength(bt, font=bf)) / 2, by + 22), bt, font=bf, fill=NAVY)
+    block(d, "and I'll send it to you", SANS(44, 700), by + bh + 36, (255, 255, 255), center=True)
+    block(d, "Free right now  \u2022  or tap the link in my bio", SANS(34, 600), by + bh + 110, (190, 200, 222), center=True)
+    d.text((80, H - 80), HANDLE, font=SANS(28, 600), fill=(190, 200, 222))
     ims.append(im)
     out = []
     for i, im in enumerate(ims):
@@ -755,10 +818,11 @@ def main():
         return 0
     # every other carousel is a PHOTO carousel (GIN events + Kevin's own words)
     photo = "--photo" in sys.argv or (os.path.isdir(GIN) and "--text" not in sys.argv
-                                      and len(state.get("posts", [])) % 2 == 1)
+                                      and len(state.get("posts", [])) % 4 == 1)
     rng = random.Random(time.strftime("%Y%m%d%H"))
     # 23 Dec 2026: every 3rd carousel (and --offer by hand) is the free-audiobook offer
-    offer = "--offer" in sys.argv or ("--due" in sys.argv and len(state.get("posts", [])) % 3 == 2)
+    # 26 Dec 2026 (owner: "like it"): every 2nd carousel is the offer; photo and pain take turns between
+    offer = "--offer" in sys.argv or ("--due" in sys.argv and len(state.get("posts", [])) % 2 == 0)
     if offer:
         photo = False
         c = write_offer(state)

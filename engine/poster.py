@@ -567,10 +567,19 @@ def ig_clean(caption):
     if kws:
         first = f"{first.rstrip('.')} | Kevin Trudeau on {' & '.join(kws[:2])}"
     out = [first] + (["", question] if question else [])
-    # 9 Dec 2026, the owner: comment-to-DM like the big Kevin fan page. The ask
-    # sits in the caption with NO link; agents/ig_replies.py sends the link by DM.
-    # 17 Dec 2026: matches the video's end card - AUDIO gets the free audiobook by DM.
+    # 26 Dec 2026, the owner (learning from @kevin_trudeau_student, 171K-view reels):
+    # the OFFER goes in the FIRST line - a keyword that fits the clip, the free gift,
+    # and honest urgency. agents/ig_replies.py answers AUDIO, WISH and MONEY by DM.
     kw = os.environ.get("IG_DM_KW", "AUDIO").strip()
+    if kw and os.environ.get("IG_OFFER_FIRST", "1") == "1":
+        txt = " ".join([body[0], question] + tags).lower()
+        if re.search(r"money|wealth|rich|million|broke|income|business|finance", txt):
+            kw = "MONEY"
+        elif re.search(r"manifest|attract|wish|desire|universe|goal|dream|believe", txt):
+            kw = "WISH"
+        offer = (f"Comment {kw} and I\u2019ll send you Kevin\u2019s audiobook \u201cYour Wish Is Your "
+                 f"Command\u201d \u2014 free right now \U0001F3A7\U0001F447")
+        return "\n".join([offer, ""] + out + ([""," ".join(tags)] if tags else []))
     if kw:
         out += ["", f"\U0001F3A7 Comment {kw} and I\u2019ll send you Kevin\u2019s audiobook FREE"]
     return "\n".join(out + ([""," ".join(tags)] if tags else []))

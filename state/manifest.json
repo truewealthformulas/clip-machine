@@ -14639,10 +14639,11 @@
    "bytes": 32868872,
    "done": false,
    "status": {
-    "youtube": "posted",
     "facebook": "held - Facebook limited to 2 a day",
-    "tiktok": "held - Tiktok limited to 3 a day",
-    "instagram": "held - Instagram limited to 3 a day while under review"
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "held - Tiktok limited to 3 a day"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-25T22:37",
@@ -14668,12 +14669,14 @@
    },
    "posting": false,
    "links": {
-    "youtube": "https://youtube.com/shorts/ljvqmulEA34"
+    "youtube": "https://youtube.com/shorts/ljvqmulEA34",
+    "instagram": "https://www.instagram.com/reel/Dhaxhk6yuHE/"
    },
    "caption_at_post": "The money beliefs you may have inherited without knowing.\n\nYou heard these lines as a kid: money is the root of all evil, money doesn't grow on trees. Kevin Trudeau explains that beliefs and traumas of your ancestors can live in your genes, and they become a counter intention to wealth.\n\nHe lists the lines many families pass down: we don't deserve money, we are workers, I'm not good enough. All of it, he says, works against you quietly.\n\nWhich money sentence did you hear most growing up?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #mindset #wealth",
    "posted_at": "2026-12-25T22:42",
    "tiktok_file": "KT_MONEY32--01_dnabeliefs_45s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "ig_posted_at": "2026-12-26T11:24"
   },
   {
    "file": "KT_INFLUENCE/01_persuasionmyth_60s.mp4",

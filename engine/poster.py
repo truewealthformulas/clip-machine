@@ -579,17 +579,44 @@ def ig_clean(caption):
             kw = "WISH"
         offer = (f"Comment {kw} and I\u2019ll send you Kevin\u2019s audiobook \u201cYour Wish Is Your "
                  f"Command\u201d \u2014 free right now \U0001F3A7\U0001F447")
-        return "\n".join([offer, ""] + out + ([""," ".join(tags)] if tags else []))
+        return "\n".join([offer, ""] + out + _follow("instagram") + ([""," ".join(tags)] if tags else []))
     if kw:
         out += ["", f"\U0001F3A7 Comment {kw} and I\u2019ll send you Kevin\u2019s audiobook FREE"]
     return "\n".join(out + ([""," ".join(tags)] if tags else []))
 
 
+# 27 Dec 2026, the owner: "more views and more likes, more followers we want".
+# Every caption now asks for the follow, in one short line before the hashtags.
+FOLLOW_LINE = {
+    "instagram": "\U0001F451 Follow @thesuccessclubco for a new Kevin Trudeau lesson every day",
+    "tiktok": "\U0001F451 Follow for a new Kevin Trudeau lesson every day",
+    "facebook": "\U0001F451 Follow the page for a new Kevin Trudeau lesson every day",
+}
+
+
+def _follow(platform):
+    line = FOLLOW_LINE.get(platform) if os.environ.get("KT_FOLLOW", "1") == "1" else None
+    return ["", line] if line else []
+
+
+def _add_follow(platform, text):
+    extra = _follow(platform)
+    if not extra or not text or extra[1] in text:
+        return text
+    lines = text.rstrip().split("\n")
+    if lines and lines[-1].strip().startswith("#"):
+        return "\n".join(lines[:-1]).rstrip() + "\n\n" + extra[1] + "\n\n" + lines[-1].strip()
+    return text.rstrip() + "\n\n" + extra[1]
+
+
 def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     if platform == "instagram" and os.environ.get("IG_NO_PROMO", "1") == "1":
         return ig_clean(caption)
-    return with_book(with_club(platform, _caption_core(platform, caption, brand, keyword, ask, variant), brand),
-                     (caption or "")[:120])
+    out = with_book(with_club(platform, _caption_core(platform, caption, brand, keyword, ask, variant), brand),
+                    (caption or "")[:120])
+    if platform in ("tiktok", "facebook") and cred_prefix(brand) in FALLBACK_BRANDS:
+        out = _add_follow(platform, out)
+    return out
 
 
 def _caption_core(platform, caption, brand="", keyword="", ask="", variant=None):
@@ -1742,6 +1769,8 @@ def tiktok(path, caption, public_url, clip=None):
     # 15 Nov 2026: TikTok gets its own cut (classic black-and-title look), made
     # by factory/cinematic.py as <asset>__tt.mp4. Falls back to the main file.
     alt = (clip or {}).get("tiktok_file")
+    if int((clip or {}).get("react_v") or 0) >= 2 and os.environ.get("TT_USE_REACT", "1") == "1":
+        alt = None   # 27 Dec 2026: TikTok gets the same new look (avatar + white-box title)
     if alt and public_url and "/" in public_url:
         try:
             rr = requests.get(public_url.rsplit("/", 1)[0] + "/" + alt, timeout=180)

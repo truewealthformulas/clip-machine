@@ -51,7 +51,10 @@ jobs:
           # softer). The head-tip around 21 s is cut (20.5-23 s) and each ends at 27 s.
           cp AVATAR--motion-blazer.mp4 reactor.mp4
           for k in calm calm-soft; do
-            ffmpeg -v error -y -i AVATAR--motion-$k.mp4 -filter_complex \
+            # 27 Dec 2026, owner "love the new avatar": the new face, same calm movements.
+            src=AVATAR--motion-navy2-$k.mp4; [ -f "$src" ] || src=AVATAR--motion-navy2-calm.mp4
+            [ -f "$src" ] || src=AVATAR--motion-$k.mp4
+            ffmpeg -v error -y -i "$src" -filter_complex \
               "[0:v]trim=0:20.5,setpts=PTS-STARTPTS[a];[0:v]trim=start=23,setpts=PTS-STARTPTS[b];[a][b]concat=n=2:v=1,trim=0:27,setpts=PTS-STARTPTS[v]" \
               -map "[v]" -an -c:v libx264 -preset veryfast -crf 18 reactor_${k#calm-}.mp4
           done
@@ -125,7 +128,7 @@ jobs:
           for c in m["clips"]:
               if c["file"] in rep:
                   c["react_v"] = 2; c["react"] = rep[c["file"]]
-                  c.pop("tiktok_file", None); c.pop("yt_file", None)
+                  c.pop("yt_file", None)   # 27 Dec: tiktok_file kept - TikTok gets no reaction video
                   c["bytes"] = os.path.getsize("work/out/" + c["file"].replace("/", "--"))
           json.dump(m, open(p, "w"), indent=1)
           PY

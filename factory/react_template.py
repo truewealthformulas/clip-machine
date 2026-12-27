@@ -47,8 +47,7 @@ def pick_intro(file, caption):
     return pool[int(hashlib.md5(file.encode()).hexdigest(), 16) % len(pool)]
 
 
-REACTORS = ["listen"]   # 27 Dec 2026, owner "yes the first one": closed-mouth listening avatar, navy
-# (was ["calm", "soft"]; those stay as the fallback if the listening file is missing)
+REACTORS = ["calm", "soft"]   # 27 Dec 2026, owner (screen recording): keep THIS avatar - the calm one, mouth closed
 
 
 def pick_reactor(file, caption, intro, last=None):

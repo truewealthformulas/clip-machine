@@ -1769,8 +1769,19 @@ def tiktok(path, caption, public_url, clip=None):
     # 15 Nov 2026: TikTok gets its own cut (classic black-and-title look), made
     # by factory/cinematic.py as <asset>__tt.mp4. Falls back to the main file.
     alt = (clip or {}).get("tiktok_file")
-    if int((clip or {}).get("react_v") or 0) >= 2 and os.environ.get("TT_USE_REACT", "1") == "1":
-        alt = None   # 27 Dec 2026: TikTok gets the same new look (avatar + white-box title)
+    # 27 Dec 2026, the owner: "we dont need the reaction videos on tik tok". A clip that
+    # went through the avatar template posts its plain TikTok cut (<asset>__tt.mp4);
+    # if there is none, TikTok skips that clip rather than post the reaction version.
+    if int((clip or {}).get("react_v") or 0) >= 2 and os.environ.get("TT_USE_REACT", "0") != "1":
+        if not alt and public_url and "/" in public_url:
+            alt = public_url.rsplit("/", 1)[1].replace(".mp4", "__tt.mp4")
+            try:
+                ok = requests.head(public_url.rsplit("/", 1)[0] + "/" + alt, timeout=30,
+                                   allow_redirects=True).status_code == 200
+            except Exception:
+                ok = False
+            if not ok:
+                return "held - TikTok gets no reaction video and this clip has no plain TikTok cut"
     if alt and public_url and "/" in public_url:
         try:
             rr = requests.get(public_url.rsplit("/", 1)[0] + "/" + alt, timeout=180)

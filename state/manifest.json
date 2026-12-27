@@ -12734,7 +12734,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-27T10:04",
+   "scheduled_at": "2026-12-27T10:18",
    "cta_keyword": "GOALS",
    "cta_variant": 47,
    "cover": "KT_MEMORY7--01_shortlong_45s__cover20.jpg",
@@ -13021,7 +13021,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-27T10:15",
+   "scheduled_at": "2026-12-27T10:18",
    "cta_keyword": "GOALS",
    "cta_variant": 62,
    "cover": "KT_MINDSET18--02_happybeforemoney_44s__cover20.jpg",
@@ -13566,9 +13566,10 @@
    "done": false,
    "status": {
     "facebook": "posted",
-    "tiktok": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
     "youtube": "held - YouTube posts in the evening prime time",
-    "instagram": "held - Instagram spaced 2.5h apart while under review"
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-27T07:31",
@@ -13588,10 +13589,12 @@
    "posting": false,
    "links": {
     "facebook": "https://facebook.com/reel/2395280957921424/",
-    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7723963216019197205"
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7723963216019197205",
+    "instagram": "https://www.instagram.com/reel/DhdK4jyBAj6/"
    },
    "caption_at_post": "What if you made yourself unavailable for a whole day?\n\nKevin explains how he protects the goals that matter most. When he is writing a book, he picks a day on the calendar, crosses off the whole thing and writes one word across it: book.\n\nHe tells his assistant only that he is totally unavailable that day. No long explanation is needed, and no meetings or interruptions get in.\n\nWhich goal of yours deserves a full day with no interruptions?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #goals #success #kevintrudeau",
-   "posted_at": "2026-12-27T07:44"
+   "posted_at": "2026-12-27T07:44",
+   "ig_posted_at": "2026-12-27T09:45"
   },
   {
    "file": "KT_PRIORITIES9/01_scheduleeverything_51s.mp4",
@@ -14850,7 +14853,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-27T10:18",
+   "scheduled_at": "2026-12-27T10:04",
    "cta_keyword": "GOALS",
    "cta_variant": 2,
    "t5_best": 3.5,
@@ -15134,7 +15137,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-27T10:18",
+   "scheduled_at": "2026-12-27T10:15",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 20.4,

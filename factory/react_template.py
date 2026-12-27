@@ -47,12 +47,14 @@ def pick_intro(file, caption):
     return pool[int(hashlib.md5(file.encode()).hexdigest(), 16) % len(pool)]
 
 
-REACTORS = ["calm", "soft"]   # 21 Dec 2026: owner's calm recording, exact + softer, both end at 27 s
+REACTORS = ["listen"]   # 27 Dec 2026, owner "yes the first one": closed-mouth listening avatar, navy
+# (was ["calm", "soft"]; those stay as the fallback if the listening file is missing)
 
 
 def pick_reactor(file, caption, intro, last=None):
     """The two versions of the calm reactor take turns - never the same twice in a row."""
-    have = [x for x in REACTORS if os.path.exists(f"reactor_{x}.mp4")] or ["blazer"]
+    have = [x for x in REACTORS if os.path.exists(f"reactor_{x}.mp4")] or \
+        [x for x in ("calm", "soft") if os.path.exists(f"reactor_{x}.mp4")] or ["blazer"]
     r = have[int(hashlib.md5(file.encode()).hexdigest(), 16) % len(have)]
     if r == last and len(have) > 1:
         r = have[(have.index(r) + 1) % len(have)]

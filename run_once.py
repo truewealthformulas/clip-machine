@@ -157,6 +157,12 @@ def main():
     if changed:
         log(f"scheduled {changed} clip(s)")
     try:
+        nf = new_look_first(man, engine)
+        if nf:
+            log(f"new look first: {nf} clip(s) moved up the queue")
+    except Exception as e:
+        log(f"new look first skipped: {e}")
+    try:
         sw = prime_time(man, engine, poster)
         if sw:
             log(f"prime time: {sw} strong clip(s) moved to the evening slots")
@@ -422,6 +428,34 @@ def repair_held_but_live(man):
             c["tt_extra"] = "already live"
             n += 1
     return n
+
+
+def new_look_first(man, engine):
+    """NEW LOOK GOES FIRST (27 Dec 2026, the owner: "love it lets go live"). Clips
+    made with the white-box title and the new avatar (react["title"] is set) take
+    the earliest booked slots; the older clips keep the later ones, in order.
+    Only clips booked at least 20 minutes ahead move. KT_NEW_FIRST=0 turns it off."""
+    from datetime import timedelta
+    if os.environ.get("KT_NEW_FIRST", "1") != "1":
+        return 0
+    soon = (engine.now_local().replace(tzinfo=None) + timedelta(minutes=20)).strftime("%Y-%m-%dT%H:%M")
+    idx = [i for i, c in enumerate(man["clips"])
+           if (c.get("scheduled_at") or "")[:16] > soon and not c.get("posted_at")
+           and not c.get("done") and not c.get("posting") and not c.get("retry_only")]
+    if not idx:
+        return 0
+    idx.sort(key=lambda i: man["clips"][i]["scheduled_at"])
+    slots = [man["clips"][i]["scheduled_at"] for i in idx]
+    isnew = lambda i: isinstance(man["clips"][i].get("react"), dict) and bool(man["clips"][i]["react"].get("title"))  # noqa: E731
+    order = [i for i in idx if isnew(i)] + [i for i in idx if not isnew(i)]
+    moved = 0
+    for i, t in zip(order, slots):
+        if man["clips"][i]["scheduled_at"] != t:
+            man["clips"][i]["scheduled_at"] = t
+            moved += 1
+    if moved:
+        engine.save(man)
+    return moved
 
 
 def prime_time(man, engine, poster):

@@ -13988,9 +13988,10 @@
    "done": false,
    "status": {
     "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
     "youtube": "held - YouTube saves its spot for a stronger clip (no story, no full-screen cut)",
-    "tiktok": "held - Tiktok spaced 4h apart",
-    "instagram": "held - last Instagram spot saved for 7-10 pm New York"
+    "tiktok": "held - Tiktok spaced 4h apart"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-26T14:11",
@@ -14009,12 +14010,14 @@
    },
    "posting": false,
    "links": {
-    "facebook": "https://facebook.com/reel/1189190480165537/"
+    "facebook": "https://facebook.com/reel/1189190480165537/",
+    "instagram": "https://www.instagram.com/reel/DhdcSuMMSnN/"
    },
    "caption_at_post": "There is a shortcut to where you want to go.\n\nKevin Trudeau says many enlightened people are alive right now, sharing what they truly know through books, lectures, videos and workshops. They share what they know, not just what they know about.\n\nHis advice is to seek truth from the source, through someone who is not claiming to be the source but is helping you connect with it directly.\n\nFinding that kind of person and following their teaching, he says, is the fastest and easiest path to where you want to go.\n\nWho has shown you how to think for yourself?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "posted_at": "2026-12-26T14:19",
    "tiktok_file": "KT_TRUTH3--01_fastestpath_35s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "ig_posted_at": "2026-12-27T12:17"
   },
   {
    "file": "KT_WEALTH17/01_skiingfishing_54s.mp4",

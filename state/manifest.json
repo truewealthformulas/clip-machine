@@ -15058,10 +15058,11 @@
    "bytes": 34151278,
    "done": false,
    "status": {
-    "tiktok": "posted",
-    "youtube": "held - YouTube posts in the evening prime time",
     "facebook": "held - Facebook spaced 6h apart",
-    "instagram": "held - Instagram spaced 2.5h apart while under review"
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "held - YouTube posts in the evening prime time",
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-28T11:07",
@@ -15087,10 +15088,12 @@
    },
    "posting": false,
    "links": {
-    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7724387493864410375"
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7724387493864410375",
+    "instagram": "https://www.instagram.com/reel/DhgBEGzhZ4C/"
    },
    "caption_at_post": "Your reaction to problems is a habit. Habits can change.\n\nKevin Trudeau says that when a hard time hits, many people have a habit of reacting instead of responding. They act like a victim or hide from it.\n\nHis advice is to first be aware that this is your habit. You don't eliminate a habit. You replace it with a different one, on purpose and with deliberate intent.\n\nWhich habit would you most like to replace?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #habits #success #kevintrudeau",
-   "posted_at": "2026-12-28T11:11"
+   "posted_at": "2026-12-28T11:11",
+   "ig_posted_at": "2026-12-28T12:17"
   },
   {
    "file": "KT_SUCCESS78/01_changeinside_36s.mp4",

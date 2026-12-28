@@ -94,6 +94,113 @@ def read_dms(ig):
     return None
 
 
+def stat(state, key, n=1):
+    """Weekly counters for the 77-members goal (read by the weekly report)."""
+    wk = now_ny().strftime("%G-W%V")
+    st = state.setdefault("stats", {}).setdefault(wk, {})
+    st[key] = st.get(key, 0) + n
+
+
+def info_first(es):
+    if es:
+        return ("¡Gracias por preguntar por GIN! \U0001F451\n\n"
+                "La Global Information Network es el club privado de miembros de Kevin Trudeau: "
+                "entrenamientos, eventos en persona y una comunidad de miembros en 136 países.\n\n"
+                "Para darte la información correcta, 2 preguntas rápidas:\n"
+                "1) ¿A qué te dedicas?\n"
+                "2) ¿Qué área de tu vida quieres mejorar más ahora mismo?")
+    return ("Thanks for asking about GIN! \U0001F451\n\n"
+            "The Global Information Network is Kevin Trudeau's private members club: training, "
+            "live events and a community of members in 136 countries.\n\n"
+            "So I can point you to the right info, 2 quick questions:\n"
+            "1) What do you do for work?\n"
+            "2) What's the one area of your life you most want to improve right now?")
+
+
+def info_second(es):
+    link = os.environ.get("GIN_CALL_LINK", "").strip()
+    if es:
+        return ("¡Gracias por compartirlo! \U0001F64F\n\n"
+                "El siguiente paso es una llamada corta de 15 minutos con Jose, para explicarte cómo funciona "
+                "GIN y ver si es para ti. Sin compromiso.\n\n" +
+                (f"\U0001F449 Elige tu horario aquí: {link}" if link else
+                 "Jose te escribirá personalmente aquí en las próximas 24 horas para coordinarla."))
+    return ("Thank you for sharing that! \U0001F64F\n\n"
+            "The next step is a short 15-minute call with Jose. He'll explain how GIN works and "
+            "whether it's a fit for you. No pressure.\n\n" +
+            (f"\U0001F449 Pick a time here: {link}" if link else
+             "Jose will message you personally here within 24 hours to set it up."))
+
+
+def _theirs(dms, uid, after):
+    return [m for m in dms.get(uid, []) if m[0] == uid and m[2] and
+            dt.datetime.fromisoformat(m[2].replace("+0000", "+00:00")) > after]
+
+
+def gin_path(ig, dms, info, state, nowu):
+    """27 Dec 2026: the GIN path. A DM saying INFO (or a comment, handled in main) gets
+    2 questions; their answer gets the call step and is saved as a lead for Jose."""
+    win = dt.timedelta(hours=23)
+    for uid, msgs in dms.items():
+        mine = [m for m in msgs if m[0] == uid]
+        if not mine or uid in info:
+            continue
+        t = dt.datetime.fromisoformat(mine[0][2].replace("+0000", "+00:00")) if mine[0][2] else None
+        if t and nowu - t < win and re.search(r"\binfo\b", mine[0][1] or "", re.I):
+            es = bool(re.search(r"[áéíóúñ¿¡]|\b(hola|gracias|quiero)\b", mine[0][1], re.I))
+            r = send_dm(ig, {"id": uid}, info_first(es))
+            if r.get("message_id") or r.get("recipient_id"):
+                info[uid] = {"t": nowu.isoformat(), "stage": 1, "es": es}
+                stat(state, "info_asked")
+                AC.log(f"INFO dm sent (they wrote INFO) to {uid}")
+    for uid, pd in list(info.items()):
+        if pd.get("stage") != 1:
+            continue
+        asked = dt.datetime.fromisoformat(pd["t"])
+        ans = _theirs(dms, uid, asked)
+        if not ans:
+            if nowu - asked > dt.timedelta(days=7):
+                pd["stage"] = 0
+            continue
+        r = send_dm(ig, {"id": uid}, info_second(pd.get("es")))
+        # Their answers stay in Instagram only (this repo is public): Jose reads them in
+        # the Instagram inbox. Only a count is kept here.
+        pd.update(stage=2, at=nowu.isoformat(), link=bool(os.environ.get("GIN_CALL_LINK", "").strip()))
+        stat(state, "info_answered")
+        AC.log("GIN lead answered the 2 questions - see the Instagram inbox"
+               + ("" if (r.get("message_id") or r.get("recipient_id")) else " (call message refused)"))
+
+
+def gift_followups(ig, dms, follow, state, nowu):
+    """27 Dec 2026: one follow-up about 20 h after the audiobook link, still inside
+    Instagram's 24 h window from their last message. It also opens the GIN door (INFO)."""
+    for uid, f in list(follow.items()):
+        sent = dt.datetime.fromisoformat(f["t"])
+        if f.get("done") or nowu - sent < dt.timedelta(hours=20):
+            continue
+        msgs = [m for m in dms.get(uid, []) if m[0] == uid and m[2]]
+        last = max((dt.datetime.fromisoformat(m[2].replace("+0000", "+00:00")) for m in msgs), default=None)
+        if not last or nowu - last > dt.timedelta(hours=23):
+            follow.pop(uid)              # window closed: no message (Instagram rule)
+            continue
+        es = f.get("es")
+        txt = ("¡Hola! \U0001F44B ¿Pudiste empezar \"Your Wish Is Your Command\"? \U0001F3A7\n\n"
+               "¿Qué es lo que más te gustaría crear o manifestar este año?\n\n"
+               "(Y si algún día quieres saber cómo funciona GIN, el club de miembros de Kevin, responde INFO.)"
+               if es else
+               "Hi! \U0001F44B Did you get a chance to start \"Your Wish Is Your Command\"? \U0001F3A7\n\n"
+               "What's the one thing you'd most love to create or manifest this year?\n\n"
+               "(And if you ever want to know how GIN, Kevin's members club, works - just reply INFO.)")
+        r = send_dm(ig, {"id": uid}, txt)
+        f["done"] = nowu.isoformat()
+        if r.get("message_id") or r.get("recipient_id"):
+            stat(state, "followups")
+            AC.log(f"follow-up sent to {f.get('user') or uid}")
+    for uid in [u for u, f in follow.items() if f.get("done") and
+                nowu - dt.datetime.fromisoformat(f["done"]) > dt.timedelta(days=30)]:
+        follow.pop(uid)
+
+
 def main():
     h = now_ny().hour
     if (h >= 23 or h < 7) and "--force" not in sys.argv:
@@ -133,6 +240,11 @@ def main():
     # big Kevin fan page - they get the same free audiobook as AUDIO.
     for _k in ("WISH", "MONEY"):
         links[_k] = links["AUDIO"]
+    # 27 Dec 2026, owner: goal of 77 GIN members by Dec 2027. INFO starts the GIN path:
+    # 2 short questions, then the call link (GIN_CALL_LINK) or a personal message from Jose.
+    links["INFO"] = "info"
+    if "INFO" not in kws:
+        kws.append("INFO")
     kws = [k for k in kws if links.get(k) or os.environ.get("OFFER_URL")]
     if kws:
         hit = re.compile(r"\b(" + "|".join(re.escape(k) for k in kws) + r")\b", re.I)
@@ -141,6 +253,11 @@ def main():
         AC.log("dm mode: " + ("ask first, link after their reply" if dms is not None else "link in the first message"))
         pending = state.get("pending", {})
         nowu = dt.datetime.now(dt.timezone.utc)
+        info = state.get("info", {})
+        follow = state.get("follow", {})
+        if dms is not None and not DRY:
+            gin_path(ig, dms, info, state, nowu)
+            gift_followups(ig, dms, follow, state, nowu)
         for uid, pd in list(pending.items()):
             asked = dt.datetime.fromisoformat(pd["t"])
             if nowu - asked > dt.timedelta(hours=23):     # Instagram's 24h reply window
@@ -168,6 +285,9 @@ def main():
                 r = send_dm(ig, {"id": uid}, link)
                 AC.log(("link sent to @" if (r.get("message_id") or r.get("recipient_id")) else "link refused: ")
                        + (pd.get("user") or "") + ("" if r.get("message_id") else " " + str(r)[:160]))
+                if r.get("message_id") or r.get("recipient_id"):
+                    stat(state, "gift_sent")
+                    follow[uid] = {"t": nowu.isoformat(), "their": theirs[0][2], "es": es2, "user": pd.get("user")}
         for c in [t for t in todo if hit.search(t["text"]) and t["id"] not in dm_state]:
             k = hit.search(c["text"]).group(1).upper()
             url = links.get(k) or os.environ.get("OFFER_URL", "").strip()
@@ -179,6 +299,24 @@ def main():
             # two steps are used only when this login can read the replies (dms is not None);
             # otherwise the link goes in the first message.
             ask = dms is not None
+            if k == "INFO":
+                msg = info_first(es)
+                print(f"INFO DM to @{c['user']}")
+                dm_state.add(c["id"])
+                done.add(c["id"])
+                if DRY:
+                    continue
+                r = send_dm(ig, {"comment_id": c["id"]}, msg)
+                if r.get("recipient_id"):
+                    info[str(r["recipient_id"])] = {"t": nowu.isoformat(), "stage": 1, "es": es}
+                    pub = "¡Revisa tus mensajes! \U0001F4E9" if es else "Check your messages! \U0001F4E9"
+                    requests.post(f"{G}/{c['id']}/replies", timeout=60,
+                                  data={"message": pub, "access_token": os.environ["IG_ACCESS_TOKEN"]})
+                    stat(state, "info_asked")
+                    AC.log(f"INFO dm sent to @{c['user']}")
+                else:
+                    AC.log(f"INFO dm refused: {str(r)[:200]}")
+                continue
             if es:
                 intro = ("¡Bienvenido a The Success Club! \U0001F451\n\n"
                          "Aquí compartimos cada día las enseñanzas de Kevin Trudeau, autor de bestsellers y una de "
@@ -227,6 +365,8 @@ def main():
                 AC.log(f"dm refused: {str(r)[:200]}")
         state["dm"] = sorted(dm_state)[-3000:]
         state["pending"] = pending
+        state["info"] = info
+        state["follow"] = follow
         todo = [t for t in todo if t["id"] not in dm_state]
     todo = todo[:MAX_PER_RUN]
     AC.log(f"ig replies: {len(todo)} new comment(s)")

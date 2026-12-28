@@ -268,7 +268,9 @@ def main():
             gap_h = float(os.environ.get("IG_MIN_GAP_H", "4"))
             mins = ((now.replace(tzinfo=None) - datetime.strptime(last[:16], "%Y-%m-%dT%H:%M"))
                     .total_seconds() / 60) if last else 1e9
-            if len(ig) >= cap:
+            if not ig_window_ok(now):
+                held = "held - Instagram reels go out 7-10 am and 6:30-10:45 pm New York (best hours)"
+            elif len(ig) >= cap:
                 held = f"held - Instagram limited to {cap} a day while under review"
             elif ig_prime_hold(ig, now, cap):
                 held = "held - last Instagram spot saved for 7-10 pm New York"
@@ -512,6 +514,24 @@ def ig_prime_hold(ig, now, cap):
     return len(ig) == cap - 1 and hm < lo and not in_prime
 
 
+def ig_window_ok(now):
+    """28 Dec 2026, owner yes: every Instagram hit came at 7 am or 9-10:30 pm
+    (beaker 816, DNA beliefs 535, one trait 1,250); midday reels sit at ~110-130.
+    So reels only go out in IG_WINDOWS (New York); midday is for carousels."""
+    w = os.environ.get("IG_WINDOWS", "").strip()
+    if not w:
+        return True
+    hm = now.strftime("%H:%M")
+    for part in w.split(","):
+        try:
+            lo, hi = part.strip().split("-")
+        except ValueError:
+            continue
+        if lo <= hm <= hi:
+            return True
+    return False
+
+
 def ig_times_today(clips, today):
     """When Instagram got a reel today: new clips (posted_at) and backfills (ig_posted_at)."""
     out = []
@@ -535,6 +555,8 @@ def ig_backfill_pick(man):
     if (hr >= qf or hr < qt) if qf > qt else (qf <= hr < qt):
         return None
     now = engine.now_local()
+    if not ig_window_ok(now):
+        return None
     today = now.strftime("%Y-%m-%d")
     cap = int(os.environ.get("IG_PER_DAY", "3") or 0)
     gap_h = float(os.environ.get("IG_MIN_GAP_H", "4"))

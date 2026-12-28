@@ -7361,7 +7361,7 @@
    "status": {
     "facebook": "posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202611230710331E5DD5BC84036A8A7683'}}"
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-11-22T18:03",
@@ -7388,7 +7388,9 @@
     "facebook",
     "tiktok"
    ],
-   "tt_extra": "ready"
+   "tt_extra": "sent",
+   "tt_extra_at": "2026-12-28T07:05",
+   "tt_extra_slot": "fill 07:05"
   },
   {
    "file": "KT_LETTINGGO5/01_letgomyth_41s.mp4",
@@ -13408,7 +13410,13 @@
    "caption": "Why starting a business used to be out of reach for most people.\n\nKevin Trudeau looks back 20 or 30 years. The options were buying a franchise or starting from scratch, and in both cases people lacked the capital and the know-how. There was nowhere to learn it.\n\nKevin explains that today is different. Because of YouTube, there are countless videos teaching how to start and run a business.\n\nWhat would you learn first if the teacher cost nothing?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #business #success #kevintrudeau",
    "bytes": 36504890,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "tiktok": "held - TikTok gets no reaction video and this clip has no plain TikTok cut",
+    "youtube": "held - YouTube posts in the evening prime time"
+   },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-28T06:57",
    "cta_keyword": "GOALS",
@@ -13423,7 +13431,14 @@
     "hook": "Why starting a business used to be out of reach for most people.",
     "kevin_s": 32.4,
     "total_s": 37.0
-   }
+   },
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1204120265454366/",
+    "instagram": "https://www.instagram.com/reel/DhfdaQ9B9cQ/"
+   },
+   "caption_at_post": "Why starting a business used to be out of reach for most people.\n\nKevin Trudeau looks back 20 or 30 years. The options were buying a franchise or starting from scratch, and in both cases people lacked the capital and the know-how. There was nowhere to learn it.\n\nKevin explains that today is different. Because of YouTube, there are countless videos teaching how to start and run a business.\n\nWhat would you learn first if the teacher cost nothing?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #business #success #kevintrudeau",
+   "posted_at": "2026-12-28T07:05"
   },
   {
    "file": "KT_MONEY21/01_cutexpenses_35s.mp4",

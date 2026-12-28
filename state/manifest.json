@@ -14971,10 +14971,11 @@
    "bytes": 34027658,
    "done": false,
    "status": {
-    "tiktok": "posted",
-    "youtube": "held - YouTube posts in the evening prime time",
     "facebook": "held - Facebook limited to 2 a day",
-    "instagram": "held - last Instagram spot saved for 7-10 pm New York"
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "held - YouTube posts in the evening prime time",
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-27T17:03",
@@ -15000,10 +15001,12 @@
    },
    "posting": false,
    "links": {
-    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7724108878664781063"
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7724108878664781063",
+    "instagram": "https://www.instagram.com/reel/DheLyKbBSIn/"
    },
    "caption_at_post": "Why losing a business can open a bigger door.\n\nKevin Trudeau tells how he was running live memory seminars around the world. He and his partner disagreed and parted ways, and he agreed not to compete with him.\n\nPeople said his life fell apart. Kevin says no, it didn't. A chance meeting led to putting his memory courses on television, and that grew into huge sales.\n\nHave you ever lost something that later made room for something better?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #business #success #kevintrudeau",
-   "posted_at": "2026-12-27T17:10"
+   "posted_at": "2026-12-27T17:10",
+   "ig_posted_at": "2026-12-27T19:12"
   },
   {
    "file": "KT_SUCCESS77/02_replacehabit_39s.mp4",

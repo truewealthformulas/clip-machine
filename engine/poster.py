@@ -609,9 +609,32 @@ def _add_follow(platform, text):
     return text.rstrip() + "\n\n" + extra[1]
 
 
+def tt_clean(caption):
+    """28 Dec 2026, owner yes: TikTok likes fell to 0-4 a video when the captions
+    turned into long ad text. A TikTok caption is now short and personal: the
+    hook, one question that invites a comment, three topic tags. No offer and
+    no link in the caption - the offer lives in the bio."""
+    lines = [l.strip() for l in (caption or "").split("\n")]
+    promo = re.compile(r"comment |link in|bio|free|training|highlights|http|club|zoom|access|follow|"
+                       r"your wish is your command|audio|e-?book|\bdm\b|#ad\b|tap ", re.I)
+    body = [l for l in lines if l and not l.startswith("#") and not promo.search(l)]
+    tags = [t for l in lines if l.startswith("#") for t in l.split()
+            if t.lower() not in ("#ad", "#sponsored", "#affiliate")][:3]
+    if "#kevintrudeau" not in [t.lower() for t in tags]:
+        tags = ["#kevintrudeau"] + tags[:2]
+    if not body:
+        return " ".join(tags)
+    question = next((l for l in reversed(body[1:]) if l.endswith("?")), "")
+    if not question:
+        question = "Agree or disagree? Tell me below 👇"
+    return body[0] + "\n\n" + question + "\n\n" + " ".join(tags)
+
+
 def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     if platform == "instagram" and os.environ.get("IG_NO_PROMO", "1") == "1":
         return ig_clean(caption)
+    if platform == "tiktok" and os.environ.get("TT_SHORT", "1") == "1":
+        return tt_clean(caption)
     out = with_book(with_club(platform, _caption_core(platform, caption, brand, keyword, ask, variant), brand),
                     (caption or "")[:120])
     if platform in ("tiktok", "facebook") and cred_prefix(brand) in FALLBACK_BRANDS:

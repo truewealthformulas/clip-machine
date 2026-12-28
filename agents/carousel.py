@@ -863,7 +863,8 @@ def fb_post(urls, caption):
     return r["id"]
 
 
-SLOTS = [(9, 0), (13, 0), (19, 30)]   # New York
+SLOTS = [(13, 0)]   # New York. 28 Dec 2026, owner: "carousel 3 per week only, videos more"
+DAYS = (0, 2, 4)    # Monday, Wednesday, Friday - midday, the weakest time for reels
 
 
 def due(state):
@@ -874,6 +875,8 @@ def due(state):
     from zoneinfo import ZoneInfo
     ny = ZoneInfo("America/New_York")
     now = datetime.now(ny)
+    if now.weekday() not in DAYS:
+        return False
     passed = sum(1 for h, m in SLOTS if (now.hour, now.minute) >= (h, m))
     today, last = 0, None
     for p in state.get("posts", []):

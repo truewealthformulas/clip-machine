@@ -55,8 +55,10 @@ Follow the rulebook exactly. Above all:
   with And / But / So / Because / That / Which / It / This that depends on what came
   before), and the last line is the payoff (the punchline / the lesson). Never end
   on a setup, a list in progress, or a question that is answered later.
-- 30 to 58 seconds each, and 30-45 is best: our top reels were watched for 20-38
-  seconds on average, so a tight clip gets watched to the end. Prefer methods,
+- 20 to 45 seconds each, and 25-35 is best (28 Dec 2026: TikTok stops most videos
+  at ~150 views because people don't watch to the end; our top reels were watched
+  20-38 seconds). Start ON Kevin's strongest sentence, end right after the payoff,
+  and never cut the vital part of the lesson to make it shorter. Prefer methods,
   stories, step-by-step teaching, memorable lines.
 - WHAT OUR BEST REELS SHARE (15 Oct 2026 - 314/327 views vs ~1 for the rest):
   a PARADOX or a DIRECT QUESTION to the viewer as the caption's first line
@@ -120,7 +122,7 @@ Follow the rulebook exactly. Above all:
     Never invent the number or the fact - it must be what Kevin says in the clip.
   * the clip OPENS on Kevin saying the surprising line or the question it answers
     (first 3 seconds decide the watch), and ends right after the reveal.
-  * 30-45 seconds is the sweet spot; the winner was 32 s.
+  * 25-35 seconds is the sweet spot; the winner was 32 s.
 - hooks: max 6 words (plus an optional short "(Do This Instead)"), max 2 lines,
   Title Case. A bold statement may start with any word; a question starts with
   How/Why/What/When. No full stop. Never a riddle. EVERY hook carries one high-interest word:
@@ -270,7 +272,7 @@ def overlaps(c, used):
 # what came before is pulled back a line or two to where the idea starts, and
 # a last line that is only a setup (ends in ":" or "?") is carried one line on -
 # as long as the clip stays within MAX_CLIP seconds.
-MAX_CLIP = float(os.environ.get("CLIP_MAX_SECS", "58"))
+MAX_CLIP = float(os.environ.get("CLIP_MAX_SECS", "48"))   # 28 Dec 2026: shorter clips
 LEANS = re.compile(r"^\W*(and|but|so|because|that|which|it|this|these|those|they|he|she|then|or|also|"
                    r"now|well|okay|ok|yeah|yes|no|oh|right|plus|anyway)\b", re.I)
 LINE = re.compile(r"^\[(\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)\]\s*(.*)$")

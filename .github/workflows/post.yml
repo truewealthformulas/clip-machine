@@ -105,7 +105,8 @@ jobs:
           TT_MIN_GAP_H: "4"
           # Instagram on every slot again (was 3 a day, 4 h apart, while under review).
           IG_PER_DAY: "5"        # 26 Dec: owner - 5 a day like the big Kevin fan page
-          IG_MIN_GAP_H: "2.5"
+          IG_MIN_GAP_H: "1.5"
+          IG_WINDOWS: "06:45-09:59,18:30-22:45"   # 28 Dec: reels at the best hours only
           IG_REELS_PAUSE_UNTIL: "2026-11-24"
           AR_SLOTS: ${{ secrets.AR_SLOTS }}
           KT_PLATFORMS: ${{ secrets.KT_PLATFORMS }}
@@ -156,7 +157,8 @@ jobs:
           TT_MIN_GAP_H: "4"
           # Instagram on every slot again (was 3 a day, 4 h apart, while under review).
           IG_PER_DAY: "5"        # 26 Dec: owner - 5 a day like the big Kevin fan page
-          IG_MIN_GAP_H: "2.5"
+          IG_MIN_GAP_H: "1.5"
+          IG_WINDOWS: "06:45-09:59,18:30-22:45"   # 28 Dec: reels at the best hours only
           IG_REELS_PAUSE_UNTIL: "2026-11-24"
           AR_SLOTS: ${{ secrets.AR_SLOTS }}
           KT_PLATFORMS: ${{ secrets.KT_PLATFORMS }}

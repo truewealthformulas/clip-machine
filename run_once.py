@@ -518,9 +518,11 @@ def ig_times_today(clips, today):
     for c in clips:
         if (c.get("status") or {}).get("instagram") != "posted":
             continue
-        for t in (c.get("posted_at") or "", c.get("ig_posted_at") or ""):
-            if t.startswith(today):
-                out.append(t)
+        # 28 Dec 2026: one reel per clip. A clip with ig_posted_at was counted twice
+        # (posted_at too), so Instagram stopped at 4 reels on 27 Dec instead of 5.
+        t = c.get("ig_posted_at") or c.get("posted_at") or ""
+        if t.startswith(today):
+            out.append(t)
     return out
 
 

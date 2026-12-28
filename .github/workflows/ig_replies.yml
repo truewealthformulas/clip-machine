@@ -26,8 +26,9 @@ jobs:
       FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       OFFER_URL: ${{ secrets.OFFER_URL }}   # 9 Dec: "Comment BOOK" -> link by DM
-      IG_DM_KW: "AUDIO,BOOK,WISH,MONEY"   # 26 Dec: captions open with WISH / MONEY too
+      IG_DM_KW: "AUDIO,BOOK,WISH,MONEY,INFO"   # 27 Dec: INFO starts the GIN path
       AUDIO_URL: "https://freeyourwish.kevintrudeau.com/?ref=ftad8p"   # free audiobook (affiliate link)
+      GIN_CALL_LINK: ""   # 27 Dec: Jose's booking link for the 15-min GIN call (empty = "Jose will message you")
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }

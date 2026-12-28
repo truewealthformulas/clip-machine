@@ -14736,10 +14736,11 @@
    "bytes": 30808954,
    "done": false,
    "status": {
-    "tiktok": "posted",
-    "youtube": "held - YouTube posts in the evening prime time",
     "facebook": "held - Facebook limited to 2 a day",
-    "instagram": "held - Instagram reels go out 7-10 am and 6:30-10:45 pm New York (best hours)"
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "held - YouTube posts in the evening prime time",
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-28T16:08",
@@ -14765,10 +14766,12 @@
    },
    "posting": false,
    "links": {
-    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7724467136789335348"
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7724467136789335348",
+    "instagram": "https://www.instagram.com/reel/Dhgsy__sK6W/"
    },
    "caption_at_post": "Telling people your goal might be the worst thing you can do.\n\nKevin Trudeau says that when you share what you want, people may smile and say it's great. But there's a good chance they will ask what makes you think you can do that.\n\nThat can plant seeds of doubt. He says even friends, family and coworkers can carry a quiet counter intention, because your success can make them feel smaller.\n\nSo Kevin's advice is to keep your goal to yourself.\n\nWho in your life have you told too much?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
-   "posted_at": "2026-12-28T16:20"
+   "posted_at": "2026-12-28T16:20",
+   "ig_posted_at": "2026-12-28T18:39"
   },
   {
    "file": "KT_MONEY32/01_dnabeliefs_45s.mp4",

@@ -121,12 +121,12 @@ def info_second(es):
     link = os.environ.get("GIN_CALL_LINK", "").strip()
     if es:
         return ("¡Gracias por compartirlo! \U0001F64F\n\n"
-                "El siguiente paso es una llamada corta de 15 minutos con Jose, para explicarte cómo funciona "
+                "El siguiente paso es una llamada de 30 minutos con Jose, para explicarte cómo funciona "
                 "GIN y ver si es para ti. Sin compromiso.\n\n" +
                 (f"\U0001F449 Elige tu horario aquí: {link}" if link else
                  "Jose te escribirá personalmente aquí en las próximas 24 horas para coordinarla."))
     return ("Thank you for sharing that! \U0001F64F\n\n"
-            "The next step is a short 15-minute call with Jose. He'll explain how GIN works and "
+            "The next step is a 30-minute call with Jose. He'll explain how GIN works and "
             "whether it's a fit for you. No pressure.\n\n" +
             (f"\U0001F449 Pick a time here: {link}" if link else
              "Jose will message you personally here within 24 hours to set it up."))

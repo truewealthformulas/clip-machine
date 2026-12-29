@@ -14550,10 +14550,11 @@
    "bytes": 36368589,
    "done": false,
    "status": {
-    "tiktok": "held - TikTok gets no reaction video and this clip has no plain TikTok cut",
-    "youtube": "held - YouTube posts in the evening prime time",
     "facebook": "held - Facebook limited to 2 a day",
-    "instagram": "held - Instagram reels go out 7-10 am and 6:30-10:45 pm New York (best hours)"
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "held - YouTube posts in the evening prime time",
+    "tiktok": "held - TikTok gets no reaction video and this clip has no plain TikTok cut"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-28T15:20",
@@ -14571,8 +14572,12 @@
     "total_s": 37.9
    },
    "posting": false,
-   "links": {},
-   "posted_at": "2026-12-28T15:23"
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhiC9_luJaZ/"
+   },
+   "posted_at": "2026-12-28T15:23",
+   "caption_at_post": "Why do so many people study money and still stall?\n\nKevin Trudeau says people pour their time into courses and seminars that teach techniques and strategies. He says many of those programs are excellent, yet people stay stuck because they focus too much on the how.\n\nHis point: you do not need to know how before you start. Get clear on what you want first.\n\nWhat is one thing you have studied but never acted on?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #business #wealth",
+   "ig_posted_at": "2026-12-29T07:12"
   },
   {
    "file": "KT_WEALTH64/01_welderrichtown_62s.mp4",

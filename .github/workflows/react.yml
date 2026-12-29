@@ -20,6 +20,9 @@ on:
       files:
         description: "Optional: clip files, comma separated"
         default: ""
+      layout:
+        description: "full (old avatar layout) or pip (Kevin from second 0, small avatar)"
+        default: "full"
 
 concurrency:
   group: react   # own group: a new post run cancels whatever sits in "post"
@@ -37,6 +40,7 @@ jobs:
       MODE: ${{ github.event.inputs.mode || 'apply' }}
       COUNT: ${{ github.event.inputs.count || '6' }}
       FILES: ${{ github.event.inputs.files }}
+      REACT_LAYOUT: ${{ github.event.inputs.layout || 'full' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

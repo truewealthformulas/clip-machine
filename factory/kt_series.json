@@ -8735,5 +8735,23 @@
     "cta_kind": "question"
    }
   ]
+ },
+ "smart_v7jmu7m": {
+  "source": "v7jmu7m.mp4",
+  "brand": "KT_SMART",
+  "note": "",
+  "clips": [
+   {
+    "slug": "waltdisney",
+    "in": 659.9,
+    "out": 714.67,
+    "hook": [
+     "Why Success Needs",
+     "No Blueprint"
+    ],
+    "caption": "Walt Disney had no blueprint when he bought the land.\n\nKevin Trudeau asks: did Disney know how he would raise the money? No. How he would build it? No. How it would be profitable? No.\n\nHe had a vague dream and enough information for the next logical step. That was enough to begin.\n\nWhat would you start if you only needed the next step?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #goals #kevintrudeau",
+    "cta_kind": "offer"
+   }
+  ]
  }
 }

@@ -12769,7 +12769,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-29T10:45",
+   "scheduled_at": "2026-12-29T09:21",
    "cta_keyword": "GOALS",
    "cta_variant": 47,
    "cover": "KT_MEMORY7--01_shortlong_45s__cover20.jpg",
@@ -13056,7 +13056,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-29T12:05",
+   "scheduled_at": "2026-12-29T10:35",
    "cta_keyword": "GOALS",
    "cta_variant": 62,
    "cover": "KT_MINDSET18--02_happybeforemoney_44s__cover20.jpg",
@@ -13115,7 +13115,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-29T12:53",
+   "scheduled_at": "2026-12-29T10:45",
    "cta_keyword": "GOALS",
    "cta_variant": 67,
    "cover": "KT_MINDSET20--01_dreambigsteps_50s__cover20.jpg",
@@ -13923,7 +13923,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-29T14:40",
+   "scheduled_at": "2026-12-29T12:04",
    "cta_keyword": "GOALS",
    "cta_variant": 42,
    "style": "T5",
@@ -14417,7 +14417,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-29T09:06",
+   "scheduled_at": "2026-12-29T08:56",
    "cta_keyword": "GOALS",
    "cta_variant": 54,
    "style": "T5",
@@ -14529,7 +14529,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-29T14:51",
+   "scheduled_at": "2026-12-29T12:05",
    "cta_keyword": "GOALS",
    "cta_variant": 33,
    "style": "T5",
@@ -14825,7 +14825,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-29T17:07",
+   "scheduled_at": "2026-12-29T12:12",
    "cta_keyword": "GOALS",
    "cta_variant": 5,
    "t5_best": 2.3,
@@ -14854,7 +14854,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-29T18:01",
+   "scheduled_at": "2026-12-29T12:53",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 19.4,
@@ -14882,10 +14882,11 @@
    "bytes": 30478191,
    "done": false,
    "status": {
-    "youtube": "posted",
     "facebook": "held - Facebook limited to 2 a day",
-    "tiktok": "held - Tiktok limited to 3 a day",
-    "instagram": "held - last Instagram spot saved for 7-10 pm New York"
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "held - Tiktok limited to 3 a day"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-28T18:46",
@@ -14911,10 +14912,12 @@
    },
    "posting": false,
    "links": {
-    "youtube": "https://youtube.com/shorts/feYPNQWDOs0"
+    "youtube": "https://youtube.com/shorts/feYPNQWDOs0",
+    "instagram": "https://www.instagram.com/reel/Dhg4C4wNfzs/"
    },
    "caption_at_post": "From tongue-tied and shy to a master communicator.\n\nKevin Trudeau says he once stuttered, feared rejection and criticism, and had a poor self-image. Today people call him a master communicator.\n\nHe says the first thing he was taught was not which words to use. It was the intention behind the communication. Real communication is not telling people something. It is listening openly.\n\nWhat would change if you listened more than you talked?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #confidence #kevintrudeau",
-   "posted_at": "2026-12-28T18:49"
+   "posted_at": "2026-12-28T18:49",
+   "ig_posted_at": "2026-12-28T20:17"
   },
   {
    "file": "KT_MANIFESTING39/01_knowthyself_48s.mp4",
@@ -15146,7 +15149,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-29T18:11",
+   "scheduled_at": "2026-12-29T13:16",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 4.4,
@@ -15424,7 +15427,7 @@
    "style": "T5",
    "cover": "KT_RELATIONSHIPS15--01_daughterlove_43s__cover20.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-12-29T10:35",
+   "scheduled_at": "2026-12-29T09:06",
    "cta_keyword": "GOALS",
    "cta_variant": 1,
    "cine_cover": 20,
@@ -15439,7 +15442,10 @@
    "bytes": 13396978,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-29T17:07",
+   "cta_keyword": "GOALS",
+   "cta_variant": 4
   },
   {
    "file": "KT_INFLUENCE2/01_economybad_63s.mp4",
@@ -15447,7 +15453,10 @@
    "bytes": 23507746,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-29T07:37",
+   "cta_keyword": "GOALS",
+   "cta_variant": 6
   },
   {
    "file": "KT_INFLUENCE2/02_ratsinhead_50s.mp4",
@@ -15455,7 +15464,10 @@
    "bytes": 19360486,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-28T21:56",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_MANIFESTING45/01_exactlywant_32s.mp4",
@@ -15463,7 +15475,10 @@
    "bytes": 9816273,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-29T14:40",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   },
   {
    "file": "KT_MANIFESTING45/02_givemoretoget_37s.mp4",
@@ -15471,7 +15486,10 @@
    "bytes": 12472633,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-30T07:18",
+   "cta_keyword": "GOALS",
+   "cta_variant": 7
   },
   {
    "file": "KT_MINDSET64/01_roseglasses_51s.mp4",
@@ -15479,7 +15497,10 @@
    "bytes": 14000454,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-29T18:01",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   },
   {
    "file": "KT_PURPOSE/01_dutyandbliss_45s.mp4",
@@ -15487,7 +15508,10 @@
    "bytes": 14077084,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-29T18:11",
+   "cta_keyword": "GOALS",
+   "cta_variant": 3
   },
   {
    "file": "KT_WEALTH67/01_fivefriends_52s.mp4",
@@ -15495,7 +15519,10 @@
    "bytes": 16680129,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-29T14:51",
+   "cta_keyword": "GOALS",
+   "cta_variant": 5
   }
  ],
  "replan_v": 3

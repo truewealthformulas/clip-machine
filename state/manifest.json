@@ -15234,7 +15234,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-29T14:44",
+   "scheduled_at": "2026-12-29T14:48",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 4.4,
@@ -15645,7 +15645,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-29T14:40",
+   "scheduled_at": "2026-12-29T14:48",
    "cta_keyword": "GOALS",
    "cta_variant": 1,
    "t5_best": 9.2,
@@ -15769,7 +15769,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-29T14:44",
+   "scheduled_at": "2026-12-29T14:48",
    "cta_keyword": "GOALS",
    "cta_variant": 5,
    "t5_best": 45.7,
@@ -15799,7 +15799,10 @@
    "bytes": 18578524,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2026-12-29T15:55",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   }
  ],
  "replan_v": 3

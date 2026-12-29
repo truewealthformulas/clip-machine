@@ -21,7 +21,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.append(HERE); sys.path.append(os.path.join(ROOT, "agents"))
-V = 2      # 2: Claude looks at the frames and picks; Kevin on stage when none is good
+V = 3      # 3: the saved frame IS the checked frame. 2: Claude picks; Kevin on stage when none is good
 W, H = 1080, 1920
 ROWS = 1110                       # spoken captions start under this row
 GOLD, CHAR = (212, 175, 92), (14, 14, 16)
@@ -95,7 +95,8 @@ def best_frame(path, kevin):
         size = h / 440.0                                             # wanted face height in the frame
         s = (4.2 * op + 1.1 * sharp - 1.3 * yaw - 2.0 * abs(pitch - .56)
              - 2.2 * max(0, size - 1.15) - .6 * max(0, .75 - size))
-        cands.append((s, t, (x, y, w, h), f, small))
+        cands.append((s, t, (x, y, w, h), f, small,
+                      cv2.imencode(".jpg", a, [cv2.IMWRITE_JPEG_QUALITY, 96])[1]))
     cands.sort(key=lambda c: -c[0])
     top = []
     for c in cands[:60]:                     # different moments, all of them Kevin
@@ -108,13 +109,10 @@ def best_frame(path, kevin):
     k = judge(top)
     if k is None:
         return None
-    s, t, box, f, small = top[k]
-    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", path, "-frames:v", "1",
-                          "-vf", f"scale={W}:{H}:flags=lanczos", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
-                         capture_output=True).stdout
-    if len(raw) != W * H * 3:
-        return None
-    return s, t, np.frombuffer(raw, np.uint8).reshape(H, W, 3), box
+    # The very frame that was checked. Seeking to its time again gave a frame up to
+    # 0.2 s away - a blink or a blur (29 Dec 2026).
+    s, t, box, _, _, enc = top[k]
+    return s, t, cv2.imdecode(enc, cv2.IMREAD_COLOR)[:, :, ::-1].copy(), box
 
 
 def judge(top):
@@ -126,7 +124,7 @@ def judge(top):
     import common as AC
     sheet = Image.new("RGB", (3 * 330, -(-len(top) // 3) * 370), (0, 0, 0))
     d = ImageDraw.Draw(sheet)
-    for i, (_, _, _, _, small) in enumerate(top):
+    for i, (_, _, _, _, small, _) in enumerate(top):
         im = Image.fromarray(small[:600, :, ::-1].copy()).resize((324, 360), Image.LANCZOS)
         x, y = i % 3 * 330, i // 3 * 370
         sheet.paste(im, (x, y))

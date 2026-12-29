@@ -269,7 +269,7 @@ def main():
             mins = ((now.replace(tzinfo=None) - datetime.strptime(last[:16], "%Y-%m-%dT%H:%M"))
                     .total_seconds() / 60) if last else 1e9
             if not ig_window_ok(now):
-                held = "held - Instagram reels go out 7-10 am and 6:30-10:45 pm New York (best hours)"
+                held = "held - Instagram reels go out 7 am - 1 pm New York (best hours)"
             elif len(ig) >= cap:
                 held = f"held - Instagram limited to {cap} a day while under review"
             elif ig_prime_hold(ig, now, cap):
@@ -515,9 +515,9 @@ def ig_prime_hold(ig, now, cap):
 
 
 def ig_window_ok(now):
-    """28 Dec 2026, owner yes: every Instagram hit came at 7 am or 9-10:30 pm
-    (beaker 816, DNA beliefs 535, one trait 1,250); midday reels sit at ~110-130.
-    So reels only go out in IG_WINDOWS (New York); midday is for carousels."""
+    """28 Dec 2026, owner yes: by real Instagram post time (ig_posted_at), every hit
+    went out 7-11:30 am New York (one trait 1,250 at 7:14, beaker 818 at 11:27,
+    DNA beliefs 535 at 11:24); 6-11 pm reels got 75-176. Reels only in IG_WINDOWS."""
     w = os.environ.get("IG_WINDOWS", "").strip()
     if not w:
         return True

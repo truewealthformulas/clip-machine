@@ -288,6 +288,47 @@ def make(clip, file, caption, out, slot, last_reactor=None, titles=None):
     return {"intro": n, "reactor": rx, "hook": hook, "title": title, "kevin_s": round(kd, 1), "total_s": round(dur(out), 1)}
 
 
+# 29 Dec 2026, owner yes (weekly report): people left the avatar reels after ~5 s
+# (72% skipped early) but stayed ~13 s on plain clips, because Kevin only started
+# ~3 s in. LAYOUT "pip": the plain clip exactly as cut (Kevin talks from second 0,
+# its own hook title), and the avatar as a small round reaction bottom-left.
+LAYOUT = os.environ.get("REACT_LAYOUT", "full")
+PIP_D, PIP_X, PIP_Y = 300, 44, 1300
+
+
+def pip_mask(path, ring=False):
+    big = PIP_D * 4
+    im = Image.new("L" if not ring else "RGBA", (big, big), 0)
+    d = ImageDraw.Draw(im)
+    if ring:
+        d.ellipse([0, 0, big - 1, big - 1], outline=(255, 255, 255, 255), width=28)
+    else:
+        d.ellipse([0, 0, big - 1, big - 1], fill=255)
+    im.resize((PIP_D, PIP_D), Image.LANCZOS).save(path)
+
+
+def make_pip(clip, file, caption, out, slot, last_reactor=None, titles=None):
+    hook = (caption or "").strip().split("\n")[0].strip() or "Kevin Trudeau"
+    rx = pick_reactor(file, caption, 1, last_reactor)
+    rfile = f"reactor_{rx}.mp4" if os.path.exists(f"reactor_{rx}.mp4") else "reactor.mp4"
+    kd = dur(clip); rd = dur(rfile); r0 = (slot * 7.3) % max(1.0, rd - 1)
+    pip_mask("_pm.png"); pip_mask("_pr.png", ring=True); end_card("_end.png")
+    sh("ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-ss", f"{r0:.2f}", "-i", rfile,
+       "-t", f"{kd + 0.5:.2f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "_r.mp4")
+    c = PIP_D + 40   # the face sits a little above the middle of the avatar frame
+    fc = (f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[k];"
+          f"[1:v]fps={FPS},scale=560:560,crop=430:430:75:15,scale={PIP_D}:{PIP_D},"
+          f"eq=saturation=0.9,format=rgba[rc];[2:v]format=gray,scale={PIP_D}:{PIP_D}[mk];"
+          f"[rc][mk]alphamerge[rp];"
+          f"[k][rp]overlay={PIP_X}:{PIP_Y}:shortest=1[a];[a][3:v]overlay={PIP_X}:{PIP_Y}[b];"
+          f"[b][4:v]overlay=0:0:enable='gte(t,{kd - 3.6:.2f})',format=yuv420p[v];"
+          "[0:a]loudnorm=I=-14:TP=-1.5[au]")
+    sh("ffmpeg", "-v", "error", "-y", "-i", clip, "-i", "_r.mp4", "-loop", "1", "-i", "_pm.png",
+       "-loop", "1", "-i", "_pr.png", "-loop", "1", "-i", "_end.png", "-filter_complex", fc,
+       "-map", "[v]", "-map", "[au]", "-t", f"{kd:.3f}", *ENC, "-movflags", "+faststart", out)
+    return {"layout": "pip", "reactor": rx, "hook": hook, "kevin_s": round(kd, 1), "total_s": round(dur(out), 1)}
+
+
 if __name__ == "__main__":
     outdir = sys.argv[1]; os.makedirs(outdir, exist_ok=True)
     man = json.load(open(os.environ.get("MANIFEST", "state/manifest.json")))["clips"]
@@ -297,9 +338,14 @@ if __name__ == "__main__":
     titles = json.load(open("titles.json")) if os.path.exists("titles.json") else {}
     for i, f in enumerate(sys.argv[2:]):
         c = by[f]; asset = f.replace("/", "--")
-        sh("gh", "release", "download", "media", "-R", os.environ["GITHUB_REPOSITORY"], "-p", asset, "--clobber")
+        src = asset
+        if LAYOUT == "pip" and c.get("react_v"):
+            # the media copy is already the old avatar version: start from the plain cut
+            src = c.get("tiktok_file") or asset.replace(".mp4", "__tt.mp4")
+        sh("gh", "release", "download", "media", "-R", os.environ["GITHUB_REPOSITORY"], "-p", src, "--clobber")
         out = os.path.join(outdir, asset)
-        report[f] = make(asset, f, c.get("caption"), out, i, last, titles)
+        maker = make_pip if LAYOUT == "pip" else make
+        report[f] = maker(src, f, c.get("caption"), out, i, last, titles)
         last = report[f].get("reactor")
         print(f, report[f], flush=True)
     json.dump(report, open(os.path.join(outdir, "report.json"), "w"), indent=1)

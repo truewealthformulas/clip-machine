@@ -29,6 +29,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import common as AC  # noqa: E402
+import premium_slides  # noqa: E402  29 Dec 2026: live colour photos, charcoal and gold
 
 A = os.path.join(ROOT, "factory", "assets")
 STATE = os.path.join(ROOT, "state", "carousels.json")
@@ -271,7 +272,8 @@ def write_photo(rng):
 def pick_photos(state, n, rng, kind="gin"):
     # 26 Dec 2026: book_*.jpg = people holding / shots of "Your Wish Is Your Command"
     # (offer carousels); every other photo is an event photo (value carousels).
-    allf = sorted(f for f in os.listdir(GIN) if f.endswith(".jpg"))
+    allf = sorted(f for f in os.listdir(GIN) if f.endswith(".jpg")
+                  and f not in ("book_01.jpg", "book_02.jpg"))   # collages crop badly full-width
     fs = [f for f in allf if f.startswith("book_") == (kind == "book")] or allf
     used = state.get("gin_used", [])
     fresh = [f for f in fs if f not in used] or fs
@@ -917,14 +919,14 @@ def main():
         c = write_offer(state)
         clip = {"file": "offer:" + str(c["v"]) + time.strftime(":%Y%m%d%H")}
         slug = "offer-" + str(c["v"]) + time.strftime("-%m%d%H")
-        pics = pick_photos(state, len(c["slides"]) + 2, rng, "book") if os.path.isdir(GIN) else None
-        paths = render_offer(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600, pics)
+        pics = premium_slides.live_photos(len(c["slides"]) + 2, len(state.get("posts", [])))
+        paths = premium_slides.render_offer(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600, pics)
     elif value and src:
         c = write(src)
         clip = {"file": src["file"]}
         slug = "value-" + re.sub(r"[^a-z0-9]+", "-", c["title"].lower()).strip("-")[:34] + time.strftime("-%m%d%H")
-        pics = pick_photos(state, 1, rng) if os.path.isdir(GIN) else None
-        paths = render_value(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600, pics)
+        pics = premium_slides.live_photos(len(c["points"][:5]) + 3, len(state.get("posts", [])))
+        paths = premium_slides.render_value(c, f"/tmp/carousel/{slug}", int(time.time()) // 3600, pics)
     elif photo:
         c = write_photo(rng)
         clip = {"file": "photo:" + c["source"] + time.strftime(":%Y%m%d%H")}

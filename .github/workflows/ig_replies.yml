@@ -28,6 +28,8 @@ jobs:
       OFFER_URL: ${{ secrets.OFFER_URL }}   # 9 Dec: "Comment BOOK" -> link by DM
       IG_DM_KW: "AUDIO,BOOK,WISH,MONEY,INFO"   # 27 Dec: INFO starts the GIN path
       AUDIO_URL: "https://freeyourwish.kevintrudeau.com/?ref=ftad8p"   # free audiobook (affiliate link)
+      BOOK_URL: "https://getyourwishbook.com/order?ref=ftad8p"   # 29 Dec: DM word BOOK (hardcover, $39.95)
+      MENTORSHIP_URL: "https://signup.kevintrudeaufanclub.com/?ref=ftad8p"   # 29 Dec: DM word MENTORSHIP ($25/month)
       GIN_CALL_LINK: "https://calendly.com/truewealthformulas/30min"   # 29 Dec: Jose's booking link for the 30-min GIN call
     steps:
       - uses: actions/checkout@v4

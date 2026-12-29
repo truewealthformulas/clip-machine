@@ -1,0 +1,59 @@
+# The premium colour and gold cover on every new reel (owner yes, 29 Dec 2026).
+# Runs after each new clip is cut, and every 6 hours as a safety net.
+name: premium-covers
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "preview (look only, nothing changes) or apply"
+        default: "preview"
+      count:
+        description: "How many queued clips"
+        default: "6"
+  workflow_run:
+    workflows: [cinematic, react]
+    types: [completed]
+  schedule:
+    - cron: "20 2,8,14,20 * * *"
+concurrency:
+  group: premium-covers
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      MODE: ${{ inputs.mode || 'apply' }}
+      COUNT: ${{ inputs.count || '30' }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with: { path: ~/wcache, key: premium-covers-faces-v1 }
+      - run: pip install -q pillow numpy opencv-python-headless anthropic
+      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: python -P factory/premium_covers.py "$MODE" "$COUNT"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: covers, path: /tmp/prem, if-no-files-found: ignore, retention-days: 7 }
+      - name: Save
+        if: ${{ env.MODE == 'apply' }}
+        run: |
+          git config user.name "clip-agents"
+          git config user.email "clip-agents@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python -P factory/premium_covers.py save
+            git add state/manifest.json
+            git diff --staged --quiet && exit 0
+            git commit -q -m "covers: premium look $(date -u +%FT%TZ)"
+            git push -q && exit 0
+            sleep 5
+          done
+          exit 1

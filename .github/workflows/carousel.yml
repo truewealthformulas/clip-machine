@@ -44,7 +44,7 @@ jobs:
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
-      - run: pip install -q pillow requests anthropic
+      - run: pip install -q pillow numpy requests anthropic
       - name: Make and post one carousel
         run: python agents/carousel.py ${{ inputs.dry && '--dry' || '' }} ${{ inputs.photo && '--photo' || '' }} ${{ inputs.offer && '--offer' || '' }} ${{ github.event_name == 'schedule' && '--due' || '' }}
       - name: Upload the slides (to look at)

@@ -262,7 +262,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           FACTORY_KEY: ${{ secrets.FACTORY_KEY }}
         run: |
-          pip install -q pillow anthropic
+          pip install -q pillow numpy anthropic
           python agents/carousel.py --due
 
       - name: Remember what was posted

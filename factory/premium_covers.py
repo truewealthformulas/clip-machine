@@ -1,0 +1,269 @@
+#!/usr/bin/env python3
+"""PREMIUM COVERS, live step (owner yes, 29 Dec 2026): one look for every reel.
+Kevin in live colours, charcoal fade, small spaced KEVIN TRUDEAU, thin gold rule,
+heavy white title (2 lines) and a gold italic line. Look first saved in grid_cover.py.
+
+  python -P factory/premium_covers.py preview <n>   make covers in /tmp/prem, change nothing
+  python -P factory/premium_covers.py apply <n>     upload the covers
+  python -P factory/premium_covers.py save          point the queued clips at them
+
+- Frame: from the clean full-screen cut (<asset>__tt.mp4), rows above the spoken
+  captions, eyes open, facing camera, face not too big; the face must be KEVIN
+  (SFace, same threshold as kevin_face.py). No good frame -> the old cover stays.
+- Words: written by Claude from the clip's caption only; checked by rules; if they
+  fail twice the old cover stays. No health, money or income promises.
+- New asset name (__coverP<V>.jpg) because re-uploading over a name can serve the old file.
+"""
+import json, os, re, subprocess, sys, tempfile
+import numpy as np
+from PIL import Image, ImageDraw, ImageEnhance, ImageFont
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.append(HERE); sys.path.append(os.path.join(ROOT, "agents"))
+V = 1
+W, H = 1080, 1920
+ROWS = 1110                       # spoken captions start under this row
+GOLD, CHAR = (212, 175, 92), (14, 14, 16)
+MAN = os.path.join(ROOT, "state", "manifest.json")
+REPO = os.environ.get("GITHUB_REPOSITORY", "truewealthformulas/clip-machine")
+OUT = "/tmp/prem"
+BAD = re.compile(r"\$|\d+ ?%|guarantee|cure|heal|disease|cancer|income|get rich|earn|"
+                 r"make money|millionaire in|free|click|link", re.I)
+
+
+def font(name, size, wght=None):
+    f = ImageFont.truetype(os.path.join(HERE, "assets", name), size)
+    if wght:
+        f.set_variation_by_axes([wght])
+    return f
+
+
+# ---------------------------------------------------------------- the frame
+def frames(path, start=3.6, step=0.4, end=60):
+    """(t, BGR 1080x1920) - one ffmpeg pass."""
+    p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", str(start), "-i", path, "-t", str(end - start),
+                          "-vf", f"fps={1/step},scale={W}:{H}", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"],
+                         stdout=subprocess.PIPE)
+    n, i = W * H * 3, 0
+    while True:
+        raw = p.stdout.read(n)
+        if len(raw) < n:
+            break
+        yield start + i * step, np.frombuffer(raw, np.uint8).reshape(H, W, 3)
+        i += 1
+    p.wait()
+
+
+def eye_open(cv2, gray, x, y, r):
+    """How much dark/bright structure sits vertically around the eye point:
+    an open eye has iris + white, a closed lid is flat skin with one line."""
+    p = gray[max(0, int(y - r * .55)):int(y + r * .55), max(0, int(x - r)):int(x + r)]
+    if p.size < 50:
+        return 0.0
+    p = cv2.resize(p, (48, 26)).astype(np.float32)
+    p = (p - p.mean()) / (p.std() + 12)
+    mid = p[7:19, 10:38]
+    dark = (mid < -0.9).astype(np.float32)
+    # iris: a dark blob several rows tall in the same columns
+    return float(np.sort(dark.sum(0))[-8:].mean() / 12)
+
+
+def best_frame(path, kevin):
+    """kevin(img540, face) -> similarity. Returns (score, t, BGR, face box) or None."""
+    import cv2
+    det = cv2.FaceDetectorYN.create(os.path.join(HERE, "assets", "yunet.onnx"), "", (540, 960), 0.8)
+    cands = []
+    for t, a in frames(path):
+        small = cv2.resize(a, (540, 960), interpolation=cv2.INTER_AREA)
+        _, fs = det.detect(small)
+        if fs is None:
+            continue
+        f = max(fs, key=lambda r: r[2] * r[3])
+        x, y, w, h = [float(v) * 2 for v in f[:4]]
+        if y < 20 or y + h > ROWS + 40 or w < 170 or x < 0 or x + w > W:
+            continue
+        re_, le, nose, mr, ml = [(float(f[4 + 2 * k]) * 2, float(f[5 + 2 * k]) * 2) for k in range(5)]
+        ed = abs(le[0] - re_[0]) or 1
+        yaw = abs((nose[0] - re_[0]) - (le[0] - nose[0])) / ed       # 0 = facing us
+        mid_e, mid_m = (re_[1] + le[1]) / 2, (mr[1] + ml[1]) / 2
+        pitch = (nose[1] - mid_e) / max(mid_m - mid_e, 1)            # ~0.55 level, higher = looking down
+        g = cv2.cvtColor(a, cv2.COLOR_BGR2GRAY)
+        op = min(eye_open(cv2, g, *re_, ed * .30), eye_open(cv2, g, *le, ed * .30))
+        face = g[int(y):int(y + h), int(x):int(x + w)]
+        sharp = min(cv2.Laplacian(cv2.resize(face, (200, 260)), cv2.CV_64F).var() / 400, 1)
+        size = h / 440.0                                             # wanted face height in the frame
+        s = (4.2 * op + 1.1 * sharp - 1.3 * yaw - 2.0 * abs(pitch - .56)
+             - 2.2 * max(0, size - 1.15) - .6 * max(0, .75 - size))
+        cands.append((s, t, (x, y, w, h), f, small))
+    cands.sort(key=lambda c: -c[0])
+    for s, t, box, f, small in cands[:12]:
+        if kevin(small, f) < 0.40:
+            continue
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", path, "-frames:v", "1",
+                              "-vf", f"scale={W}:{H}:flags=lanczos", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                             capture_output=True).stdout
+        if len(raw) == W * H * 3:
+            return s, t, np.frombuffer(raw, np.uint8).reshape(H, W, 3), box
+    return None
+
+
+# ---------------------------------------------------------------- the picture
+def split2(d, text, f):
+    ws = text.upper().split()
+    if len(ws) < 2:
+        return [" ".join(ws)]
+    k = min(range(1, len(ws)), key=lambda k: max(d.textlength(" ".join(ws[:k]), font=f),
+                                                 d.textlength(" ".join(ws[k:]), font=f)))
+    return [" ".join(ws[:k]), " ".join(ws[k:])]
+
+
+def build(rgb, box, bold, italic, out):
+    x, y, w, h = box
+    # Same face size and place on every cover, as far as the frame allows.
+    s = min(max(470 / h, 1330 / ROWS), 1.75)
+    src = Image.fromarray(rgb[:ROWS]).resize((int(W * s), int(ROWS * s)), Image.LANCZOS)
+    left = int(min(max((x + w / 2) * s - W / 2, 0), src.width - W))
+    top = int(min(max((y + h / 2) * s - 760, -230), max(src.height - 1330, 0)))
+    g = src.crop((left, max(top, 0), left + W, min(top + 1500, src.height)))
+    if top < 0:        # keep the hair inside the grid's view: slide the photo down, soft wall above it
+        b = np.asarray(g)
+        wall = np.repeat(np.asarray(Image.fromarray(b[:6]).resize((9, 1)).resize((W, 1), Image.BICUBIC)), -top, 0)
+        k = np.linspace(.25, 1, -top)[:, None, None]
+        g = Image.fromarray(np.vstack([(wall * k).astype(np.uint8), b]))
+    # Live colours (owner 29 Dec: "much better on color"). Bright and dark studios are
+    # evened out on brightness only, gently, so skin keeps its real colour.
+    a = np.asarray(g).astype(np.float32)
+    lum = a @ np.array([.299, .587, .114], np.float32)
+    fy, fx = int(y * s - top), int(x * s - left)
+    face = lum[max(fy, 0):fy + int(h * s), max(fx, 0):fx + int(w * s)]
+    k = float(np.clip(142 / max(np.median(face), 1), .82, 1.55))
+    new = lum * k
+    new = np.where(new > 205, 205 + (new - 205) * .4, new)
+    a = a * (new / np.maximum(lum, 1))[..., None]
+    g = ImageEnhance.Contrast(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))).enhance(1.06)
+    g = ImageEnhance.Color(g).enhance(.8)       # calmer reds: studio lights push the skin too pink
+    ph = np.zeros((H, W, 3), np.float32) + CHAR[0]
+    ph[:g.height] = np.asarray(g)
+    ys = np.ones(H, np.float32)
+    end = min(g.height, 1480)
+    a0 = max(end - 440, 900)
+    ys[a0:end] = (1 - np.linspace(0, 1, end - a0)) ** 1.4
+    ys[end:] = 0
+    yy, xx = np.mgrid[0:H, 0:W]
+    vig = np.clip(1.06 - .55 * (((xx - W / 2) / (W * .72)) ** 2 + ((yy - 690) / (H * .52)) ** 2), .22, 1)
+    m = (ys[:, None] * vig)[..., None]
+    arr = ph * m + np.array(CHAR, np.float32) * (1 - m)
+    arr = arr + np.random.default_rng(7).normal(0, 3, (H, W))[..., None]
+    im = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
+    d = ImageDraw.Draw(im)
+    X, size = 96, 104
+    while True:
+        f = font("Montserrat.ttf", size, 850)
+        lines = split2(d, bold, f)
+        if max(d.textlength(l, font=f) for l in lines) <= W - X - 30 - 80 or size < 60:
+            break
+        size -= 4
+    isz = 58
+    while d.textlength(italic, font=font("PlayfairDisplay-Italic.ttf", isz)) > W - X - 30 - 80 and isz > 38:
+        isz -= 2
+    it, lab = font("PlayfairDisplay-Italic.ttf", isz), font("Montserrat.ttf", 26, 600)
+    lh = int(size * 1.06)
+    top = 1575 - (lh * len(lines) + 16 + 74)       # block ends above the grid's view counter
+    xx_ = X + 32
+    for ch in "KEVIN TRUDEAU":
+        d.text((xx_, top - 58), ch, font=lab, fill=(208, 208, 208)); xx_ += d.textlength(ch, font=lab) + 7
+    yy_ = top
+    for l in lines:
+        d.text((X + 30, yy_), l, font=f, fill=(255, 255, 255)); yy_ += lh
+    d.text((X + 32, yy_ + 12), italic, font=it, fill=GOLD)
+    d.rectangle((X, top + 8, X + 5, yy_ + 12 + 70), fill=GOLD)
+    im.save(out, quality=93)
+
+
+# ---------------------------------------------------------------- the words
+def ok_words(b, i):
+    return (2 <= len(b.split()) <= 5 and len(b) <= 30 and 2 <= len(i.split()) <= 6 and len(i) <= 36
+            and not BAD.search(b + " " + i))
+
+
+def words(clips):
+    import common as AC
+    todo, out = {c["file"]: c for c in clips}, {}
+    for _ in range(2):
+        left = [f for f in todo if f not in out]
+        if not left:
+            break
+        r = AC.ask_json(
+            "You write cover titles for short Kevin Trudeau clips. Each cover has a bold title (2-5 words, "
+            "max 30 characters, a complete thought on its own) and a short italic line under it (2-6 words, max "
+            "36 characters) that adds curiosity and never repeats the title. Calm, premium, book-cover "
+            "tone. Use ONLY what the caption says: never invent facts or numbers. No money, income or health "
+            "promises, no emojis, no hashtags, no quotation marks. Italic line in sentence case, no full stop. "
+            "Return JSON only.",
+            "Clips:\n" + json.dumps([{"file": f, "caption": todo[f]["caption"].split("\n\n#")[0][:700]}
+                                     for f in left], ensure_ascii=False)
+            + '\n\nReply: {"covers": [{"file": "...", "title": "...", "line": "..."}]}', max_tokens=4000)
+        for c in r.get("covers") or []:
+            b, i = (c.get("title") or "").strip(" .\""), (c.get("line") or "").strip(" .\"")
+            if c.get("file") in todo and ok_words(b, i):
+                out[c["file"]] = (b, i)
+    return out
+
+
+def gh(*a):
+    return subprocess.run(["gh", *a, "-R", REPO], capture_output=True, text=True)
+
+
+def main(mode, n):
+    import kevin_face as KF
+    _, _, rec, ref = KF._load()
+
+    def kevin(img, f):
+        e = rec.feature(rec.alignCrop(img, f)).reshape(-1)
+        return float((ref @ (e / (np.linalg.norm(e) or 1))).max())
+    man = json.load(open(MAN))
+    q = [c for c in man["clips"] if not c.get("posted_at") and not c.get("done")
+         and c.get("file", "").startswith("KT_") and c.get("cover") and c.get("prem_v") != V]
+    q = sorted(q, key=lambda c: c.get("scheduled_at") or "9")[:n]
+    os.makedirs(OUT, exist_ok=True)
+    print(f"premium covers: {len(q)} clip(s)")
+    if not q:
+        return
+    w, made = words(q), {}
+    for c in q:
+        a = c["file"].replace("/", "--")[:-4]
+        if c["file"] not in w:
+            print("  no safe words, old cover stays:", c["file"]); continue
+        with tempfile.TemporaryDirectory() as td:
+            v = os.path.join(td, "v.mp4")
+            if gh("release", "download", "media", "-p", a + "__tt.mp4", "-O", v).returncode:
+                print("  no clean cut, old cover stays:", c["file"]); continue
+            b = best_frame(v, kevin)
+        if not b:
+            print("  no good Kevin frame, old cover stays:", c["file"]); continue
+        name = f"{a}__coverP{V}.jpg"
+        build(b[2], b[3], *w[c["file"]], os.path.join(OUT, name))
+        print(f"  {name}  t={b[1]:.1f}  {w[c['file']]}")
+        if mode == "apply":
+            if gh("release", "upload", "media", os.path.join(OUT, name), "--clobber").returncode:
+                print("  upload failed, old cover stays"); continue
+            made[c["file"]] = name
+    json.dump(made, open(os.path.join(OUT, "made.json"), "w"))
+
+
+def save():
+    """Point the queued clips at their new covers, on the freshest queue file."""
+    p = os.path.join(OUT, "made.json")
+    made = json.load(open(p)) if os.path.exists(p) else {}
+    raw = open(MAN).read()
+    man = json.loads(raw)
+    for c in man["clips"]:
+        if c["file"] in made and not c.get("posted_at") and not c.get("done"):
+            c["cover"], c["prem_v"] = made[c["file"]], V
+    with open(MAN, "w") as f:
+        json.dump(man, f, indent=1, ensure_ascii=True)
+
+
+if __name__ == "__main__":
+    save() if sys.argv[1] == "save" else main(sys.argv[1], int(sys.argv[2]))

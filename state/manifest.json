@@ -12527,7 +12527,7 @@
    "scheduled_at": "2026-12-22T19:38",
    "cta_keyword": "GOALS",
    "cta_variant": 34,
-   "cover": "KT_ADVERSITY33--01_everyrichdisaster_47s__cover20.jpg",
+   "cover": "KT_ADVERSITY33--01_everyrichdisaster_47s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_ADVERSITY33--01_everyrichdisaster_47s__tt.mp4",
@@ -12535,7 +12535,8 @@
    "yt_file": "KT_ADVERSITY33--01_everyrichdisaster_47s__yt.mp4",
    "style": "T5",
    "t5_v": 5,
-   "cine_v": 20
+   "cine_v": 20,
+   "prem_v": 1
   },
   {
    "file": "KT_BUSINESS8/01_dressedupwealth_37s.mp4",
@@ -12554,7 +12555,7 @@
    "scheduled_at": "2026-12-24T20:00",
    "cta_keyword": "GOALS",
    "cta_variant": 51,
-   "cover": "KT_BUSINESS8--01_dressedupwealth_37s__cover20.jpg",
+   "cover": "KT_BUSINESS8--01_dressedupwealth_37s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_BUSINESS8--01_dressedupwealth_37s__tt.mp4",
@@ -12562,7 +12563,8 @@
    "yt_file": "KT_BUSINESS8--01_dressedupwealth_37s__yt.mp4",
    "style": "T5",
    "t5_v": 5,
-   "cine_v": 20
+   "cine_v": 20,
+   "prem_v": 1
   },
   {
    "file": "KT_CONTROL/01_awarenessfirst_45s.mp4",
@@ -12608,7 +12610,7 @@
    "scheduled_at": "2026-12-22T21:31",
    "cta_keyword": "GOALS",
    "cta_variant": 35,
-   "cover": "KT_HABITS--01_cantstopahabit_43s__cover20.jpg",
+   "cover": "KT_HABITS--01_cantstopahabit_43s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_HABITS--01_cantstopahabit_43s__tt.mp4",
@@ -12616,7 +12618,8 @@
    "yt_file": "KT_HABITS--01_cantstopahabit_43s__yt.mp4",
    "style": "T5",
    "t5_v": 5,
-   "cine_v": 20
+   "cine_v": 20,
+   "prem_v": 1
   },
   {
    "file": "KT_HAPPINESS2/01_pastwinsfocus_54s.mp4",
@@ -12635,7 +12638,7 @@
    "scheduled_at": "2026-12-23T08:52",
    "cta_keyword": "GOALS",
    "cta_variant": 46,
-   "cover": "KT_HAPPINESS2--01_pastwinsfocus_54s__cover20.jpg",
+   "cover": "KT_HAPPINESS2--01_pastwinsfocus_54s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_HAPPINESS2--01_pastwinsfocus_54s__tt.mp4",
@@ -12643,7 +12646,8 @@
    "yt_file": "KT_HAPPINESS2--01_pastwinsfocus_54s__yt.mp4",
    "style": "T5",
    "t5_v": 5,
-   "cine_v": 20
+   "cine_v": 20,
+   "prem_v": 1
   },
   {
    "file": "KT_HAPPINESS3/01_shyindna_40s.mp4",
@@ -12706,7 +12710,7 @@
    "scheduled_at": "2026-12-30T14:56",
    "cta_keyword": "GOALS",
    "cta_variant": 55,
-   "cover": "KT_MANIFESTING11--01_whybookfail_44s__cover20.jpg",
+   "cover": "KT_MANIFESTING11--01_whybookfail_44s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "ig_file": "KT_MANIFESTING11--01_whybookfail_44s__ig.mp4",
@@ -12720,7 +12724,8 @@
     "hook": "Why do people follow the success books and still get no results?",
     "kevin_s": 26.0,
     "total_s": 30.7
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_MANIFESTING35/01_manifestwrong_49s.mp4",
@@ -13082,7 +13087,7 @@
    "scheduled_at": "2026-12-30T15:57",
    "cta_keyword": "GOALS",
    "cta_variant": 62,
-   "cover": "KT_MINDSET18--02_happybeforemoney_44s__cover20.jpg",
+   "cover": "KT_MINDSET18--02_happybeforemoney_44s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "ig_file": "KT_MINDSET18--02_happybeforemoney_44s__ig.mp4",
@@ -13096,7 +13101,8 @@
     "hook": "A better goal than more money, in Kevin's words.",
     "kevin_s": 30.4,
     "total_s": 35.0
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_MINDSET2/01_glassesanalogy_57s.mp4",
@@ -14943,7 +14949,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_INFLUENCE--01_stopthinkingmoney_42s__cover20.jpg",
+   "cover": "KT_INFLUENCE--01_stopthinkingmoney_42s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "ig_file": "KT_INFLUENCE--01_stopthinkingmoney_42s__ig.mp4",
@@ -14955,7 +14961,8 @@
     "hook": "Forget what you can get. Think about what helps the other person.",
     "kevin_s": 32.8,
     "total_s": 37.4
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_INFLUENCE/02_stutterertomaster_59s.mp4",
@@ -15041,7 +15048,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING39--02_miserablehappy_53s__cover20.jpg",
+   "cover": "KT_MANIFESTING39--02_miserablehappy_53s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "ig_file": "KT_MANIFESTING39--02_miserablehappy_53s__ig.mp4",
@@ -15053,7 +15060,8 @@
     "hook": "Cold, wet, muddy, and somehow having the time of his life.",
     "kevin_s": 33.1,
     "total_s": 36.1
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_MEDITATION4/01_cavesevenmonths_48s.mp4",
@@ -15242,7 +15250,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_SUCCESS78--01_changeinside_36s__cover20.jpg",
+   "cover": "KT_SUCCESS78--01_changeinside_36s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "ig_file": "KT_SUCCESS78--01_changeinside_36s__ig.mp4",
@@ -15254,7 +15262,8 @@
     "hook": "Change your thinking and the conditions of your life follow.",
     "kevin_s": 32.2,
     "total_s": 35.9
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_WEALTH65/01_cubancard_46s.mp4",
@@ -15396,7 +15405,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING43--01_waterfrequencyexperiment_54s__cover20.jpg",
+   "cover": "KT_MANIFESTING43--01_waterfrequencyexperiment_54s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "ig_file": "KT_MANIFESTING43--01_waterfrequencyexperiment_54s__ig.mp4",
@@ -15409,7 +15418,8 @@
     "title": "What anger did to frozen water",
     "kevin_s": 33.6,
     "total_s": 36.5
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_MANIFESTING44/01_magicofsuccess_41s.mp4",
@@ -15464,7 +15474,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_HABITS2--01_mussels_63s__cover20.jpg",
+   "cover": "KT_HABITS2--01_mussels_63s__coverP1.jpg",
    "cover_v": 4,
    "scheduled_at": "2026-12-29T21:11",
    "cta_keyword": "GOALS",
@@ -15481,7 +15491,8 @@
     "title": "He knew the mussels would hurt",
     "kevin_s": 33.7,
     "total_s": 36.6
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_MONEY33/01_jobswalk_41s.mp4",
@@ -15495,7 +15506,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MONEY33--01_jobswalk_41s__cover20.jpg",
+   "cover": "KT_MONEY33--01_jobswalk_41s__coverP1.jpg",
    "cover_v": 4,
    "scheduled_at": "2026-12-29T19:43",
    "cta_keyword": "GOALS",
@@ -15512,7 +15523,8 @@
     "title": "Steve Jobs's simple trick when stuck",
     "kevin_s": 32.8,
     "total_s": 37.4
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_RELATIONSHIPS15/01_daughterlove_43s.mp4",
@@ -15526,7 +15538,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_RELATIONSHIPS15--01_daughterlove_43s__cover20.jpg",
+   "cover": "KT_RELATIONSHIPS15--01_daughterlove_43s__coverP1.jpg",
    "cover_v": 4,
    "scheduled_at": "2026-12-29T21:21",
    "cta_keyword": "GOALS",
@@ -15543,7 +15555,8 @@
     "title": "What a seven-year-old said afterward",
     "kevin_s": 31.3,
     "total_s": 34.2
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_ADVERSITY34/01_neverontv_37s.mp4",
@@ -15560,7 +15573,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ADVERSITY34--01_neverontv_37s__cover20.jpg",
+   "cover": "KT_ADVERSITY34--01_neverontv_37s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_ADVERSITY34--01_neverontv_37s__tt.mp4",
@@ -15574,7 +15587,8 @@
     "title": "The disaster that led to TV",
     "kevin_s": 32.9,
     "total_s": 36.6
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_INFLUENCE2/01_economybad_63s.mp4",
@@ -15622,7 +15636,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_INFLUENCE2--02_ratsinhead_50s__cover20.jpg",
+   "cover": "KT_INFLUENCE2--02_ratsinhead_50s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_INFLUENCE2--02_ratsinhead_50s__tt.mp4",
@@ -15636,7 +15650,8 @@
     "title": "Who put rats in your head?",
     "kevin_s": 32.5,
     "total_s": 35.6
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_MANIFESTING45/01_exactlywant_32s.mp4",
@@ -15653,7 +15668,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING45--01_exactlywant_32s__cover20.jpg",
+   "cover": "KT_MANIFESTING45--01_exactlywant_32s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_MANIFESTING45--01_exactlywant_32s__tt.mp4",
@@ -15667,7 +15682,8 @@
     "title": "Can you say what you want?",
     "kevin_s": 34.0,
     "total_s": 37.2
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_MANIFESTING45/02_givemoretoget_37s.mp4",
@@ -15684,7 +15700,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING45--02_givemoretoget_37s__cover20.jpg",
+   "cover": "KT_MANIFESTING45--02_givemoretoget_37s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_MANIFESTING45--02_givemoretoget_37s__tt.mp4",
@@ -15698,7 +15714,8 @@
     "title": "What Bruce Lee did differently",
     "kevin_s": 32.8,
     "total_s": 35.9
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_MINDSET64/01_roseglasses_51s.mp4",
@@ -15715,7 +15732,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MINDSET64--01_roseglasses_51s__cover20.jpg",
+   "cover": "KT_MINDSET64--01_roseglasses_51s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_MINDSET64--01_roseglasses_51s__tt.mp4",
@@ -15729,7 +15746,8 @@
     "title": "When positive thinking becomes a lie",
     "kevin_s": 33.8,
     "total_s": 38.4
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_PURPOSE/01_dutyandbliss_45s.mp4",
@@ -15746,7 +15764,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_PURPOSE--01_dutyandbliss_45s__cover20.jpg",
+   "cover": "KT_PURPOSE--01_dutyandbliss_45s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_PURPOSE--01_dutyandbliss_45s__tt.mp4",
@@ -15760,7 +15778,8 @@
     "title": "Duty versus bliss: must you choose?",
     "kevin_s": 31.2,
     "total_s": 35.8
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_WEALTH67/01_fivefriends_52s.mp4",
@@ -15777,7 +15796,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_WEALTH67--01_fivefriends_52s__cover20.jpg",
+   "cover": "KT_WEALTH67--01_fivefriends_52s__coverP1.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_WEALTH67--01_fivefriends_52s__tt.mp4",
@@ -15791,7 +15810,8 @@
     "title": "Why your closest friends shape you",
     "kevin_s": 33.5,
     "total_s": 38.1
-   }
+   },
+   "prem_v": 1
   },
   {
    "file": "KT_SUCCESS79/01_arnoldrealestate_57s.mp4",

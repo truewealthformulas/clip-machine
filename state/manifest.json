@@ -12767,7 +12767,12 @@
    "caption": "You know your old address but forget a name in seconds.\n\nKevin Trudeau explains the difference between long-term and short-term memory. Something learned long ago sits in the knowledge bank, while a name heard during a handshake is gone as soon as the handshake breaks.\n\nHe says short-term memory is also why you walk into a room and wonder why you came in.\n\nWhich do you lose more often, a name or your reason for walking into a room?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #habits #kevintrudeau",
    "bytes": 35811920,
    "done": false,
-   "status": {},
+   "status": {
+    "tiktok": "posted",
+    "youtube": "held - YouTube posts in the evening prime time",
+    "facebook": "held - Facebook spaced 6h apart",
+    "instagram": "held - Instagram spaced 1.5h apart while under review"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-29T09:33",
    "cta_keyword": "GOALS",
@@ -12786,7 +12791,13 @@
     "hook": "You know your old address but forget a name in seconds.",
     "kevin_s": 33.8,
     "total_s": 38.4
-   }
+   },
+   "posting": false,
+   "links": {
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7724736650835758344"
+   },
+   "caption_at_post": "You know your old address but forget a name in seconds.\n\nKevin Trudeau explains the difference between long-term and short-term memory. Something learned long ago sits in the knowledge bank, while a name heard during a handshake is gone as soon as the handshake breaks.\n\nHe says short-term memory is also why you walk into a room and wonder why you came in.\n\nWhich do you lose more often, a name or your reason for walking into a room?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #habits #kevintrudeau",
+   "posted_at": "2026-12-29T09:46"
   },
   {
    "file": "KT_MEMORY9/01_brainmuscle_31s.mp4",
@@ -15419,7 +15430,7 @@
    "style": "T5",
    "cover": "KT_HABITS2--01_mussels_63s__cover20.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-12-29T09:33",
+   "scheduled_at": "2026-12-29T10:27",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "cine_cover": 20,
@@ -15465,7 +15476,7 @@
    "style": "T5",
    "cover": "KT_RELATIONSHIPS15--01_daughterlove_43s__cover20.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-12-29T09:33",
+   "scheduled_at": "2026-12-29T10:27",
    "cta_keyword": "GOALS",
    "cta_variant": 1,
    "cine_cover": 20,

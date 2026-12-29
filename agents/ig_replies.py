@@ -132,6 +132,68 @@ def info_second(es):
              "Jose will message you personally here within 24 hours to set it up."))
 
 
+# 29 Dec 2026, the owner: free audio -> hardcover book / mentorship -> GIN training.
+# Answers to one-word replies in the DMs. Facts and prices read on each official page
+# that day; no money or health promises, affiliate link named, no countdown timers.
+MENU = {
+    "book": ("BOOK_URL",
+             "Great choice! \U0001F4D6\n\nThis is the hardcover of \"Your Wish Is Your Command\": the expanded "
+             "500-page edition, mailed to you, with the e-book included right away. It's $39.95 plus shipping "
+             "and tax.\n\n\U0001F449 {url}\n(Affiliate link: I may earn a commission.)",
+             "\u00a1Buena elecci\u00f3n! \U0001F4D6\n\nEs la edici\u00f3n de tapa dura de \"Your Wish Is Your Command\": "
+             "500 p\u00e1ginas, te llega por correo y el e-book est\u00e1 incluido desde el primer momento. Cuesta $39.95 "
+             "m\u00e1s env\u00edo e impuestos. (Est\u00e1 en ingl\u00e9s.)\n\n\U0001F449 {url}\n(Enlace de afiliado: puedo "
+             "ganar una comisi\u00f3n.)"),
+    "mentorship": ("MENTORSHIP_URL",
+                   "Here it is! \U0001F399\ufe0f\n\nIt's a live group video call with Kevin every month: he teaches and "
+                   "answers questions. You also get the recordings of past calls. It's $25 a month and you can cancel "
+                   "anytime.\n\n\U0001F449 {url}\n(Affiliate link: I may earn a commission.)",
+                   "\u00a1Aqu\u00ed est\u00e1! \U0001F399\ufe0f\n\nEs una videollamada en vivo y en grupo con Kevin cada mes: "
+                   "ense\u00f1a y responde preguntas. Tambi\u00e9n tienes las grabaciones de llamadas anteriores. Cuesta $25 al "
+                   "mes y puedes cancelar cuando quieras. (Es en ingl\u00e9s.)\n\n\U0001F449 {url}\n(Enlace de afiliado: "
+                   "puedo ganar una comisi\u00f3n.)"),
+}
+MENU_WORD = re.compile(r"\b(book|libro|mentorship|mentoring|mentor[i\u00ed]a)\b", re.I)
+GIN_WORD = re.compile(r"\binfo\b", re.I)
+GIN_SHORT = re.compile(r"\b(training|entrenamiento|club|gin)\b", re.I)      # only in a short reply
+
+
+def wants_gin(text):
+    t = text or ""
+    return bool(GIN_WORD.search(t) or (len(t.split()) <= 4 and GIN_SHORT.search(t)))
+
+
+def menu_replies(ig, dms, pending, info, state, nowu):
+    """BOOK or MENTORSHIP in a short DM -> that link, once per word per person a week."""
+    seen = state.setdefault("menu", {})
+    for uid, msgs in dms.items():
+        mine = [m for m in msgs if m[0] == uid and m[2]]
+        if not mine or uid in pending or (info.get(uid) or {}).get("stage") == 1:
+            continue
+        txt, t = mine[0][1] or "", dt.datetime.fromisoformat(mine[0][2].replace("+0000", "+00:00"))
+        hit = MENU_WORD.search(txt)
+        if not hit or len(txt.split()) > 6 or nowu - t > dt.timedelta(hours=23):
+            continue
+        k = "book" if hit.group(1).lower() in ("book", "libro") else "mentorship"
+        env, en, spa = MENU[k]
+        url = os.environ.get(env, "").strip()
+        key = f"{uid}:{k}"
+        if not url or (key in seen and t <= dt.datetime.fromisoformat(seen[key]) + dt.timedelta(days=7)):
+            continue
+        es = hit.group(1).lower() in ("libro", "mentoria", "mentor\u00eda") or bool(
+            re.search(r"[\u00e1\u00e9\u00ed\u00f3\u00fa\u00f1\u00bf\u00a1]|\b(hola|gracias|quiero)\b", txt, re.I)) or bool(
+            (state.get("follow", {}).get(uid) or {}).get("es"))
+        r = send_dm(ig, {"id": uid}, (spa if es else en).format(url=url))
+        if r.get("message_id") or r.get("recipient_id"):
+            seen[key] = nowu.isoformat()
+            stat(state, k + "_sent")
+            AC.log(f"{k} link sent")
+        else:
+            AC.log(f"{k} link refused: {str(r)[:160]}")
+    for key in [x for x, v in seen.items() if nowu - dt.datetime.fromisoformat(v) > dt.timedelta(days=30)]:
+        seen.pop(key)
+
+
 def _theirs(dms, uid, after):
     return [m for m in dms.get(uid, []) if m[0] == uid and m[2] and
             dt.datetime.fromisoformat(m[2].replace("+0000", "+00:00")) > after]
@@ -146,7 +208,7 @@ def gin_path(ig, dms, info, state, nowu):
         if not mine or uid in info:
             continue
         t = dt.datetime.fromisoformat(mine[0][2].replace("+0000", "+00:00")) if mine[0][2] else None
-        if t and nowu - t < win and re.search(r"\binfo\b", mine[0][1] or "", re.I):
+        if t and nowu - t < win and wants_gin(mine[0][1]):
             es = bool(re.search(r"[áéíóúñ¿¡]|\b(hola|gracias|quiero)\b", mine[0][1], re.I))
             r = send_dm(ig, {"id": uid}, info_first(es))
             if r.get("message_id") or r.get("recipient_id"):
@@ -184,13 +246,19 @@ def gift_followups(ig, dms, follow, state, nowu):
             follow.pop(uid)              # window closed: no message (Instagram rule)
             continue
         es = f.get("es")
-        txt = ("¡Hola! \U0001F44B ¿Pudiste empezar \"Your Wish Is Your Command\"? \U0001F3A7\n\n"
-               "¿Qué es lo que más te gustaría crear o manifestar este año?\n\n"
-               "(Y si algún día quieres saber cómo funciona GIN, el club de miembros de Kevin, responde INFO.)"
+        txt = ("\u00a1Hola! \U0001F44B \u00bfPudiste empezar el audio? \U0001F3A7 \u00bfQu\u00e9 es lo que m\u00e1s te gustar\u00eda "
+               "crear este a\u00f1o?\n\nSi quieres ir m\u00e1s all\u00e1, responde con una palabra:\n"
+               "\U0001F4D6 LIBRO: el libro de tapa dura\n"
+               "\U0001F399\ufe0f MENTORIA: llamada mensual en vivo y en grupo con Kevin, $25 al mes\n"
+               "\U0001F451 CLUB: c\u00f3mo funciona GIN, el club privado de miembros\n\n"
+               "Sin prisa. El audio es tuyo de todas formas. (Soy afiliado: puedo ganar una comisi\u00f3n.)"
                if es else
-               "Hi! \U0001F44B Did you get a chance to start \"Your Wish Is Your Command\"? \U0001F3A7\n\n"
-               "What's the one thing you'd most love to create or manifest this year?\n\n"
-               "(And if you ever want to know how GIN, Kevin's members club, works - just reply INFO.)")
+               "Hi! \U0001F44B Did you get a chance to start the audio? \U0001F3A7 What's the one thing you'd most love to "
+               "create this year?\n\nIf you'd like to go further, just reply with one word:\n"
+               "\U0001F4D6 BOOK: the hardcover book\n"
+               "\U0001F399\ufe0f MENTORSHIP: a live monthly group call with Kevin, $25 a month\n"
+               "\U0001F451 TRAINING: Club training with GIN, the private members club\n\n"
+               "No rush. The audio is yours to enjoy either way. (I'm an affiliate, so I may earn a commission.)")
         r = send_dm(ig, {"id": uid}, txt)
         f["done"] = nowu.isoformat()
         if r.get("message_id") or r.get("recipient_id"):
@@ -256,6 +324,7 @@ def main():
         info = state.get("info", {})
         follow = state.get("follow", {})
         if dms is not None and not DRY:
+            menu_replies(ig, dms, pending, info, state, nowu)
             gin_path(ig, dms, info, state, nowu)
             gift_followups(ig, dms, follow, state, nowu)
         for uid, pd in list(pending.items()):

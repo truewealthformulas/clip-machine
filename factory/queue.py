@@ -27,6 +27,10 @@ import kevin_face  # noqa: E402  (is it Kevin on screen?)
 print("locked now published:", kt_lock.sync())
 series = json.load(open(SERIES))
 done = json.load(open(os.path.join(HERE, "plans", "_done.json")))
+# 30 Dec 2026: ~75 plans that always fail a check were rebuilt on every run (over an
+# hour each time). A plan that really rendered and failed 3 times is given up (shard.py).
+TRIES = os.path.join(HERE, "plans", "_tries.json")
+tries = json.load(open(TRIES)) if os.path.exists(TRIES) else {}
 brands, kinds, report = set(), {}, []
 for plan, rs in sorted(by_plan.items()):
     p = json.load(open(os.path.join(HERE, "plans", f"{plan}.json")))
@@ -63,6 +67,8 @@ for plan, rs in sorted(by_plan.items()):
     # rebuilding it would only find the same faces again.
     if built or p.get("test"):
         done.append(plan)
+    elif any(os.path.exists(os.path.join(root, f"shard-{plan}-{r['shard']}", "report.md")) for r in rs):
+        tries[plan] = tries.get(plan, 0) + 1
     if p.get("test") or not passed:
         continue
     spec = series.setdefault(plan, {"source": p["source"], "brand": p["brand"],
@@ -85,8 +91,8 @@ for plan, rs in sorted(by_plan.items()):
 json.dump(series, open(SERIES, "w"), indent=1, ensure_ascii=False)
 shutil.copy(SERIES, os.path.join(HERE, "kt_series.json"))
 json.dump(sorted(set(done)), open(os.path.join(HERE, "plans", "_done.json"), "w"), indent=1)
+json.dump(tries, open(TRIES, "w"), indent=1, sort_keys=True)
 if brands:
-    subprocess.run(["git", "pull", "-q", "--rebase"], cwd=MACHINE)
     up = subprocess.run([sys.executable, "add_clips.py", *sorted(brands)], cwd=MACHINE,
                         capture_output=True, text=True)
     report.append("## UPLOAD\n" + up.stdout[-2500:] + up.stderr[-500:])

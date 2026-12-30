@@ -178,12 +178,19 @@ def big_layer(hook, path):
     for i, ln in enumerate(lines):
         s = " ".join(ln); tw = d.textlength(s, font=f); x = (W - tw) / 2
         if i == len(lines) - 1:
-            d.rounded_rectangle([x - 24, y + 10, x + tw + 24, y + int(sz * 1.12)], radius=14, fill=WHITE)
-            d.text((x, y), s, font=f, fill=BLACK)
+            # 30 Dec 2026: the box follows the real letters (it used to cut their feet off)
+            _, t0, _, b0 = d.textbbox((x, y), "HX", font=f); dy = 6
+            d.rounded_rectangle([x - 24, t0 + dy - 14, x + tw + 24, b0 + dy + 14], radius=14, fill=WHITE)
+            d.text((x, y + dy), s, font=f, fill=BLACK)
         else:
             shadow_text(d, (x, y), s, f, WHITE)
         y += lh
-    ft = font(30, INTER); tw = d.textlength(TAG, font=ft)
+    ft = font(30, INTER)
+    try:
+        ft.set_variation_by_axes([600])
+    except Exception:
+        pass
+    tw = d.textlength(TAG, font=ft)
     d.rounded_rectangle([(W - tw) / 2 - 24, 140, (W + tw) / 2 + 24, 196], radius=28, fill=(0, 0, 0, 160))
     d.text(((W - tw) / 2, 150), TAG, font=ft, fill=WHITE)
     d.rectangle([0, RY - 6, W, RY], fill=(255, 255, 255, 230))

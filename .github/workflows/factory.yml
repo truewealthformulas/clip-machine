@@ -135,6 +135,4 @@ jobs:
           python factory/queue.py /tmp/shards
       - name: Save
         run: |
-          git add -A state docs factory
-          git diff --staged --quiet || git commit -q -m "factory: clips built and queued $(date -u +%FT%TZ)"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          python factory/save_queue.py      # 30 Dec: a rebase conflict used to throw finished clips away

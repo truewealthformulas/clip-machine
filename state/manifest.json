@@ -13089,7 +13089,7 @@
    "scheduled_at": "2026-12-30T13:16",
    "cta_keyword": "GOALS",
    "cta_variant": 62,
-   "cover": "KT_MINDSET18--02_happybeforemoney_44s__coverP2.jpg",
+   "cover": "KT_MINDSET18--02_happybeforemoney_44s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "ig_file": "KT_MINDSET18--02_happybeforemoney_44s__ig.mp4",
@@ -13104,7 +13104,7 @@
     "kevin_s": 30.4,
     "total_s": 35.0
    },
-   "prem_v": 2
+   "prem_v": 3
   },
   {
    "file": "KT_MINDSET2/01_glassesanalogy_57s.mp4",
@@ -13823,7 +13823,9 @@
     "hook": "Want your life to change? Start with the one thing you control.",
     "kevin_s": 30.6,
     "total_s": 33.7
-   }
+   },
+   "cover": "KT_RELATIONSHIPS9--01_changeyourself_39s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_SECRET/01_richbeauty_49s.mp4",
@@ -14556,7 +14558,9 @@
     "hook": "Go as far as you can see, and you'll see further.",
     "kevin_s": 34.0,
     "total_s": 38.6
-   }
+   },
+   "cover": "KT_WEALTH50--01_notquitting_55s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_WEALTH50/02_dreamkillers_51s.mp4",
@@ -14613,7 +14617,9 @@
     "hook": "His dad was a welder. He had no money and no connections.",
     "kevin_s": 33.3,
     "total_s": 37.9
-   }
+   },
+   "cover": "KT_WEALTH54--01_nomoneynodegree_34s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_WEALTH63/01_coursesfail_55s.mp4",
@@ -15872,7 +15878,9 @@
    "cta_kind": "offer",
    "scheduled_at": "2026-12-30T17:34",
    "cta_keyword": "GOALS",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "cover": "KT_SMART--01_waltdisney_55s__coverP3.jpg",
+   "prem_v": 3
   }
  ],
  "replan_v": 3

@@ -1,0 +1,55 @@
+# The listening avatar in HD with natural expressions (owner yes, 30 Dec 2026).
+# 13 machines render 50 frames each, then one joins them into the avatar release.
+name: avatar-human
+on:
+  workflow_dispatch:
+    inputs:
+      photo:
+        description: "Photo in the avatar release"
+        default: "motion_source_navy2.jpg"
+      out:
+        description: "Name of the result"
+        default: "AVATAR--human-hd.mp4"
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      matrix:
+        k: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PHOTO: ${{ github.event.inputs.photo }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q numpy opencv-python-headless onnxruntime
+      - name: Models and photo
+        run: |
+          mkdir -p m && cd m
+          B=https://github.com/facefusion/facefusion-assets/releases/download/models-3.0.0
+          for n in live_portrait_feature_extractor live_portrait_motion_extractor live_portrait_generator live_portrait_stitcher live_portrait_eye_retargeter real_esrgan_x2; do
+            curl -fsSL --retry 5 -o $n.onnx $B/$n.onnx
+          done
+          cd .. && gh release download avatar -R "$GITHUB_REPOSITORY" -p "$PHOTO" -O photo.jpg --clobber
+      - run: python -P factory/avatar_human.py render m photo.jpg fr ${{ matrix.k }} 13
+      - uses: actions/upload-artifact@v4
+        with: { name: "fr-${{ matrix.k }}", path: fr, retention-days: 2 }
+  join:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OUT: ${{ github.event.inputs.out }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { pattern: "fr-*", path: fr, merge-multiple: true }
+      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: |
+          ls fr | wc -l
+          ffmpeg -v error -y -framerate 25 -i fr/%04d.jpg -c:v libx264 -preset slow -crf 13 -pix_fmt yuv420p -movflags +faststart "$OUT"
+          gh release upload avatar -R "$GITHUB_REPOSITORY" "$OUT" --clobber

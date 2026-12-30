@@ -15720,10 +15720,11 @@
    "bytes": 31545872,
    "done": false,
    "status": {
-    "tiktok": "posted",
-    "youtube": "held - YouTube posts in the evening prime time",
     "facebook": "held - Facebook limited to 2 a day",
-    "instagram": "held - Instagram reels go out 7 am - 1 pm New York (best hours)"
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "held - YouTube posts in the evening prime time",
+    "tiktok": "posted"
    },
    "cta_kind": "question",
    "scheduled_at": "2026-12-29T18:01",
@@ -15752,10 +15753,12 @@
    "prem_v": 3,
    "posting": false,
    "links": {
-    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7724866406214389000"
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7724866406214389000",
+    "instagram": "https://www.instagram.com/reel/Dhk92eWBu_b/"
    },
    "caption_at_post": "Bruce Lee did not only ask. He gave more.\n\nKevin Trudeau says Bruce Lee worked tirelessly. He put in massive amounts of time and rehearsals.\n\nHe was determined to be not only the top paid actor, but to make the best action films and be the best actor. Kevin calls it an exchange in abundance.\n\nHis lesson: he gave more so he could get.\n\nWhere in your life could you give more than you promised?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #goals",
-   "posted_at": "2026-12-29T18:09"
+   "posted_at": "2026-12-29T18:09",
+   "ig_posted_at": "2026-12-30T10:26"
   },
   {
    "file": "KT_MINDSET64/01_roseglasses_51s.mp4",

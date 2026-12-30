@@ -1,0 +1,77 @@
+# The HD avatar into the reels that are already waiting (owner yes, 30 Dec 2026).
+# test = one video in the avatar release to look at; apply = replace the waiting reels.
+name: avatar-swap
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test or apply"
+        default: "test"
+      count:
+        description: "How many reels"
+        default: "1"
+concurrency:
+  group: react
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  swap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MODE: ${{ github.event.inputs.mode }}
+      COUNT: ${{ github.event.inputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q pillow numpy
+      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Swap the avatar
+        run: |
+          mkdir -p work && cd work
+          gh release download avatar -R "$GITHUB_REPOSITORY" -p "voz*.mp4" --clobber
+          gh release download avatar -R "$GITHUB_REPOSITORY" -p "AVATAR--human-hd.mp4" -O reactor_human.mp4 --clobber
+          curl -fsSL -o Anton.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
+          cp ../factory/assets/Montserrat.ttf Inter.ttf
+          cp ../factory/assets/PlayfairDisplay.ttf Playfair.ttf
+          python - <<'PY' > files.txt
+          import json, os
+          q = [c for c in json.load(open("../state/manifest.json"))["clips"] if c.get("react") and not c.get("hd_avatar")
+               and not c.get("done") and not c.get("posted_at")
+               and not str((c.get("status") or {}).get("instagram", "")).startswith("posted")
+               and (c["react"].get("layout") or "full") == "full" and c["react"].get("reactor") != "human"]
+          q.sort(key=lambda c: c.get("scheduled_at") or "9")
+          print("\n".join(c["file"] for c in q[:int(os.environ["COUNT"] or 1)]))
+          PY
+          cat files.txt
+          MANIFEST=../state/manifest.json python -P ../factory/avatar_swap.py out $(cat files.txt)
+      - name: Test - save for review
+        if: env.MODE != 'apply'
+        run: |
+          for f in work/out/*.mp4; do cp "$f" work/HD-TEST.mp4; done
+          gh release upload avatar -R "$GITHUB_REPOSITORY" work/HD-TEST.mp4 --clobber
+      - name: Apply - replace the waiting reels
+        if: env.MODE == 'apply'
+        run: |
+          for f in work/out/*.mp4; do gh release upload media -R "$GITHUB_REPOSITORY" "$f" --clobber; done
+          git config user.name "clip-machine"; git config user.email "clip-machine@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python - <<'PY'
+          import json
+          d = json.load(open("work/out/done.json")); p = "state/manifest.json"
+          m = json.load(open(p))
+          for c in m["clips"]:
+              if c["file"] in d:
+                  c["bytes"] = d[c["file"]]; c["hd_avatar"] = 1; c["react"]["reactor"] = "human"
+          json.dump(m, open(p, "w"), indent=1, ensure_ascii=True)
+          PY
+            git add state/manifest.json; git diff --staged --quiet && exit 0
+            git commit -q -m "avatar: HD version in the waiting reels" && git push -q && exit 0
+            sleep 5
+          done
+          exit 1

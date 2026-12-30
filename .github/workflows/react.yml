@@ -69,6 +69,8 @@ jobs:
               "[0:v]split[a][b];[b]reverse[r];[a][r]concat=n=2:v=1[v]" \
               -map "[v]" -an -c:v libx264 -preset veryfast -crf 18 reactor_listen.mp4
           fi
+          # 30 Dec 2026, owner "yes": the same man in HD, with natural expressions.
+          gh release download avatar -R "$GITHUB_REPOSITORY" -p "AVATAR--human-hd.mp4" -O reactor_human.mp4 --clobber || echo "no HD avatar yet"
           curl -sL -o Anton.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
           cp ../factory/assets/Montserrat.ttf Inter.ttf
           cp ../factory/assets/PlayfairDisplay.ttf Playfair.ttf

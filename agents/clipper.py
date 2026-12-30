@@ -55,7 +55,7 @@ Follow the rulebook exactly. Above all:
   with And / But / So / Because / That / Which / It / This that depends on what came
   before), and the last line is the payoff (the punchline / the lesson). Never end
   on a setup, a list in progress, or a question that is answered later.
-- 20 to 45 seconds each, and 25-35 is best (28 Dec 2026: TikTok stops most videos
+- 20 to 45 seconds each (a complete method: up to 55), and 25-35 is best for the rest (28 Dec 2026: TikTok stops most videos
   at ~150 views because people don't watch to the end; our top reels were watched
   20-38 seconds). Start ON Kevin's strongest sentence, end right after the payoff,
   and never cut the vital part of the lesson to make it shorter. Prefer methods,
@@ -123,6 +123,23 @@ Follow the rulebook exactly. Above all:
   * the clip OPENS on Kevin saying the surprising line or the question it answers
     (first 3 seconds decide the watch), and ends right after the reveal.
   * 25-35 seconds is the sweet spot; the winner was 32 s.
+- #1 RULE FROM NOW ON - TEACH A METHOD (30 Dec 2026, owner: "we want to be really viral
+  like this account"). We read the public numbers of the two Kevin fan pages that go
+  viral. Their normal reels get only 400-800 views. Their giants are nearly all ONE kind:
+  "How to shut off your mind" (489,000 views, 53 s, 4,591 sends), "How the Universe
+  works, explained in 75 sec" (793,000), "Manifest Anything" (498,000), a named method
+  "(The 70x7 method)" (340,000, 7,759 sends). People SEND and SAVE a method they can use
+  tonight; they only scroll past an opinion. So:
+  * at least HALF of the clips you give must be Kevin teaching something the viewer can
+    DO or finally UNDERSTAND: a technique, steps, an exercise, a named method, "how X
+    works". Look first for: quieting the mind, thoughts, focus, the subconscious,
+    manifesting, attention, asking, goals written down, attraction, confidence.
+  * give those clips a plain "How To ..." / "How ... Works" / "The ... Method" hook that
+    says exactly what they will get ("How To Quiet Your Mind"). Never a vague title.
+  * the first sentence names the problem everybody has ("You know that little voice in
+    your head that never stops?"), then the method, then why it works.
+  * a full method may run up to 55 seconds; never cut a step out to be shorter.
+  * calm and focus are fine as a topic; curing, treating or any medical claim is not.
 - hooks: max 6 words (plus an optional short "(Do This Instead)"), max 2 lines,
   Title Case. A bold statement may start with any word; a question starts with
   How/Why/What/When. No full stop. Never a riddle. EVERY hook carries one high-interest word:
@@ -167,10 +184,15 @@ MAX_PASSES = int(os.environ.get("CLIPPER_MAX_PASSES", "4"))
 MAX_PASSES_HOT = int(os.environ.get("CLIPPER_MAX_PASSES_HOT", "10"))
 HOT = re.compile(r"money|rich|wealth|million|billion|success|credit|debt|business|side hustle|mind|habit|"
                  r"luck|adversity|tough times|goal|time|winning|stuck|memory|remember|shark tank|"
-                 r"manifest|wish|letting go|losers|crypto|bitcoin|marketing|books", re.I)
+                 r"manifest|wish|letting go|losers|crypto|bitcoin|marketing|books|meditat|subconscious|thoughts|"
+                 r"focus|universe|attract|vibration|how to|method|steps", re.I)
 COLD = re.compile(r"alien|brotherhood|secret societ|ritual|prayer|pray|karma|elite|dna|curse|"
-                  r"health|supplement|arter|depress|biohack|young & fit|meditation|government|"
+                  r"health|supplement|arter|depress|biohack|young & fit|government|"
                   r"control|program you|banned|censored|exposes|disclosure", re.I)
+
+
+# 30 Dec 2026: the reels that explode on the big fan pages teach a method.
+METHOD = re.compile(r"\bhow\b|\bmethod\b|\bsteps?\b|\bformula\b|\btechnique\b|\bmanifest\b", re.I)
 
 
 def used_ranges(vid):
@@ -272,7 +294,7 @@ def overlaps(c, used):
 # what came before is pulled back a line or two to where the idea starts, and
 # a last line that is only a setup (ends in ":" or "?") is carried one line on -
 # as long as the clip stays within MAX_CLIP seconds.
-MAX_CLIP = float(os.environ.get("CLIP_MAX_SECS", "48"))   # 28 Dec 2026: shorter clips
+MAX_CLIP = float(os.environ.get("CLIP_MAX_SECS", "57"))   # 30 Dec 2026: room for a complete method
 LEANS = re.compile(r"^\W*(and|but|so|because|that|which|it|this|these|those|they|he|she|then|or|also|"
                    r"now|well|okay|ok|yeah|yes|no|oh|right|plus|anyway)\b", re.I)
 LINE = re.compile(r"^\[(\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)\]\s*(.*)$")
@@ -347,8 +369,8 @@ def write_plan(vid, entry, taken_brands):
         def score(c):
             h = " ".join(c.get("hook") or [])
             d = float(c.get("out", 0)) - float(c.get("in", 0))
-            return (bool(R.KEYWORDS.search(h)) or bool(R.KEYWORDS.search(c.get("caption", "")[:120])),
-                    30 <= d <= 45, -abs(d - 38))
+            return (bool(METHOD.search(h)), bool(R.KEYWORDS.search(h)) or bool(R.KEYWORDS.search(c.get("caption", "")[:120])),
+                    25 <= d <= 55, -abs(d - 38))
         best = sorted(plan["clips"], key=score, reverse=True)[:KEEP_PER_EPISODE]
         report.append(f"kept the best {len(best)} of {len(plan['clips'])} approved clip(s) "
                       f"(one per episode): {[' '.join(c.get('hook') or []) for c in best]}")

@@ -47,7 +47,8 @@ def pick_intro(file, caption):
     return pool[int(hashlib.md5(file.encode()).hexdigest(), 16) % len(pool)]
 
 
-REACTORS = ["calm", "soft"]   # 27 Dec 2026, owner (screen recording): keep THIS avatar - the calm one, mouth closed
+# 30 Dec 2026, owner "yes": the same man in HD with natural expressions (factory/avatar_human.py).
+REACTORS = ["human"] if os.path.exists("reactor_human.mp4") else ["calm", "soft"]   # 27 Dec 2026, owner (screen recording): keep THIS avatar - the calm one, mouth closed
 
 
 def pick_reactor(file, caption, intro, last=None):
@@ -228,15 +229,17 @@ def end_card(path):
     im.save(path)
 
 
+def card(rv, out):
+    """30 Dec 2026: the avatar in a clean charcoal frame with a thin gold line, like the
+    covers. The old grain, muted colour, zoom and blurred sides made him look soft."""
+    return (f"[{rv}]fps={FPS},scale=780:780:flags=lanczos,crop=780:{RH - 40}:0:8,eq=contrast=1.02,"
+            f"pad=788:{RH - 32}:4:4:0xD4AF5C,pad={W}:{RH}:146:16:0x0E0E10,setsar=1[{out}]")
+
+
 def base(kv, rv, top, h):
     fy = KY + (608 - h) // 2
     return (f"color=c=black:s={W}x{H}:r={FPS}[bk];[{kv}]crop=1080:{h}:0:{top},setsar=1[k];"
-            f"[{rv}]fps={FPS},split[ra][rb];"
-            f"[ra]scale=1080:1080,crop=1080:{RH}:0:120,boxblur=24:3,eq=brightness=-0.10,setsar=1[rbg];"
-            # 21 Dec 2026 realism (owner yes): smaller face (780 wide), a slow handheld drift,
-            # the same soft grain and slightly muted colour as Kevin's real footage.
-            f"[rb]scale=840:840,crop=780:{RH - 40}:'30+9*sin(t*0.63)+4*sin(t*1.71)':'34+7*sin(t*0.47+1.3)+3*sin(t*1.33)',"
-            f"eq=saturation=0.88:contrast=0.96,noise=alls=7:allf=t,setsar=1[rfg];[rbg][rfg]overlay=150:20[r];"
+            f"{card(rv, 'r')};"
             f"[bk][k]overlay=0:{fy}:shortest=1[a];[a][r]overlay=0:{RY}:shortest=1[base]")
 
 
@@ -318,7 +321,7 @@ def make_pip(clip, file, caption, out, slot, last_reactor=None, titles=None):
     c = PIP_D + 40   # the face sits a little above the middle of the avatar frame
     fc = (f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[k];"
           f"[1:v]fps={FPS},scale=560:560,crop=430:430:75:15,scale={PIP_D}:{PIP_D},"
-          f"eq=saturation=0.9,format=rgba[rc];[2:v]format=gray,scale={PIP_D}:{PIP_D}[mk];"
+          f"format=rgba[rc];[2:v]format=gray,scale={PIP_D}:{PIP_D}[mk];"
           f"[rc][mk]alphamerge[rp];"
           f"[k][rp]overlay={PIP_X}:{PIP_Y}:shortest=1[a];[a][3:v]overlay={PIP_X}:{PIP_Y}[b];"
           f"[b][4:v]overlay=0:0:enable='gte(t,{kd - 3.6:.2f})',format=yuv420p[v];"

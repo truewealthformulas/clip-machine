@@ -12799,7 +12799,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-30T19:51",
+   "scheduled_at": "2026-12-30T17:34",
    "cta_keyword": "GOALS",
    "cta_variant": 55,
    "cover": "KT_MANIFESTING11--01_whybookfail_44s__coverP3.jpg",
@@ -15067,7 +15067,12 @@
    "caption": "Forget what you can get. Think about what helps the other person.\n\nKevin explains that when your mind is stuck on how to make more money, the focus stays on yourself. He says the emphasis has to be on the other person, and when the intention changes, everything falls into place.\n\nHis point: coming from genuine interest matters more than finding the perfect words. People don't care how much you know until they first know how much you care.\n\nWhere could you put the other person first this week?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #success #kevintrudeau",
    "bytes": 16699686,
    "done": false,
-   "status": {},
+   "status": {
+    "tiktok": "posted",
+    "youtube": "held - YouTube posts in the evening prime time",
+    "facebook": "held - Facebook limited to 2 a day",
+    "instagram": "held - Instagram reels go out 7 am - 1 pm New York (best hours)"
+   },
    "cta_kind": "question",
    "scheduled_at": "2026-12-30T16:43",
    "cta_keyword": "GOALS",
@@ -15091,7 +15096,13 @@
     "total_s": 37.4
    },
    "prem_v": 3,
-   "hd_avatar": 1
+   "hd_avatar": 1,
+   "posting": false,
+   "links": {
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7725218441195556104"
+   },
+   "caption_at_post": "Forget what you can get. Think about what helps the other person.\n\nKevin explains that when your mind is stuck on how to make more money, the focus stays on yourself. He says the emphasis has to be on the other person, and when the intention changes, everything falls into place.\n\nHis point: coming from genuine interest matters more than finding the perfect words. People don't care how much you know until they first know how much you care.\n\nWhere could you put the other person first this week?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #success #kevintrudeau",
+   "posted_at": "2026-12-30T17:06"
   },
   {
    "file": "KT_INFLUENCE/02_stutterertomaster_59s.mp4",
@@ -15169,7 +15180,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-30T20:56",
+   "scheduled_at": "2026-12-30T19:51",
    "cta_keyword": "GOALS",
    "cta_variant": 4,
    "t5_best": 3.4,
@@ -15372,7 +15383,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2026-12-30T16:43",
+   "scheduled_at": "2026-12-30T17:51",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 4.4,
@@ -15528,7 +15539,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-30T21:18",
+   "scheduled_at": "2026-12-30T20:56",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 20.4,
@@ -15608,7 +15619,7 @@
    "style": "T5",
    "cover": "KT_HABITS2--01_mussels_63s__coverP3.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-12-30T21:28",
+   "scheduled_at": "2026-12-30T21:18",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "cine_cover": 20,
@@ -15780,7 +15791,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-30T17:34",
+   "scheduled_at": "2026-12-30T18:58",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 18.5,
@@ -15985,7 +15996,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-30T16:43",
+   "scheduled_at": "2026-12-30T17:51",
    "cta_keyword": "GOALS",
    "cta_variant": 5,
    "t5_best": 45.7,
@@ -16096,7 +16107,10 @@
    "tiktok_file": "KT_MEDITATION5--01_attitudemoney_66s__tt.mp4",
    "ig_file": "KT_MEDITATION5--01_attitudemoney_66s__ig.mp4",
    "yt_file": "KT_MEDITATION5--01_attitudemoney_66s__yt.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "scheduled_at": "2026-12-30T21:28",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   }
  ],
  "replan_v": 3

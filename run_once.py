@@ -23,6 +23,7 @@ the files are.
 """
 import json
 import os
+import re
 import sys
 import time
 
@@ -168,6 +169,13 @@ def main():
             log(f"prime time: {sw} strong clip(s) moved to the evening slots")
     except Exception as e:
         log(f"prime time skipped: {e}")
+
+    try:
+        mf = method_first(man, engine)
+        if mf:
+            log(f"how-to first: {mf} clip(s) moved to the Instagram hours")
+    except Exception as e:
+        log(f"how-to first skipped: {e}")
 
     idxs, moved = engine.due_clips(man)
     if dry:
@@ -501,6 +509,48 @@ def prime_time(man, engine, poster):
     return moved
 
 
+METHOD = re.compile(r"\bhow to\b|^\W*how\b|\bmethods?\b|\bsteps?\b|\bformula\b|\btechnique|\brules?\b|\brecipe\b|"
+                    r"\bexercise\b|\bmanifest\b", re.I)
+
+
+def is_method(c, hooks={}):
+    """Does this clip teach something you can do? Read from the title, the hook and the first caption line."""
+    if not hooks:
+        hooks["-"] = ""
+        for v in json.load(open(os.path.join(HERE, "factory", "kt_series.json"))).values():
+            for k in v.get("clips", []):
+                hooks[(v.get("brand"), k.get("slug"))] = " ".join(k.get("hook") or [])
+    brand, name = c["file"].split("/", 1)
+    slug = re.sub(r"^\d+_(?:\d+_)?|_\d+s\.mp4$", "", name)
+    r = c.get("react") if isinstance(c.get("react"), dict) else {}
+    lines = [str(r.get("title") or ""), str(r.get("hook") or ""), hooks.get((brand, slug), ""),
+             (c.get("caption") or "").strip().split("\n")[0]]
+    return any(METHOD.search(x) for x in lines)
+
+
+def method_first(man, engine):
+    """HOW-TO CLIPS TAKE THE INSTAGRAM HOURS (30 Dec 2026, owner: "yes"). The giant reels
+    on the big Kevin fan pages teach a method. Each such clip swaps places with the
+    clip holding the next slot inside IG_WINDOWS. Only slots 20+ minutes ahead move."""
+    from datetime import datetime, timedelta
+    soon = (engine.now_local().replace(tzinfo=None) + timedelta(minutes=20)).strftime("%Y-%m-%dT%H:%M")
+    idx = [i for i, c in enumerate(man["clips"])
+           if (c.get("scheduled_at") or "")[:16] > soon and not c.get("posted_at") and not c.get("done")
+           and not c.get("posting") and not c.get("retry_only") and int(c.get("react_v") or 2) >= 2]
+    idx.sort(key=lambda i: man["clips"][i]["scheduled_at"])
+    morning = [i for i in idx if ig_window_ok(datetime.strptime(man["clips"][i]["scheduled_at"][:16], "%Y-%m-%dT%H:%M"))]
+    waiting = [i for i in idx if i not in morning and is_method(man["clips"][i])]
+    free = [i for i in morning if not is_method(man["clips"][i])]
+    moved = 0
+    for i, j in zip(waiting, free):
+        a, b = man["clips"][i], man["clips"][j]
+        a["scheduled_at"], b["scheduled_at"] = b["scheduled_at"], a["scheduled_at"]
+        moved += 1
+    if moved:
+        engine.save(man)
+    return moved
+
+
 def ig_prime_hold(ig, now, cap):
     """21 Dec 2026, owner yes: Instagram's 3 daily spots were all used by
     mid-afternoon, so prime time (7-10 pm New York) was never tested. Before
@@ -585,8 +635,8 @@ def ig_backfill_pick(man):
             continue
         if c["file"].split("/", 1)[0] in bad_brands:
             continue
-        cands.append((1 if c.get("react_v") else 0, c.get("scheduled_at") or "", i))
-    return max(cands)[2] if cands else None
+        cands.append((1 if c.get("react_v") else 0, 1 if is_method(c) else 0, c.get("scheduled_at") or "", i))
+    return max(cands)[-1] if cands else None
 
 
 if __name__ == "__main__":

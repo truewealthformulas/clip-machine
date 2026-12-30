@@ -1225,15 +1225,20 @@ def instagram(path, caption, public_url, clip=None, trial=False):
         r = requests.post(f"https://graph.facebook.com/v21.0/{ig}/media", timeout=T,
                           data=body)
         d = _j(r)
-    if not d.get("id") and body.get("cover_url"):   # cover refused: keep the label, drop the cover
-        body.pop("cover_url", None)
-        r = requests.post(f"https://graph.facebook.com/v21.0/{ig}/media", timeout=T,
-                          data=body)
-        d = _j(r)
-    if not d.get("id") and body.get("trial_params"):   # trial refused: post it as an ordinary reel
+    # 29 Dec 2026: the trial goes FIRST. The account's trials are refused, and the cover
+    # used to be dropped before the trial was - so every reel went out with a plain
+    # video frame on the grid instead of its designed cover.
+    if not d.get("id") and body.get("trial_params"):
+        print(f"  instagram: trial refused ({str(d)[:160]}) - ordinary reel, cover kept", flush=True)
         body.pop("trial_params", None)
         body["share_to_feed"] = "true"
         trial = False
+        r = requests.post(f"https://graph.facebook.com/v21.0/{ig}/media", timeout=T,
+                          data=body)
+        d = _j(r)
+    if not d.get("id") and body.get("cover_url"):   # cover refused: keep the label, drop the cover
+        print(f"  instagram: COVER refused ({str(d)[:200]}) - retried without it", flush=True)
+        body.pop("cover_url", None)
         r = requests.post(f"https://graph.facebook.com/v21.0/{ig}/media", timeout=T,
                           data=body)
         d = _j(r)

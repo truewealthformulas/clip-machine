@@ -43,7 +43,7 @@ jobs:
           q = [c for c in json.load(open("../state/manifest.json"))["clips"] if c.get("react") and not c.get("hd_avatar")
                and not c.get("done") and not c.get("posted_at")
                and not str((c.get("status") or {}).get("instagram", "")).startswith("posted")
-               and (c["react"].get("layout") or "full") == "full" and c["react"].get("reactor") != "human"]
+               and (c["react"].get("layout") or "full") == "full" and c["react"].get("reactor") not in (None, "human")]
           q.sort(key=lambda c: c.get("scheduled_at") or "9")
           print("\n".join(c["file"] for c in q[:int(os.environ["COUNT"] or 1)]))
           PY
@@ -68,6 +68,8 @@ jobs:
           for c in m["clips"]:
               if c["file"] in d:
                   c["bytes"] = d[c["file"]]; c["hd_avatar"] = 1; c["react"]["reactor"] = "human"
+                  if int(c.get("react_v") or 2) < 2:   # was held only because of the old avatar
+                      c["react_v"] = 2; c["scheduled_at"] = None
           json.dump(m, open(p, "w"), indent=1, ensure_ascii=True)
           PY
             git add state/manifest.json; git diff --staged --quiet && exit 0

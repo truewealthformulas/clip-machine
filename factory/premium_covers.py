@@ -290,7 +290,7 @@ def main(mode, n):
         return float((ref @ (e / (np.linalg.norm(e) or 1))).max())
     man = json.load(open(MAN))
     q = [c for c in man["clips"] if not c.get("posted_at") and not c.get("done")
-         and c.get("file", "").startswith("KT_") and c.get("cover") and c.get("prem_v") != V]
+         and c.get("file", "").startswith("KT_") and c.get("prem_v") != V]
     q = sorted(q, key=lambda c: c.get("scheduled_at") or "9")[:n]
     os.makedirs(OUT, exist_ok=True)
     print(f"premium covers: {len(q)} clip(s)")
@@ -304,9 +304,9 @@ def main(mode, n):
             print("  no safe words, old cover stays:", c["file"]); continue
         with tempfile.TemporaryDirectory() as td:
             v = os.path.join(td, "v.mp4")
-            if gh("release", "download", "media", "-p", a + "__tt.mp4", "-O", v).returncode:
-                print("  no clean cut, old cover stays:", c["file"]); continue
-            b = best_frame(v, kevin)
+            # 29 Dec: a clip without its clean cut gets Kevin on stage, so no reel
+            # goes out without the club's cover.
+            b = None if gh("release", "download", "media", "-p", a + "__tt.mp4", "-O", v).returncode else best_frame(v, kevin)
         if not b:
             b = stage(turn)
             turn += 1

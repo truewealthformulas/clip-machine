@@ -647,6 +647,8 @@ def ig_backfill_pick(man):
             continue
         if c["file"].split("/", 1)[0] in bad_brands:
             continue
+        if "__coverP" not in str(c.get("cover") or ""):
+            continue                     # 31 Dec 2026 (owner: "no cover"): its club cover comes first
         cands.append((1 if c.get("react_v") else 0, 1 if is_method(c) else 0, c.get("scheduled_at") or "", i))
     return max(cands)[-1] if cands else None
 

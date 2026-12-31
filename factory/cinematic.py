@@ -1137,6 +1137,10 @@ def ig_wrap(tt, hook, dst, card_secs=2.5):
     shutil.rmtree(tmp, ignore_errors=True)
 
 
+SPOKEN_HEALTH = re.compile(r"\bcancer|\btumou?r|\bdiabet|\bdiseases?\b|\bcure[sd]?\b|\bchemo|\bherpes\b|(?<!great )\bdepress(ed|ion)\b|"
+                           r"\banti-?depress|\blithium\b|\bmedications?\b|\bdrug compan|\bpharma|\billness|\bdeficienc", re.I)
+
+
 def cmd_one(f):
     os.makedirs(OUT, exist_ok=True)
     sys.path.insert(0, K)
@@ -1170,6 +1174,20 @@ def cmd_one(f):
                 json.dump({"file": f, "score": score}, fh)
             print(f"cinematic {f}: DROPPED - no clear point (score {score}/10)", flush=True)
             return
+    # 31 Dec 2026: the window above can be longer than the part the clipper checked, so what
+    # Kevin SAYS is read again here. Illness, cures and medicines never go out.
+    try:
+        import kt_render as _kr
+        said = " ".join(t for x, y, t in _kr.burn.parse_srt(srt) if y > t_in and x < t_out)
+        bad = SPOKEN_HEALTH.search(said)
+    except Exception as e:
+        print(f"  spoken-words check unavailable ({type(e).__name__}: {e})", flush=True)
+        bad = None
+    if bad:
+        with open(os.path.join(OUT, ("DROPTT__" if TT_ONLY else "DROP__") + f.replace("/", "--") + ".json"), "w") as fh:
+            json.dump({"file": f, "score": 0}, fh)
+        print(f"cinematic {f}: DROPPED - illness or medicine in the spoken words ({bad.group(0)})", flush=True)
+        return
     phrases = []
     try:
         import kt_words

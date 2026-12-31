@@ -16625,7 +16625,9 @@
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "ig_full": "KT_MEDITATION5--01_attitudemoney_66s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_MEDITATION5--01_attitudemoney_66s__ytw.mp4",
+   "yt_secs": 65.2
   },
   {
    "file": "KT_DEBT5/01_underfive_37s.mp4",
@@ -16981,7 +16983,9 @@
    "yt_file": "KT_PRAYER9--02_truthinadvance_32s__yt.mp4",
    "cine_v": 20,
    "ig_full": "KT_PRAYER9--02_truthinadvance_32s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_PRAYER9--02_truthinadvance_32s__ytw.mp4",
+   "yt_secs": 34.7
   }
  ],
  "replan_v": 3

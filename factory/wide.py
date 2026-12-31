@@ -92,7 +92,7 @@ def point_end(p):
     return s[-1] if s and d - 6 <= s[-1] <= d - 2 else d - 3.6
 
 
-def make(src, c, out, hooks):
+def make(src, c, out, hooks, cta=True):
     r = c.get("react") if isinstance(c.get("react"), dict) else {}
     if c.get("react_v"):                       # avatar version: skip his spoken opening
         top, h = T.KY, 608
@@ -104,6 +104,8 @@ def make(src, c, out, hooks):
         t0, end = 0.0, point_end(src)
     title = title_for(c, hooks)
     layer(title, "_wt.png"); layer("", "_wc.png", cta=True)
+    if not cta:                                # YouTube: nobody answers comments with a message there
+        T.Image.new("RGBA", (T.W, T.H), (0, 0, 0, 0)).save("_wc.png")
     kd = end - t0
     fc = (f"color=c=black:s={T.W}x{T.H}:r={T.FPS}[bk];[0:v]crop=1080:{h}:0:{top},setsar=1,fps={T.FPS},setpts=PTS-STARTPTS[k];"
           f"[bk][k]overlay=0:{TOP + (608 - h) // 2}:shortest=1[a];[a][1:v]overlay=0:0[b];"

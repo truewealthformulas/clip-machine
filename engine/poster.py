@@ -969,7 +969,10 @@ def yt_desc(caption):
     else:
         out += ["", "\U0001F3A7 Kevin's free audiobook: the link is on my channel page."]
     if tags:
-        out += ["", tags[-1]]
+        # 31 Dec 2026: YouTube shows the first 3 tags above the title. Kevin's name first, then
+        # the topics; "#ad" (we earn from the link) stays, as the last one.
+        t = [x for x in tags[-1].split() if x.lower() not in ("#ad", "#kevintrudeau")][:3]
+        out += ["", " ".join(["#KevinTrudeau"] + t + ["#ad"])]
     return "\n".join(out)
 
 

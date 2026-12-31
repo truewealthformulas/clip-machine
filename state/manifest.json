@@ -10236,7 +10236,8 @@
    },
    "prem_v": 3,
    "ig_file": "KT_MINDSET53--01_halfinchfromground_54s__igw.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "ig_full_point": 74.9
   },
   {
    "file": "KT_MINDSET54/01_pigsinging_35s.mp4",
@@ -10281,7 +10282,8 @@
    },
    "prem_v": 3,
    "ig_file": "KT_MINDSET54--01_pigsinging_35s__igw.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "ig_full_point": 62.9
   },
   {
    "file": "KT_MINDSET54/02_sevenyears_49s.mp4",
@@ -10481,7 +10483,8 @@
    },
    "prem_v": 3,
    "ig_file": "KT_MEMORY8--02_bikeswim_34s__igw.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "ig_full_point": 41.4
   },
   {
    "file": "KT_SUCCESS59/01_factsareopinions_35s.mp4",

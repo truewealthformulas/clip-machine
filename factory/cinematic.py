@@ -926,6 +926,13 @@ def point_window(srt, t_in, t_out):
         b += 1
         while b + 1 < len(cues) and not cues[b][2].rstrip().endswith((".", "?", "!")):
             b += 1
+    # 31 Dec 2026: the model often picks more than it was allowed. Too long -> back to the last
+    # whole sentence that fits (never shorter than PW_MIN).
+    if cues[b][1] - cues[a][0] > PW_MAX + 2:
+        fit = [i for i in range(a, b) if PW_MIN <= cues[i][1] - cues[a][0] <= PW_MAX
+               and cues[i][2].rstrip().endswith((".", "?", "!"))]
+        if fit:
+            b = fit[-1]
     new_in, new_out = cues[a][0] - 0.15, cues[b][1] + 0.35
     if new_out - new_in > MAX_LEN - R.T5_CTA:
         new_out = new_in + MAX_LEN - R.T5_CTA

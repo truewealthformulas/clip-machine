@@ -22,7 +22,7 @@ YT = os.environ.get("FULL_FOR") == "yt"
 
 def short(c):
     if YT:
-        if not c.get("cine_v") or c.get("yt_wide") or c.get("dropped") or not c.get("file", "").startswith("KT_"):
+        if not c.get("cine_v") or c.get("yt_secs") or c.get("dropped") or not c.get("file", "").startswith("KT_"):
             return False
         if c.get("react_v") and int(c["react_v"]) < 2:
             return False
@@ -85,6 +85,8 @@ def save(d):
         r = rows.get(c["file"])
         if r and short(c):
             c["yt_wide" if YT else "ig_full_point"] = c["file"].replace("/", "--")[:-4] + "__ytw.mp4" if YT else r["secs"]
+            if YT:
+                c["yt_secs"] = r["secs"]
             n += 1
             if r.get("bytes"):
                 c["bytes"] = r["bytes"]

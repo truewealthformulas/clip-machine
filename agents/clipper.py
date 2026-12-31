@@ -191,7 +191,8 @@ COLD = re.compile(r"alien|brotherhood|secret societ|ritual|prayer|pray|karma|eli
                   r"control|program you|banned|censored|exposes|disclosure", re.I)
 
 
-SPOKEN_HEALTH = re.compile(r"\bcancer|\btumou?r|\bdiabet|\bdiseases?\b|\bcure[sd]?\b|\bchemo|\bherpes\b", re.I)
+SPOKEN_HEALTH = re.compile(r"\bcancer|\btumou?r|\bdiabet|\bdiseases?\b|\bcure[sd]?\b|\bchemo|\bherpes\b|(?<!great )\bdepress(ed|ion)\b|"
+                           r"\banti-?depress|\blithium\b|\bmedications?\b|\bdrug compan|\bpharma|\billness|\bdeficienc", re.I)
 
 # 30 Dec 2026: the reels that explode on the big fan pages teach a method.
 METHOD = re.compile(r"\bhow\b|\bmethod\b|\bsteps?\b|\bformula\b|\btechnique\b|\bmanifest\b", re.I)

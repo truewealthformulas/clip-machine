@@ -1070,6 +1070,10 @@ def youtube(path, caption, public_url, clip=None):
                 print(f"  youtube: short cut not used ({type(e).__name__}: {str(e)[:120]})", flush=True)
                 if wide:
                     path = orig
+    # 31 Dec 2026, owner: "in youtube we dont need the avatar, only normal videos". Last lock:
+    # no avatar-free file (or its download failed) -> wait, never the avatar version.
+    if not is_wide and int((clip or {}).get("react_v") or 0) and os.environ.get("YT_AVATAR", "0") != "1":
+        return "held - YouTube only gets videos without the avatar"
     if not is_wide:
         path = _yt_trim(path)
     (cid, secret, refresh), missing = _cfg(

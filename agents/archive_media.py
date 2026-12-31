@@ -52,6 +52,8 @@ def stale(clips):
             out += [a + "__ig.mp4", a + "__igw.mp4"]
         if OK.match(str(st.get("youtube") or "")) or (c.get("react_v") and not c.get("yt_file")):
             out.append(a + "__yt.mp4")
+        if OK.match(str(st.get("youtube") or "")):
+            out.append(a + "__ytw.mp4")
     return out
 
 

@@ -962,7 +962,12 @@ def yt_desc(caption):
     # 26 Dec 2026, owner "yes do all": a cleaner description - the first two lines
     # of the clip (hook + the idea), then the free audiobook once.
     out = [l for l in out if l.strip()][:2]
-    out += ["", "\U0001F3A7 FREE audiobook - Kevin Trudeau's Your Wish Is Your Command: " + YT_FREE_URL]
+    # 31 Dec 2026: the same affiliate address under 300+ Shorts reads as mass posting, and
+    # links under a Short cannot be tapped anyway. The channel page carries it.
+    if os.environ.get("YT_DESC_URL", "0") == "1":
+        out += ["", "\U0001F3A7 FREE audiobook - Kevin Trudeau's Your Wish Is Your Command: " + YT_FREE_URL]
+    else:
+        out += ["", "\U0001F3A7 Kevin's free audiobook: the link is on my channel page."]
     if tags:
         out += ["", tags[-1]]
     return "\n".join(out)
@@ -975,6 +980,48 @@ def ai_label(clip):
     return bool((clip or {}).get("react_v")) or os.environ.get("AI_LABEL_ALL") == "1"
 
 
+def _yt_wide(path, mx=58.0):
+    """31 Dec 2026, owner: 5 a day on YouTube, "look for a solution". The wide Instagram video
+    (Kevin from second 0, no avatar) becomes the Short: the whole point, or up to the last
+    pause before 58 s (over 60 s Content ID can block a Short). The "Comment AUDIO" line is
+    painted over - nobody answers comments with a message on YouTube."""
+    ff = _ffmpeg()
+    log = subprocess.run([ff, "-hide_banner", "-i", path, "-af", "silencedetect=noise=-32dB:d=0.25",
+                          "-f", "null", "-"], capture_output=True, text=True, timeout=180).stderr
+    m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", log)
+    dur = int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3))
+    end = dur
+    if dur > mx:
+        s = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
+        e = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
+        # the longest pause in the last stretch is the likeliest end of a sentence
+        c = [(b - a, (a + b) / 2) for a, b in zip(s, e) if 40 <= (a + b) / 2 <= mx]
+        end = max(c)[1] if c else mx
+    out = os.path.splitext(path)[0] + "__ytw.mp4"
+    subprocess.run([ff, "-v", "error", "-y", "-i", path, "-t", f"{end:.2f}",
+                    "-vf", "drawbox=x=0:y=1286:w=1080:h=634:color=black:t=fill",
+                    "-af", f"afade=t=out:st={max(0, end - 0.3):.2f}:d=0.3",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out], check=True, timeout=900)
+    return out
+
+
+def _plan_title(clip):
+    """The clip's own "How ..." title from the plan (factory/kt_series.json), or ""."""
+    try:
+        brand, name = clip["file"].split("/", 1)
+        slug = re.sub(r"^\d+_(?:\d+_)?|_\d+s\.mp4$", "", name)
+        p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "factory", "kt_series.json")
+        for v in json.load(open(p)).values():
+            if v.get("brand") == brand:
+                for k in v.get("clips", []):
+                    if k.get("slug") == slug:
+                        return " ".join(k.get("hook") or []).strip()
+    except Exception:
+        pass
+    return ""
+
+
 def youtube(path, caption, public_url, clip=None):
     """Uploads the 59-second cut when one exists, otherwise the full clip.
 
@@ -984,6 +1031,7 @@ def youtube(path, caption, public_url, clip=None):
     blocks outright. The identical file posts fine to Instagram, Facebook and
     TikTok, so the fix belongs here and nowhere else - one platform, one rule.
     """
+    orig, is_wide = path, False
     yt = os.path.splitext(path)[0] + "__yt59" + os.path.splitext(path)[1]
     cover = os.path.splitext(path)[0] + "__thumb.jpg"
     if os.path.exists(yt):
@@ -996,7 +1044,14 @@ def youtube(path, caption, public_url, clip=None):
         # 6 Dec 2026: the editorial short (yt_file) first - the look of the best
         # Shorts; the TikTok full-screen cut only when there is none.
         alt = (clip or {}).get("yt_file") or (clip or {}).get("tiktok_file")
-        if int((clip or {}).get("react_v") or 0) >= 2:
+        # yt_wide: a complete point of 30-57 s (factory/full_cut.py, FULL_FOR=yt); until it
+        # is there, the Instagram video cut at a pause.
+        wide = (clip or {}).get("yt_wide") or ((clip or {}).get("ig_file") if (clip or {}).get("ig_look") == "wide" else None)
+        if os.environ.get("YT_WIDE", "1") != "1":
+            wide = None
+        if wide:
+            alt = wide
+        elif int((clip or {}).get("react_v") or 0) >= 2:
             alt = None   # 26 Dec 2026: the avatar version IS the YouTube Short (short, ours)
         if alt and public_url and "/" in public_url:
             try:
@@ -1006,9 +1061,14 @@ def youtube(path, caption, public_url, clip=None):
                     with open(p2, "wb") as fh:
                         fh.write(rr.content)
                     path = p2
-            except Exception:
-                pass
-    path = _yt_trim(path)
+                    if wide:
+                        path, is_wide = _yt_wide(p2), True
+            except Exception as e:
+                print(f"  youtube: short cut not used ({type(e).__name__}: {str(e)[:120]})", flush=True)
+                if wide:
+                    path = orig
+    if not is_wide:
+        path = _yt_trim(path)
     (cid, secret, refresh), missing = _cfg(
         "YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN",
         brand=brand_of(clip))
@@ -1029,6 +1089,8 @@ def youtube(path, caption, public_url, clip=None):
     st = ((clip or {}).get("react") or {}).get("title") if isinstance((clip or {}).get("react"), dict) else None
     if st and 2 <= len(st.split()) <= 8:
         title = (st.strip() + " #Shorts")[:95]   # 26 Dec 2026: the short curiosity title
+    if is_wide and 3 <= len(_plan_title(clip).split()) <= 10:
+        title = (_plan_title(clip) + " | Kevin Trudeau")[:95]     # what people search for
     # 26 Dec 2026: Studio showed Shorts uploaded twice. Ask YouTube itself for the
     # channel's last 50 uploads and never post a title that is already there.
     try:
@@ -1050,7 +1112,7 @@ def youtube(path, caption, public_url, clip=None):
                         "categoryId": "22"},
             "status": {"privacyStatus": "public", "madeForKids": False,
                        "selfDeclaredMadeForKids": False}}
-    if ai_label(clip):                       # 18 Dec 2026: AI reactor -> altered/synthetic disclosure
+    if ai_label(clip) and not is_wide:       # the wide cut has no avatar in it.  18 Dec 2026: AI reactor -> altered/synthetic disclosure
         body["status"]["containsSyntheticMedia"] = True
     init = requests.post(
         "https://www.googleapis.com/upload/youtube/v3/videos",

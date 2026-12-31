@@ -39,6 +39,22 @@ def assets(tag):
     return rid, {n: (i, int(s)) for i, n, s in (l.split("\t") for l in out.splitlines() if l.strip())}
 
 
+def stale(clips):
+    """31 Dec 2026: 989 of 1,000 files. Single files nobody will ask for again, even when
+    the clip still waits for another platform: older cover versions once the club cover is
+    in place, and the Instagram / YouTube copy after that platform posted it."""
+    out = []
+    for c in clips:
+        a, st = c["file"].replace("/", "--")[:-4], c.get("status") or {}
+        if "__coverP3" in str(c.get("cover") or ""):
+            out += [f"{a}__cover{x}.jpg" for x in ("", *range(12, 21), "P1", "P2")]
+        if OK.match(str(st.get("instagram") or "")):
+            out += [a + "__ig.mp4", a + "__igw.mp4"]
+        if OK.match(str(st.get("youtube") or "")) or (c.get("react_v") and not c.get("yt_file")):
+            out.append(a + "__yt.mp4")
+    return out
+
+
 def main():
     man = json.load(open(os.path.join(ROOT, "state", "manifest.json")))
     _, media = assets("media")
@@ -58,7 +74,7 @@ def main():
             move += names
         else:
             keep.update(names)
-    move = [n for n in dict.fromkeys(move) if n in media and n not in keep]
+    move = [n for n in dict.fromkeys(stale(man.get("clips", [])) + move) if n in media and n not in keep]
     print(f"media has {len(media)} files; {len(move)} belong to finished clips; "
           f"archive has {len(arch)}")
     if DRY:

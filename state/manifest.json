@@ -15790,7 +15790,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-31T12:13",
+   "scheduled_at": "2027-01-01T10:20",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 20.4,
@@ -15815,7 +15815,8 @@
    "prem_v": 3,
    "hd_avatar": 1,
    "ig_full": "KT_MANIFESTING43--01_waterfrequencyexperiment_54s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "hold_until": "2027-01-01T10:20"
   },
   {
    "file": "KT_MANIFESTING44/01_magicofsuccess_41s.mp4",

@@ -4513,7 +4513,7 @@
    "t5_v": 4,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MONEY--01_richbuyhomes_35s__cover.jpg",
+   "cover": "KT_MONEY--01_richbuyhomes_35s__coverP3.jpg",
    "cover_v": 4,
    "posting": false,
    "links": {
@@ -4534,7 +4534,8 @@
     "hook": "Why do wealthy buyers pay cash for their homes?",
     "kevin_s": 33.8,
     "total_s": 38.5
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_READING/92_knowdontdo_33s.mp4",
@@ -5916,7 +5917,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MEDITATION3--01_thoughtsok_39s__cover13.jpg",
+   "cover": "KT_MEDITATION3--01_thoughtsok_39s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 13,
    "tiktok_file": "KT_MEDITATION3--01_thoughtsok_39s__tt.mp4",
@@ -5933,7 +5934,8 @@
    "agent_retried": [
     "facebook",
     "youtube"
-   ]
+   ],
+   "prem_v": 3
   },
   {
    "file": "KT_MONEY7/01_chinastarving_35s.mp4",
@@ -6104,7 +6106,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MEMORY3--01_businessmemory_44s__cover13.jpg",
+   "cover": "KT_MEMORY3--01_businessmemory_44s__coverP3.jpg",
    "cover_v": 4,
    "tiktok_file": "KT_MEMORY3--01_businessmemory_44s__tt.mp4",
    "cine_v": 13,
@@ -6119,7 +6121,8 @@
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/45",
    "agent_retried": [
     "facebook"
-   ]
+   ],
+   "prem_v": 3
   },
   {
    "file": "KT_MINDSET36/01_fillglass_47s.mp4",
@@ -6140,7 +6143,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MINDSET36--01_fillglass_47s__cover13.jpg",
+   "cover": "KT_MINDSET36--01_fillglass_47s__coverP3.jpg",
    "cover_v": 4,
    "tiktok_file": "KT_MINDSET36--01_fillglass_47s__tt.mp4",
    "cine_v": 13,
@@ -6156,7 +6159,8 @@
     "facebook",
     "youtube"
    ],
-   "caption_at_post": "The glass is neither half full nor half empty.\n\nKevin Trudeau starts with a TV character who is broke and simply says he is \"illiquid.\" That is reframing: changing how you describe your situation so you can act on it.\n\nThen he gives the classic glass test. A true millionaire mindset says it doesn't matter whether the glass is half full or half empty, because you can always fill it up.\n\nWhen did you last reframe a problem instead of complaining about it?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #wealth"
+   "caption_at_post": "The glass is neither half full nor half empty.\n\nKevin Trudeau starts with a TV character who is broke and simply says he is \"illiquid.\" That is reframing: changing how you describe your situation so you can act on it.\n\nThen he gives the classic glass test. A true millionaire mindset says it doesn't matter whether the glass is half full or half empty, because you can always fill it up.\n\nWhen did you last reframe a problem instead of complaining about it?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #wealth",
+   "prem_v": 3
   },
   {
    "file": "KT_MANIFESTING9/01_howwillpresent_40s.mp4",
@@ -6230,7 +6234,7 @@
    "scheduled_at": "2026-11-19T09:20",
    "cta_keyword": "GOALS",
    "cta_variant": 1,
-   "cover": "KT_READING4--01_muskhabit_38s__cover14.jpg",
+   "cover": "KT_READING4--01_muskhabit_38s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 14,
    "tiktok_file": "KT_READING4--01_muskhabit_38s__tt.mp4",
@@ -6244,7 +6248,8 @@
    },
    "caption_at_post": "The richest man alive does one thing five days a week.\n\nKevin Trudeau says Elon Musk blocks out one hour a day, five days a week, for one thing. It isn't a meeting or a trade.\n\nHe says it's probably the most important thing Elon does. Kevin warns that once you hear what it is, you may wish he hadn't told you, because it's so simple.\n\nWhat is one simple thing you know you should do daily but don't?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #wealth #success #kevintrudeau",
    "posted_at": "2026-11-19T09:25",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/47"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/47",
+   "prem_v": 3
   },
   {
    "file": "KT_ADVERSITY14/01_turnaround_46s.mp4",
@@ -6264,7 +6269,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ADVERSITY14--01_turnaround_46s__cover13.jpg",
+   "cover": "KT_ADVERSITY14--01_turnaround_46s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 13,
    "cine_v": 16,
@@ -6283,7 +6288,8 @@
     "hook": "He lost his business, then decided the story would not end there.",
     "kevin_s": 30.7,
     "total_s": 35.3
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_SUCCESS26/01_ninetofive_51s.mp4",
@@ -6304,7 +6310,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_SUCCESS26--01_ninetofive_51s__cover14.jpg",
+   "cover": "KT_SUCCESS26--01_ninetofive_51s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 14,
    "tiktok_file": "KT_SUCCESS26--01_ninetofive_51s__tt.mp4",
@@ -6316,7 +6322,8 @@
    },
    "caption_at_post": "A great life and a billionaire's life are not the same thing.\n\nKevin Trudeau talks about his own dad. He worked nine to five and had bowling nights, cards with the family and fishing on weekends. Kevin calls it a great, great life.\n\nBut he says that level of success doesn't leave every night and weekend free. A balanced life isn't bad. It's a choice with a trade-off. Kevin says being ruthless means being ruthless with yourself: commitment, persistence and determination.\n\nWhat are you willing to trade for the life you want?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #wealth #success #kevintrudeau",
    "posted_at": "2026-11-19T12:58",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/48"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/48",
+   "prem_v": 3
   },
   {
    "file": "KT_MONEY9/01_joneses_38s.mp4",
@@ -6424,7 +6431,9 @@
    },
    "caption_at_post": "Too afraid to speak, then holding the mic a year later.\n\nKevin Trudeau describes members who could not imagine telling their story on stage. The fear of public speaking felt overwhelming, and they entered rooms like wallflowers who never wanted to meet anyone.\n\nHe says that a year or two later some of them are on stage, talking about how their self-image and confidence have changed. They describe feeling heard, having more friends and feeling better about themselves.\n\nWhat would you say if you had the stage for one minute?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #confidence #mindset #kevintrudeau",
    "posted_at": "2026-11-19T19:36",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/51"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/51",
+   "cover": "KT_MINDSET39--01_wallflowerstage_50s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_ATTITUDE4/01_fordv8_36s.mp4",
@@ -6445,7 +6454,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ATTITUDE4--01_fordv8_36s__cover14.jpg",
+   "cover": "KT_ATTITUDE4--01_fordv8_36s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 14,
    "tiktok_file": "KT_ATTITUDE4--01_fordv8_36s__tt.mp4",
@@ -6457,7 +6466,8 @@
    },
    "caption_at_post": "Every engineer said it couldn't be done. Henry Ford wanted it anyway.\n\nKevin explains how the brilliant engineers called the V8 engine impossible, because on paper the mechanics and ratios didn't work.\n\nHenry Ford said he didn't know much about engineering, but he knew he wanted that engine. He gave the team six weeks to deliver it, and Kevin says the result transformed the automotive industry.\n\nWhich of your \"facts\" would you test if you kept your eye on what you want?\n\n#ad #success #mindset #kevintrudeau",
    "posted_at": "2026-11-20T16:39",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/52"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/52",
+   "prem_v": 3
   },
   {
    "file": "KT_ATTITUDE4/02_dailyattitude_53s.mp4",
@@ -6478,7 +6488,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ATTITUDE4--02_dailyattitude_53s__cover15.jpg",
+   "cover": "KT_ATTITUDE4--02_dailyattitude_53s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 15,
    "tiktok_file": "KT_ATTITUDE4--02_dailyattitude_53s__tt.mp4",
@@ -6490,7 +6500,8 @@
    },
    "caption_at_post": "One question, asked every day, changed how Kevin worked.\n\nKevin explains that he kept asking himself whether his attitude was right today. He repeated it again and again, and says he was determined to reach the goal no matter how many obstacles showed up.\n\nAs he worked on his attitude, he says the facts that told him it couldn't be done began to fall away. His takeaway is that the universe will yield and bend to your will.\n\nWhat would change if you asked yourself that question every morning?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #habits #success #mindset",
    "posted_at": "2026-11-23T08:20",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/76"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/76",
+   "prem_v": 3
   },
   {
    "file": "KT_BELIEF/01_selfdoubtprogram_43s.mp4",
@@ -6510,7 +6521,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_BELIEF--01_selfdoubtprogram_43s__cover.jpg",
+   "cover": "KT_BELIEF--01_selfdoubtprogram_43s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 16,
    "scheduled_at": "2026-12-01T09:54",
@@ -6528,7 +6539,8 @@
     "hook": "Who first told you that you couldn't do it?",
     "kevin_s": 33.8,
     "total_s": 36.8
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MINDSET40/01_blessenemies_40s.mp4",
@@ -6587,7 +6599,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MINDSET40--01_noteasy_33s__cover14.jpg",
+   "cover": "KT_MINDSET40--01_noteasy_33s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 14,
    "cine_v": 16,
@@ -6606,7 +6618,8 @@
     "hook": "Easy is the wrong word for success. Kevin has a better one.",
     "kevin_s": 33.5,
     "total_s": 36.6
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MONEY10/01_letgooutcome_58s.mp4",
@@ -6627,7 +6640,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MONEY10--01_letgooutcome_58s__cover15.jpg",
+   "cover": "KT_MONEY10--01_letgooutcome_58s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 15,
    "tiktok_file": "KT_MONEY10--01_letgooutcome_58s__tt.mp4",
@@ -6642,7 +6655,8 @@
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/75",
    "agent_retried": [
     "facebook"
-   ]
+   ],
+   "prem_v": 3
   },
   {
    "file": "KT_MONEY10/02_gurusnever_51s.mp4",
@@ -6663,7 +6677,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MONEY10--02_gurusnever_51s__cover14.jpg",
+   "cover": "KT_MONEY10--02_gurusnever_51s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 14,
    "tiktok_file": "KT_MONEY10--02_gurusnever_51s__tt.mp4",
@@ -6675,7 +6689,8 @@
    },
    "caption_at_post": "Today's gurus keep selling something new. The old formula was simple.\n\nKevin Trudeau says the old success books told you to write down what you want. He says almost no new success teacher says it today, and that they keep inventing something new to sell a new seminar.\n\nHe points back to Napoleon Hill's Think and Grow Rich: define your dream, and write it down. A dream that stays in your head is not yet in the physical world.\n\nHave you ever written your goal on paper?\n\n#ad #success #goals #kevintrudeau",
    "posted_at": "2026-11-20T19:40",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/54"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/54",
+   "prem_v": 3
   },
   {
    "file": "KT_WORDS4/01_mimicking_49s.mp4",
@@ -6695,7 +6710,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_WORDS4--01_mimicking_49s__cover.jpg",
+   "cover": "KT_WORDS4--01_mimicking_49s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 16,
    "scheduled_at": "2026-12-01T13:40",
@@ -6713,7 +6728,8 @@
     "hook": "You may be copying the wrong people without knowing it.",
     "kevin_s": 31.4,
     "total_s": 36.1
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_ADVERSITY15/01_lostbusiness_42s.mp4",
@@ -6734,7 +6750,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ADVERSITY15--01_lostbusiness_42s__cover14.jpg",
+   "cover": "KT_ADVERSITY15--01_lostbusiness_42s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 14,
    "tiktok_file": "KT_ADVERSITY15--01_lostbusiness_42s__tt.mp4",
@@ -6746,7 +6762,8 @@
    },
    "caption_at_post": "Everything was gone. Then he made a decision.\n\nKevin Trudeau tells how a business takeover left him with no income, and he couldn't even continue in the work he was known for.\n\nHe says he didn't know what to do, but he knew there were seeds of a greater benefit in the pain. He decided he would be bigger than ever, even without knowing how.\n\nWhen did a setback last push you to decide something big?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #business #mindset",
    "posted_at": "2026-11-21T16:14",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/61"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/61",
+   "prem_v": 3
   },
   {
    "file": "KT_ADVERSITY16/01_nothingleft_49s.mp4",
@@ -6767,7 +6784,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ADVERSITY16--01_nothingleft_49s__cover14.jpg",
+   "cover": "KT_ADVERSITY16--01_nothingleft_49s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 14,
    "tiktok_file": "KT_ADVERSITY16--01_nothingleft_49s__tt.mp4",
@@ -6783,7 +6800,8 @@
     "facebook",
     "tiktok"
    ],
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/62"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/62",
+   "prem_v": 3
   },
   {
    "file": "KT_ADVERSITY17/01_persistence_50s.mp4",
@@ -6852,7 +6870,9 @@
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/56",
    "agent_retried": [
     "facebook"
-   ]
+   ],
+   "cover": "KT_BUSINESS4--01_prisonstory_45s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_BUSINESS4/02_billgates_48s.mp4",
@@ -6910,7 +6930,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_LETTINGGO4--01_judgeprison_43s__cover.jpg",
+   "cover": "KT_LETTINGGO4--01_judgeprison_43s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 16,
    "scheduled_at": "2026-11-30T14:22",
@@ -6928,7 +6948,8 @@
     "hook": "Letting go is not forgiving. It is something simpler.",
     "kevin_s": 32.7,
     "total_s": 35.6
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_LUCK7/01_broadcast_50s.mp4",
@@ -6954,7 +6975,9 @@
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/57",
    "agent_retried": [
     "facebook"
-   ]
+   ],
+   "cover": "KT_LUCK7--01_broadcast_50s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_LUCK7/02_solarplexus_52s.mp4",
@@ -7017,7 +7040,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MILLIONAIRE3--01_mouthmoney_50s__cover.jpg",
+   "cover": "KT_MILLIONAIRE3--01_mouthmoney_50s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 16,
    "scheduled_at": "2026-11-30T21:06",
@@ -7035,7 +7058,8 @@
     "hook": "What if the thing holding you back is your own mouth?",
     "kevin_s": 33.0,
     "total_s": 37.6
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_RELATIONSHIPS8/01_sailboat_56s.mp4",
@@ -7056,7 +7080,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_RELATIONSHIPS8--01_sailboat_56s__cover14.jpg",
+   "cover": "KT_RELATIONSHIPS8--01_sailboat_56s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 14,
    "tiktok_file": "KT_RELATIONSHIPS8--01_sailboat_56s__tt.mp4",
@@ -7071,7 +7095,8 @@
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/60",
    "agent_retried": [
     "facebook"
-   ]
+   ],
+   "prem_v": 3
   },
   {
    "file": "KT_SUCCESS32/01_leadersreaders_49s.mp4",
@@ -7092,7 +7117,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_SUCCESS32--01_leadersreaders_49s__cover14.jpg",
+   "cover": "KT_SUCCESS32--01_leadersreaders_49s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 14,
    "tiktok_file": "KT_SUCCESS32--01_leadersreaders_49s__tt.mp4",
@@ -7104,7 +7129,8 @@
    },
    "caption_at_post": "One hour a day, door locked, phone off: a habit of leaders.\n\nKevin Trudeau says leaders are always readers. He points to Elon Musk, who has said that one of the most important things he does is lock the door and shut off the phone.\n\nNo interruptions. No distractions. For one hour, five days a week, he learns something new, mostly by reading.\n\nKevin says consistency and persistency of effort is the key. You have to do the right things long enough.\n\nWhen did you last give yourself one hour with no phone?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
    "posted_at": "2026-11-21T12:07",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/59"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/59",
+   "prem_v": 3
   },
   {
    "file": "KT_ADVERSITY18/01_nospecial_47s.mp4",
@@ -7125,7 +7151,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ADVERSITY18--01_nospecial_47s__cover15.jpg",
+   "cover": "KT_ADVERSITY18--01_nospecial_47s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 15,
    "tiktok_file": "KT_ADVERSITY18--01_nospecial_47s__tt.mp4",
@@ -7140,7 +7166,8 @@
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/77",
    "agent_retried": [
     "facebook"
-   ]
+   ],
+   "prem_v": 3
   },
   {
    "file": "KT_ADVERSITY19/01_resistpersists_33s.mp4",
@@ -7166,7 +7193,9 @@
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/63",
    "agent_retried": [
     "facebook"
-   ]
+   ],
+   "cover": "KT_ADVERSITY19--01_resistpersists_33s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_ADVERSITY19/01_tibetanmonks_58s.mp4",
@@ -7224,7 +7253,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ADVERSITY19--02_frankl_43s__cover15.jpg",
+   "cover": "KT_ADVERSITY19--02_frankl_43s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 15,
    "cine_v": 16,
@@ -7243,7 +7272,8 @@
     "hook": "They can control everything except one thing.",
     "kevin_s": 31.8,
     "total_s": 34.8
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_ATTITUDE5/01_oilhole_39s.mp4",
@@ -7264,7 +7294,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ATTITUDE5--01_oilhole_39s__cover14.jpg",
+   "cover": "KT_ATTITUDE5--01_oilhole_39s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 14,
    "tiktok_file": "KT_ATTITUDE5--01_oilhole_39s__tt.mp4",
@@ -7276,7 +7306,8 @@
    },
    "caption_at_post": "You can't find oil ten feet from the surface.\n\nKevin Trudeau uses an oil driller to make a point about success. Drill ten feet here and ten feet there and you only end up with lots of shallow holes.\n\nHe says the treasure comes from picking one spot and going down hundreds of feet.\n\nWhere in your life are you digging lots of shallow holes?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "posted_at": "2026-11-22T09:57",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/68"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/68",
+   "prem_v": 3
   },
   {
    "file": "KT_ATTITUDE5/02_stupidstatement_53s.mp4",
@@ -7336,7 +7367,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_BUSINESS5--01_commskills_34s__cover15.jpg",
+   "cover": "KT_BUSINESS5--01_commskills_34s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 15,
    "tiktok_file": "KT_BUSINESS5--01_commskills_34s__tt.mp4",
@@ -7351,7 +7382,8 @@
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/71",
    "agent_retried": [
     "facebook"
-   ]
+   ],
+   "prem_v": 3
   },
   {
    "file": "KT_KROC2/01_mountaingoldmine_51s.mp4",
@@ -7372,7 +7404,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_KROC2--01_mountaingoldmine_51s__cover15.jpg",
+   "cover": "KT_KROC2--01_mountaingoldmine_51s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 15,
    "tiktok_file": "KT_KROC2--01_mountaingoldmine_51s__tt.mp4",
@@ -7390,7 +7422,8 @@
    ],
    "tt_extra": "sent",
    "tt_extra_at": "2026-12-28T07:05",
-   "tt_extra_slot": "fill 07:05"
+   "tt_extra_slot": "fill 07:05",
+   "prem_v": 3
   },
   {
    "file": "KT_LETTINGGO5/01_letgomyth_41s.mp4",
@@ -7410,7 +7443,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_LETTINGGO5--01_letgomyth_41s__cover17.jpg",
+   "cover": "KT_LETTINGGO5--01_letgomyth_41s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 17,
    "scheduled_at": "2026-12-02T14:08",
@@ -7429,7 +7462,8 @@
     "hook": "Does everything really come once you let go? Kevin says no.",
     "kevin_s": 32.9,
     "total_s": 35.8
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_LETTINGGO5/01_tirednotbored_38s.mp4",
@@ -7455,7 +7489,9 @@
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/66",
    "agent_retried": [
     "facebook"
-   ]
+   ],
+   "cover": "KT_LETTINGGO5--01_tirednotbored_38s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_LETTINGGO5/02_bedtimebless_41s.mp4",
@@ -7550,7 +7586,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING12--01_moremoney_41s__cover.jpg",
+   "cover": "KT_MANIFESTING12--01_moremoney_41s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 16,
    "scheduled_at": "2026-11-30T07:55",
@@ -7568,7 +7604,8 @@
     "hook": "\"I want more money\" is the weakest goal there is.",
     "kevin_s": 34.0,
     "total_s": 38.7
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MANIFESTING12/02_feelbetter_46s.mp4",
@@ -7660,7 +7697,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING14--01_recipemushroom_55s__cover.jpg",
+   "cover": "KT_MANIFESTING14--01_recipemushroom_55s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 16,
    "scheduled_at": "2026-11-30T18:33",
@@ -7678,7 +7715,8 @@
     "hook": "Good results start with instructions anyone can follow.",
     "kevin_s": 34.1,
     "total_s": 37.5
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MEMORY4/01_namedeal_53s.mp4",
@@ -7699,7 +7737,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MEMORY4--01_namedeal_53s__cover15.jpg",
+   "cover": "KT_MEMORY4--01_namedeal_53s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 15,
    "tiktok_file": "KT_MEMORY4--01_namedeal_53s__tt.mp4",
@@ -7715,7 +7753,8 @@
     "facebook",
     "tiktok"
    ],
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/74"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/74",
+   "prem_v": 3
   },
   {
    "file": "KT_MILLIONAIRE4/01_magnificentobsession_50s.mp4",
@@ -7776,7 +7815,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MINDSET45--01_missingfirststep_46s__cover17.jpg",
+   "cover": "KT_MINDSET45--01_missingfirststep_46s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 17,
    "scheduled_at": "2026-12-02T13:10",
@@ -7795,7 +7834,8 @@
     "hook": "Most people skip the first step of getting what they want.",
     "kevin_s": 31.8,
     "total_s": 35.2
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MONEY12/01_richsay_56s.mp4",
@@ -7815,7 +7855,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MONEY12--01_richsay_56s__cover.jpg",
+   "cover": "KT_MONEY12--01_richsay_56s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 16,
    "scheduled_at": "2026-11-30T21:57",
@@ -7833,7 +7873,8 @@
     "hook": "Ask people who built wealth if they lived within their means.",
     "kevin_s": 34.1,
     "total_s": 38.7
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_SUCCESS33/01_puppetstrings_43s.mp4",
@@ -7900,7 +7941,9 @@
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/64",
    "agent_retried": [
     "facebook"
-   ]
+   ],
+   "cover": "KT_SUCCESS33--01_spiritualwealth_36s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_SUCCESS33/02_richartifacts_41s.mp4",
@@ -7957,7 +8000,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_SUCCESS36--01_thinkbig_43s__cover14.jpg",
+   "cover": "KT_SUCCESS36--01_thinkbig_43s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 14,
    "tiktok_file": "KT_SUCCESS36--01_thinkbig_43s__tt.mp4",
@@ -7969,7 +8012,8 @@
    },
    "caption_at_post": "Your dreams may be too small to ever work.\n\nKevin Trudeau tells you to think so big it would take three lifetimes to accomplish. Use your imagination like a kid who wanted to fly like Superman, and picture the things you want.\n\nHe says that if you never expand your imagination, nothing else he teaches will work. He points to the classic book The Magic of Thinking Big.\n\nWhen did you last let yourself dream without limits?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #goals #mindset #kevintrudeau",
    "posted_at": "2026-11-22T07:05",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/67"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/67",
+   "prem_v": 3
   },
   {
    "file": "KT_SUCCESS36/01_wrongrecipe_63s.mp4",
@@ -8062,7 +8106,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_WEALTH19--01_deliberateintent_36s__cover15.jpg",
+   "cover": "KT_WEALTH19--01_deliberateintent_36s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 15,
    "tiktok_file": "KT_WEALTH19--01_deliberateintent_36s__tt.mp4",
@@ -8077,7 +8121,8 @@
    "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/70",
    "agent_retried": [
     "facebook"
-   ]
+   ],
+   "prem_v": 3
   },
   {
    "file": "KT_WEALTH20/02_triggersgifts_38s.mp4",
@@ -8098,7 +8143,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_WEALTH20--02_triggersgifts_38s__cover15.jpg",
+   "cover": "KT_WEALTH20--02_triggersgifts_38s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 15,
    "tiktok_file": "KT_WEALTH20--02_triggersgifts_38s__tt.mp4",
@@ -8114,7 +8159,8 @@
     "facebook",
     "tiktok"
    ],
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/69"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/69",
+   "prem_v": 3
   },
   {
    "file": "KT_ADVERSITY20/01_gameoflife_41s.mp4",
@@ -8424,7 +8470,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_LUCK9--01_raffleknew_52s__cover.jpg",
+   "cover": "KT_LUCK9--01_raffleknew_52s__coverP3.jpg",
    "cover_v": 4,
    "cta_keyword": "GOALS",
    "cta_variant": 2,
@@ -8444,7 +8490,8 @@
     "hook": "Two prizes went to someone else. He stood up anyway.",
     "kevin_s": 33.5,
     "total_s": 36.4
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MANIFESTING15/01_juliachild_51s.mp4",
@@ -8462,7 +8509,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING15--01_juliachild_51s__cover17.jpg",
+   "cover": "KT_MANIFESTING15--01_juliachild_51s__coverP3.jpg",
    "cover_v": 4,
    "cta_keyword": "GOALS",
    "cta_variant": 10,
@@ -8483,7 +8530,8 @@
     "hook": "Why one simple word in a recipe can ruin the dish.",
     "kevin_s": 33.7,
     "total_s": 36.8
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MANIFESTING16/01_heartattack_56s.mp4",
@@ -8858,7 +8906,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_READING5--01_magicbelieving_58s__cover17.jpg",
+   "cover": "KT_READING5--01_magicbelieving_58s__coverP3.jpg",
    "cover_v": 4,
    "cta_keyword": "GOALS",
    "cta_variant": 15,
@@ -8879,7 +8927,8 @@
     "hook": "Broke performers, scraping by, and then they read one book.",
     "kevin_s": 30.8,
     "total_s": 35.4
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_RELATIONSHIPS10/01_givefirst_42s.mp4",
@@ -8897,7 +8946,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_RELATIONSHIPS10--01_givefirst_42s__cover17.jpg",
+   "cover": "KT_RELATIONSHIPS10--01_givefirst_42s__coverP3.jpg",
    "cover_v": 4,
    "cta_keyword": "GOALS",
    "cta_variant": 22,
@@ -8918,7 +8967,8 @@
     "hook": "Most people build a network asking what they can get. Kevin says that's backwards.",
     "kevin_s": 33.4,
     "total_s": 36.3
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_RELATIONSHIPS10/01_notaloneship_41s.mp4",
@@ -9123,7 +9173,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ATTITUDE6--01_attitudecheck_36s__cover.jpg",
+   "cover": "KT_ATTITUDE6--01_attitudecheck_36s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 16,
    "scheduled_at": "2026-11-30T22:51",
@@ -9145,7 +9195,8 @@
     "hook": "Where you look decides how you respond to your life.",
     "kevin_s": 34.0,
     "total_s": 38.6
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_ATTITUDE6/01_nextshinything_55s.mp4",
@@ -9223,7 +9274,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_GOALS2--01_thinkbigfirst_40s__cover16.jpg",
+   "cover": "KT_GOALS2--01_thinkbigfirst_40s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 16,
    "tiktok_file": "KT_GOALS2--01_thinkbigfirst_40s__tt.mp4",
@@ -9235,7 +9286,8 @@
    },
    "caption_at_post": "Why thinking bigger than your target is the first step.\n\nKevin Trudeau explains a first step he calls dream expansion. Before you decide what you want, you stretch your imagination well beyond your target goal.\n\nHe says to dream and fantasize a little, so your mind grows bigger than where you are right now. In his view, skipping this step makes everything else harder.\n\nWhen did you last let yourself dream without limits?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #goals #mindset #success",
    "posted_at": "2026-11-24T11:29",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/79"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/79",
+   "prem_v": 3
   },
   {
    "file": "KT_MANIFESTING18/01_goalsclouds_34s.mp4",
@@ -9256,7 +9308,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING18--01_goalsclouds_34s__cover16.jpg",
+   "cover": "KT_MANIFESTING18--01_goalsclouds_34s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 16,
    "cine_v": 16,
@@ -9277,7 +9329,8 @@
     "hook": "You see an eagle in the clouds. A second later it's gone.",
     "kevin_s": 32.9,
     "total_s": 36.2
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MINDSET49/01_affirmationlying_44s.mp4",
@@ -9357,7 +9410,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_WEALTH25--02_presentfear_34s__cover16.jpg",
+   "cover": "KT_WEALTH25--02_presentfear_34s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 16,
    "tiktok_file": "KT_WEALTH25--02_presentfear_34s__tt.mp4",
@@ -9369,7 +9422,8 @@
    },
    "caption_at_post": "The past is where pain is. The future is where fear is.\n\nKevin Trudeau says most people spend their time in yesterday, last month, or a future they cannot know. What we actually have is today, and this moment.\n\nHe says that doing things with full awareness brings you into present time, where he finds nothing but bliss.\n\nWhen did you last feel completely here?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #happiness #kevintrudeau",
    "posted_at": "2026-11-24T08:24",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/78"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/78",
+   "prem_v": 3
   },
   {
    "file": "KT_CRYPTO/01_packergambler_43s.mp4",
@@ -9728,7 +9782,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_LUCK10--01_mindmachine_54s__cover.jpg",
+   "cover": "KT_LUCK10--01_mindmachine_54s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 16,
    "scheduled_at": "2026-11-29T11:47",
@@ -9748,7 +9802,8 @@
     "hook": "The machine had already finished. The result still followed the wish.",
     "kevin_s": 28.9,
     "total_s": 33.6
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_RELATIONSHIPS11/01_wrongquestion_45s.mp4",
@@ -9805,7 +9860,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_RELATIONSHIPS11--02_deepakson_55s__cover.jpg",
+   "cover": "KT_RELATIONSHIPS11--02_deepakson_55s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 16,
    "scheduled_at": "2026-11-29T14:19",
@@ -9825,7 +9880,8 @@
     "hook": "Deepak's own son made a film that made him look terrible.",
     "kevin_s": 32.3,
     "total_s": 35.2
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_TEACHABILITY2/01_opencup_36s.mp4",
@@ -10025,7 +10081,9 @@
     "hook": "Writing everything on tomorrow's list is the mistake.",
     "kevin_s": 31.9,
     "total_s": 36.6
-   }
+   },
+   "cover": "KT_PRIORITIES8--01_onelistmistake_72s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_RELATIONSHIPS12/01_buildnetwork_37s.mp4",
@@ -10073,7 +10131,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_RELATIONSHIPS12--02_twominds_38s__cover17.jpg",
+   "cover": "KT_RELATIONSHIPS12--02_twominds_38s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_RELATIONSHIPS12--02_twominds_38s__tt.mp4",
@@ -10094,7 +10152,8 @@
     "title": "Why one mind needs another",
     "kevin_s": 33.3,
     "total_s": 37.9
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MINDSET53/01_halfinchfromground_54s.mp4",
@@ -10116,7 +10175,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MINDSET53--01_halfinchfromground_54s__cover17.jpg",
+   "cover": "KT_MINDSET53--01_halfinchfromground_54s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "cine_v": 17,
@@ -10136,7 +10195,8 @@
     "title": "Hanging on, just a half inch up",
     "kevin_s": 30.5,
     "total_s": 33.4
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MINDSET54/01_pigsinging_35s.mp4",
@@ -10158,7 +10218,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MINDSET54--01_pigsinging_35s__cover17.jpg",
+   "cover": "KT_MINDSET54--01_pigsinging_35s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "cine_v": 17,
@@ -10178,7 +10238,8 @@
     "title": "Why you shouldn't teach a pig",
     "kevin_s": 31.7,
     "total_s": 34.6
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MINDSET54/02_sevenyears_49s.mp4",
@@ -10236,7 +10297,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING24--01_missingwealthfrequency_53s__cover17.jpg",
+   "cover": "KT_MANIFESTING24--01_missingwealthfrequency_53s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_MANIFESTING24--01_missingwealthfrequency_53s__tt.mp4",
@@ -10257,7 +10318,8 @@
     "title": "The missing piece isn't effort",
     "kevin_s": 28.9,
     "total_s": 33.5
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MANIFESTING25/01_dreampicture_41s.mp4",
@@ -10351,7 +10413,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MEMORY8--02_bikeswim_34s__cover17.jpg",
+   "cover": "KT_MEMORY8--02_bikeswim_34s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "cine_v": 17,
@@ -10371,7 +10433,8 @@
     "title": "Why you never forget how to swim",
     "kevin_s": 30.5,
     "total_s": 33.4
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_SUCCESS59/01_factsareopinions_35s.mp4",
@@ -10404,7 +10467,9 @@
     "title": "What if facts are just opinions?",
     "kevin_s": 29.7,
     "total_s": 33.0
-   }
+   },
+   "cover": "KT_SUCCESS59--01_factsareopinions_35s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_SUCCESS59/01_isthisascam_53s.mp4",
@@ -10426,7 +10491,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_SUCCESS59--01_isthisascam_53s__cover17.jpg",
+   "cover": "KT_SUCCESS59--01_isthisascam_53s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_SUCCESS59--01_isthisascam_53s__tt.mp4",
@@ -10438,7 +10503,8 @@
    },
    "caption_at_post": "He paid a huge price for one sentence. Then he doubted it.\n\nKevin Trudeau says he had to make a large contribution to his mentor's organization to learn the secrets. He sat through the meeting, heard one phrase, and was thanked for coming.\n\nHis first thought was, is this a scam? He says that thought pops into everyone's head. But he decided they had given him not just a nugget of gold but a gold mine.\n\nWhen did you last doubt something that later proved right?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #success #kevintrudeau",
    "posted_at": "2026-12-06T09:01",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "prem_v": 3
   },
   {
    "file": "KT_WEALTH43/01_cheapmotel_59s.mp4",
@@ -10460,7 +10526,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_WEALTH43--01_cheapmotel_59s__cover17.jpg",
+   "cover": "KT_WEALTH43--01_cheapmotel_59s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_WEALTH43--01_cheapmotel_59s__tt.mp4",
@@ -10481,7 +10547,8 @@
     "title": "Why he skipped the London suite",
     "kevin_s": 32.2,
     "total_s": 36.8
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_ADVERSITY28/01_rockbottombuilds_42s.mp4",
@@ -10503,7 +10570,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ADVERSITY28--01_rockbottombuilds_42s__cover17.jpg",
+   "cover": "KT_ADVERSITY28--01_rockbottombuilds_42s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_ADVERSITY28--01_rockbottombuilds_42s__tt.mp4",
@@ -10524,7 +10591,8 @@
     "title": "Hidden inside your worst moment",
     "kevin_s": 32.5,
     "total_s": 37.1
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MANIFESTING27/01_notjustmoney_44s.mp4",
@@ -10546,7 +10614,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING27--01_notjustmoney_44s__cover17.jpg",
+   "cover": "KT_MANIFESTING27--01_notjustmoney_44s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_MANIFESTING27--01_notjustmoney_44s__tt.mp4",
@@ -10567,7 +10635,8 @@
     "title": "What you really want isn't money",
     "kevin_s": 33.1,
     "total_s": 37.7
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MONEY19/01_notgoodenough_43s.mp4",
@@ -10625,7 +10694,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_SUCCESS60--01_thinkcircle_48s__cover17.jpg",
+   "cover": "KT_SUCCESS60--01_thinkcircle_48s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_SUCCESS60--01_thinkcircle_48s__tt.mp4",
@@ -10646,7 +10715,8 @@
     "title": "Who is shaping your thinking?",
     "kevin_s": 28.4,
     "total_s": 32.1
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_WEALTH46/01_richnature_56s.mp4",
@@ -10704,7 +10774,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ADVERSITY29--01_everyonehasproblems_34s__cover17.jpg",
+   "cover": "KT_ADVERSITY29--01_everyonehasproblems_34s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_ADVERSITY29--01_everyonehasproblems_34s__tt.mp4",
@@ -10725,7 +10795,8 @@
     "title": "Nobody gets a problem-free road",
     "kevin_s": 33.8,
     "total_s": 36.7
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MONEY20/01_privateclubdish_49s.mp4",
@@ -10747,7 +10818,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MONEY20--01_privateclubdish_49s__cover20.jpg",
+   "cover": "KT_MONEY20--01_privateclubdish_49s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_MONEY20--01_privateclubdish_49s__tt.mp4",
@@ -10761,7 +10832,8 @@
    },
    "caption_at_post": "A stranger at a private club said: put satellites in the sky.\n\nKevin Trudeau tells how the man next to him described a dish on every roof and hundreds of TV channels. It sounded like science fiction.\n\nKevin got in anyway. His lesson: steady returns are nothing wrong with, but he says the big opportunities come from getting information early.\n\nWould you have believed him?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #wealth #kevintrudeau",
    "posted_at": "2026-12-11T07:53",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "prem_v": 3
   },
   {
    "file": "KT_MONEY20/01_satellitedrawing_30s.mp4",
@@ -10856,7 +10928,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_RELATIONSHIPS13--01_nobodydrainsyou_48s__cover17.jpg",
+   "cover": "KT_RELATIONSHIPS13--01_nobodydrainsyou_48s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_RELATIONSHIPS13--01_nobodydrainsyou_48s__tt.mp4",
@@ -10877,7 +10949,8 @@
     "title": "Can anyone really drain your energy?",
     "kevin_s": 31.1,
     "total_s": 34.3
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_SPIRITUAL/01_inheritedmoneyfear_35s.mp4",
@@ -11035,7 +11108,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MONEY22--02_onethingmillionaires_61s__cover17.jpg",
+   "cover": "KT_MONEY22--02_onethingmillionaires_61s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_MONEY22--02_onethingmillionaires_61s__tt.mp4",
@@ -11056,7 +11129,8 @@
     "title": "The habit most people won't copy",
     "kevin_s": 34.0,
     "total_s": 38.6
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_SUCCESS62/01_spacedrepetition_55s.mp4",
@@ -11078,7 +11152,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_SUCCESS62--01_spacedrepetition_55s__cover17.jpg",
+   "cover": "KT_SUCCESS62--01_spacedrepetition_55s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_SUCCESS62--01_spacedrepetition_55s__tt.mp4",
@@ -11099,7 +11173,8 @@
     "title": "Ray Kroc's second habit explained",
     "kevin_s": 31.4,
     "total_s": 34.4
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_WEALTH49/01_followleader_46s.mp4",
@@ -11194,7 +11269,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MONEY23--01_belowmeans_46s__cover18.jpg",
+   "cover": "KT_MONEY23--01_belowmeans_46s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 18,
    "tiktok_file": "KT_MONEY23--01_belowmeans_46s__tt.mp4",
@@ -11207,7 +11282,8 @@
    },
    "caption_at_post": "Why living below your means beats living within them\n\nKevin Trudeau explains a simple monthly habit. Take your paycheck after taxes, whatever the number, and spend at least 30% less than what comes in.\n\nWhen people say prices are too high, Kevin's answer is blunt: the problem is spending too much. He says to live below your means, period.\n\nHis test for a purchase: with the exception of a car or a house, if you can't pay cash for something, you can't afford it. So start saving.\n\nWhich do you do more often, spend first or save first?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #habits #kevintrudeau",
    "posted_at": "2026-12-06T12:50",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/149"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/149",
+   "prem_v": 3
   },
   {
    "file": "KT_WORDS8/01_icansaytwice_37s.mp4",
@@ -11229,7 +11305,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_WORDS8--01_icansaytwice_37s__cover17.jpg",
+   "cover": "KT_WORDS8--01_icansaytwice_37s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_WORDS8--01_icansaytwice_37s__tt.mp4",
@@ -11241,7 +11317,8 @@
    },
    "caption_at_post": "There is a moment when 'I can' stops feeling like a lie.\n\nKevin Trudeau says to keep saying it. 'I actually can. I have what it takes.' It may take a few days, a week or a month, but he says it will click.\n\nWhen it does, the statement lines up with who you are. It feels right and resonates as true.\n\nHe says that is the sign you are ready for the next step.\n\nWhen did you last say 'I can' and actually mean it?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #confidence #mindset #kevintrudeau",
    "posted_at": "2026-12-06T11:56",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "prem_v": 3
   },
   {
    "file": "KT_WORDS8/01_wordscreateforce_74s.mp4",
@@ -11300,7 +11377,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING28--01_liberacebroke_36s__cover19.jpg",
+   "cover": "KT_MANIFESTING28--01_liberacebroke_36s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 19,
    "tiktok_file": "KT_MANIFESTING28--01_liberacebroke_36s__tt.mp4",
@@ -11313,7 +11390,8 @@
    },
    "caption_at_post": "How one old magazine ad tells a story about belief.\n\nKevin Trudeau shows a full-page ad from the early 70s in which Liberace says he was broke when he read The Magic of Believing. In the ad, Liberace says the book helped him get what he wanted in life.\n\nKevin calls it an excellent book and says it shows the power of belief. This is one story from one ad, not a promise of results for anyone.\n\nWhich book has shaped how you think?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "posted_at": "2026-12-06T15:55",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/150"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/150",
+   "prem_v": 3
   },
   {
    "file": "KT_READING7/01_gogetterbook_44s.mp4",
@@ -11394,7 +11472,9 @@
    "caption_at_post": "Paper clothes. Twenty degrees. Shotguns all around.\n\nKevin explains what a prison transfer felt like. Marshals with shotguns stood around the plane while men in paper shirts waited in the freezing cold, some close to tears.\n\nHe says that is when his training mattered. He knew a breathing technique for raising heat in the body, and he was ready.\n\nWhat do you reach for when fear and discomfort hit at the same time?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mind #fear #mindset",
    "posted_at": "2026-12-06T20:37",
    "tiktok_file": "KT_ADVERSITY30--01_tarmacfear_56s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "cover": "KT_ADVERSITY30--01_tarmacfear_56s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_ATTITUDE8/01_drillonehole_44s.mp4",
@@ -11513,7 +11593,9 @@
    "caption_at_post": "The quiet money problem most people never name.\n\nKevin Trudeau says something in everyday finances works against people without them noticing. It keeps them stressed, anxious about money and unable to feel independent.\n\nHe names it plainly: credit card debt first, then other kinds like student loans, car loans and mortgages. Seeing it clearly is the first step.\n\nWhich kind of debt do you think about most?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #debt #kevintrudeau",
    "posted_at": "2026-12-09T18:34",
    "tiktok_file": "KT_DEBT7--01_financialslave_45s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "cover": "KT_DEBT7--01_financialslave_45s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_MANIFESTING30/01_actionattitude_33s.mp4",
@@ -11605,7 +11687,9 @@
    "caption_at_post": "All the ads looked terrible to him, so he made his own.\n\nKevin explains that the TV ads he saw were barely reaching a one ratio. He wondered if he was missing something, so he produced his own ad and changed everything.\n\nNo product shown, no testimonials, no looking into the camera. Just a live interview with no script and no rehearsal. The show started doing a four, five, six ratio.\n\nWhat rule are you following just because everyone else does?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #business #success #kevintrudeau",
    "posted_at": "2026-12-09T14:05",
    "tiktok_file": "KT_MINDSET57--01_brokerules_46s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "cover": "KT_MINDSET57--01_brokerules_46s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_WEALTH53/01_awarenessactivates_35s.mp4",
@@ -11690,7 +11774,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_SPIRITUALITY--01_milkmaids_39s__cover20.jpg",
+   "cover": "KT_SPIRITUALITY--01_milkmaids_39s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_SPIRITUALITY--01_milkmaids_39s__tt.mp4",
@@ -11704,7 +11788,8 @@
    },
    "caption_at_post": "They were poor, uneducated, and still completely joyful.\n\nKevin Trudeau tells the story of the milkmaids in the Indian epic, the Mahabharata. They were illiterate peasants who were joyful about Krishna.\n\nHe says they attained complete enlightenment by doing nothing more than what they were destined to do on this planet. His point is that happiness is not reserved for the educated or the rich.\n\nWhere do you already find joy in your ordinary day?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #happiness #mindset #love",
    "posted_at": "2026-12-10T08:13",
-   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/160"
+   "tt_note": "https://github.com/truewealthformulas/clip-machine/issues/160",
+   "prem_v": 3
   },
   {
    "file": "KT_SPIRITUALITY/02_loveuseit_38s.mp4",
@@ -11825,7 +11910,9 @@
     "tiktok": "https://tiktok.com/@thesuccessclubco/video/7717729219555560756"
    },
    "caption_at_post": "Why money and spirituality can go together.\n\nKevin explains that many people think being rich and being spiritual cannot mix, and he points to the old camel and needle saying. He says incorrect translations of spiritual texts leave people confused about what is available to them.\n\nIn his view, compassion, love, inner peace and material things are not mutually exclusive.\n\nDo you think wealth and spirituality can go together?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #wealth #mindset #success",
-   "posted_at": "2026-12-10T12:33"
+   "posted_at": "2026-12-10T12:33",
+   "cover": "KT_MINDSET58--01_richandspiritual_39s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_SUCCESS67/01_stayslonger_35s.mp4",
@@ -11874,7 +11961,9 @@
     "tiktok": "https://tiktok.com/@thesuccessclubco/video/7717758672654388501"
    },
    "caption_at_post": "\"It's a scam.\" You never even logged in.\n\nKevin Trudeau tells what happened when he asked people why they cancelled. One said he had no time and was wasting his money. The records showed he never opened the website once.\n\nKevin compares it to the person who cancels a gym membership because they didn't get in shape, when they never went to the gym.\n\nWhere in your life are you blaming the thing instead of the effort?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #habits",
-   "posted_at": "2026-12-10T14:28"
+   "posted_at": "2026-12-10T14:28",
+   "cover": "KT_WEALTH55--01_gymexcuse_54s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_MONEY26/02_voicebrain_48s.mp4",
@@ -11896,7 +11985,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MONEY26--02_voicebrain_48s__cover20.jpg",
+   "cover": "KT_MONEY26--02_voicebrain_48s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_MONEY26--02_voicebrain_48s__tt.mp4",
@@ -11910,7 +11999,8 @@
    },
    "caption_at_post": "Your voice sounds different on a recording, and there is a reason.\n\nKevin explains that a recording reaches you through the air and hits your eardrum. When you speak, your vocal cords vibrate and about two-thirds of the sound travels through bone straight into your brain.\n\nSo the voice you hear in your head is not the one everyone else hears.\n\nWhen did you last hear your own recorded voice and wince?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #kevintrudeau",
    "posted_at": "2026-12-11T12:19",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "prem_v": 3
   },
   {
    "file": "KT_PRIORITIES10/01_mindwhilesleep_53s.mp4",
@@ -12044,7 +12134,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_TEACHABILITY6--01_hollowteachers_45s__cover.jpg",
+   "cover": "KT_TEACHABILITY6--01_hollowteachers_45s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 20,
    "posting": false,
@@ -12055,7 +12145,8 @@
    },
    "posted_at": "2026-12-12T08:47",
    "tiktok_file": "KT_TEACHABILITY6--01_hollowteachers_45s__tt.mp4",
-   "tt_extra": "already live"
+   "tt_extra": "already live",
+   "prem_v": 3
   },
   {
    "file": "KT_ATTITUDE9/01_drilldeepmoney_56s.mp4",
@@ -12145,7 +12236,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_SUCCESS71--01_brothersblast_54s__cover.jpg",
+   "cover": "KT_SUCCESS71--01_brothersblast_54s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 20,
    "posting": false,
@@ -12155,7 +12246,8 @@
    },
    "posted_at": "2026-12-13T09:06",
    "tiktok_file": "KT_SUCCESS71--01_brothersblast_54s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "prem_v": 3
   },
   {
    "file": "KT_MANIFESTING33/01_fantasyisland_42s.mp4",
@@ -12239,10 +12331,11 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MONEY30--01_storysweetspot_47s__cover.jpg",
+   "cover": "KT_MONEY30--01_storysweetspot_47s__coverP3.jpg",
    "cover_v": 4,
    "tiktok_file": "KT_MONEY30--01_storysweetspot_47s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "prem_v": 3
   },
   {
    "file": "KT_WORDS9/01_mindresists_54s.mp4",
@@ -12393,7 +12486,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_TRUTH--02_cantbewrong_34s__cover.jpg",
+   "cover": "KT_TRUTH--02_cantbewrong_34s__coverP3.jpg",
    "cover_v": 4,
    "scheduled_at": "2026-12-15T11:52",
    "cta_keyword": "GOALS",
@@ -12407,7 +12500,8 @@
    "caption_at_post": "How do you know which teacher to trust? Kevin says you can never be wrong.\n\nKevin Trudeau explains that whatever you choose, you create something that lets you define more clearly what you do want, and then you can create it. His advice: take life lightly, care but not that much, and when you are ready you will feel the truth in a teaching.\n\nWhat decision are you afraid of getting wrong?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
    "posted_at": "2026-12-15T11:52",
    "tiktok_file": "KT_TRUTH--02_cantbewrong_34s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "prem_v": 3
   },
   {
    "file": "KT_MINDSET62/01_nobadchoices_58s.mp4",
@@ -12429,7 +12523,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MINDSET62--01_nobadchoices_58s__cover.jpg",
+   "cover": "KT_MINDSET62--01_nobadchoices_58s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 20,
    "posting": false,
@@ -12440,7 +12534,8 @@
    },
    "posted_at": "2026-12-16T08:39",
    "tiktok_file": "KT_MINDSET62--01_nobadchoices_58s__tt.mp4",
-   "tt_extra": "already live"
+   "tt_extra": "already live",
+   "prem_v": 3
   },
   {
    "file": "KT_MINDSET62/02_boatcontrol_66s.mp4",
@@ -12847,7 +12942,7 @@
    "scheduled_at": "2026-12-19T19:20",
    "cta_keyword": "GOALS",
    "cta_variant": 8,
-   "cover": "KT_MEMORY5--01_failingcalculus_58s__cover20.jpg",
+   "cover": "KT_MEMORY5--01_failingcalculus_58s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "ig_file": "KT_MEMORY5--01_failingcalculus_58s__ig.mp4",
@@ -12867,7 +12962,8 @@
     "youtube": "https://youtube.com/shorts/udKIDi9sU08",
     "tiktok": "https://tiktok.com/@thesuccessclubco/video/7721176018827922740"
    },
-   "posted_at": "2026-12-19T19:29"
+   "posted_at": "2026-12-19T19:29",
+   "prem_v": 3
   },
   {
    "file": "KT_MEMORY7/01_shortlong_45s.mp4",
@@ -13149,7 +13245,7 @@
    "scheduled_at": "2026-12-19T20:38",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
-   "cover": "KT_MINDSET18--01_pianotalent_39s__cover20.jpg",
+   "cover": "KT_MINDSET18--01_pianotalent_39s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "ig_file": "KT_MINDSET18--01_pianotalent_39s__ig.mp4",
@@ -13170,7 +13266,8 @@
    "caption_at_post": "Two people take the same class. Only one becomes great.\n\nKevin Trudeau gives an example. Two friends learn piano together, five days a week for a year. One plays fantastic and the other plays just okay. He says it comes down to natural ability.\n\nThe same goes for sports, where one kid always seems a natural. Kevin says we can all improve our abilities, but some people simply start with more.\n\nWhere do you think your natural ability lies?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #habits",
    "posted_at": "2026-12-19T20:45",
    "tiktok_file": "KT_MINDSET18--01_pianotalent_39s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "prem_v": 3
   },
   {
    "file": "KT_MINDSET18/02_happybeforemoney_44s.mp4",
@@ -13874,7 +13971,9 @@
     "tiktok": "https://tiktok.com/@thesuccessclubco/video/7721064210897210645"
    },
    "caption_at_post": "Why a pencil beats a pen when you plan your week.\n\nKevin Trudeau shares the phrase \"plan your work and work your plan\" and calls it critical. He says something magical happens when you write the plan down.\n\nHe uses a pencil on purpose, so he can erase and move things when life changes. If a better dinner invitation comes along, he rubs out his TV show and writes in the new plan.\n\nIs your plan written down, or only in your head?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #habits #kevintrudeau",
-   "posted_at": "2026-12-19T12:15"
+   "posted_at": "2026-12-19T12:15",
+   "cover": "KT_PRIORITIES9--02_pencilplan_41s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_RELATIONSHIPS14/01_karmicgiftpeople_39s.mp4",
@@ -14469,7 +14568,9 @@
     "youtube": "https://youtube.com/shorts/h0mlAgGHCtI",
     "tiktok": "https://tiktok.com/@thesuccessclubco/video/7721077602248789266"
    },
-   "posted_at": "2026-12-19T13:07"
+   "posted_at": "2026-12-19T13:07",
+   "cover": "KT_WEALTH34--01_sandcastle_37s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_WEALTH34/02_threepillars_54s.mp4",
@@ -14612,7 +14713,9 @@
    "caption_at_post": "Working harder is not the same as getting ahead.\n\nKevin Trudeau says most people work for money. They try to work longer, harder or smarter so they can earn more, and that is where their focus stays.\n\nHe says the people who get ahead ask a different question: how do I get my money working for me, instead of me working for money?\n\nThat one flip changes what you look for and what you build.\n\nWhen did you last ask how your money could work for you?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #mindset #kevintrudeau",
    "posted_at": "2026-12-19T13:58",
    "tiktok_file": "KT_WEALTH42--01_workharderfixmoney_39s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "cover": "KT_WEALTH42--01_workharderfixmoney_39s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_WEALTH42/02_quittingnotfailure_53s.mp4",
@@ -14975,7 +15078,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MANIFESTING37--01_criminalexchange_57s__cover20.jpg",
+   "cover": "KT_MANIFESTING37--01_criminalexchange_57s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_MANIFESTING37--01_criminalexchange_57s__tt.mp4",
@@ -14988,7 +15091,8 @@
    },
    "caption_at_post": "Imagine paying for a burger and getting nothing back.\n\nKevin Trudeau explains the unfair exchange: you pay and get less than you expected, like a burger with no cheese. Then he describes the worst kind, the criminal exchange, where someone takes the money and runs, or eats the food and skips out on the bill.\n\nHe says many people are doing exactly this with the universe. They ask for what they want and give nothing for it.\n\nIt is a blunt way to look at wanting more.\n\nWhere in your life are you asking without giving?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #success #mindset",
    "posted_at": "2026-12-24T08:31",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "prem_v": 3
   },
   {
    "file": "KT_MANIFESTING38/01_keepitsecret_40s.mp4",
@@ -16243,7 +16347,7 @@
     "instagram": "held - Instagram spaced 1.25h apart while under review"
    },
    "cta_kind": "question",
-   "cover": "KT_KROC--01_colonelsanders_50s__cover20.jpg",
+   "cover": "KT_KROC--01_colonelsanders_50s__coverP3.jpg",
    "prem_v": 3,
    "scheduled_at": "2026-12-31T08:02",
    "cta_keyword": "GOALS",

@@ -16977,9 +16977,11 @@
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_PRAYER9--02_truthinadvance_32s__tt.mp4",
-   "ig_file": "KT_PRAYER9--02_truthinadvance_32s__ig.mp4",
+   "ig_file": "KT_PRAYER9--02_truthinadvance_32s__igw.mp4",
    "yt_file": "KT_PRAYER9--02_truthinadvance_32s__yt.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "ig_full": "KT_PRAYER9--02_truthinadvance_32s__ig.mp4",
+   "ig_look": "wide"
   }
  ],
  "replan_v": 3

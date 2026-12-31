@@ -191,6 +191,8 @@ COLD = re.compile(r"alien|brotherhood|secret societ|ritual|prayer|pray|karma|eli
                   r"control|program you|banned|censored|exposes|disclosure", re.I)
 
 
+SPOKEN_HEALTH = re.compile(r"\bcancer|\btumou?r|\bdiabet|\bdiseases?\b|\bcure[sd]?\b|\bchemo|\bherpes\b", re.I)
+
 # 30 Dec 2026: the reels that explode on the big fan pages teach a method.
 METHOD = re.compile(r"\bhow\b|\bmethod\b|\bsteps?\b|\bformula\b|\btechnique\b|\bmanifest\b", re.I)
 
@@ -356,6 +358,11 @@ def write_plan(vid, entry, taken_brands):
             continue
     clips = [c for c in clips if not overlaps(c, used)]
     clips = [repair(c, text) for c in clips]
+    # 30 Dec 2026: the review reads titles and captions; this reads what Kevin SAYS.
+    sick = [c["slug"] for c in clips if SPOKEN_HEALTH.search(R.excerpt(text, c["in"], c["out"]))]
+    if sick:
+        C.log(f"  {vid}: dropped {sick} - illness or cure in the spoken words")
+        clips = [c for c in clips if c["slug"] not in sick]
     plan = {"source": f"{vid}.mp4", "brand": brand, "test": TEST, "clips": clips}
     # AGENT 2: nothing reaches the factory without passing the rules check.
     plan, report = R.review_plan(plan, transcript_text=text,

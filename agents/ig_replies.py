@@ -102,16 +102,27 @@ def stat(state, key, n=1):
 
 
 def info_first(es):
+    # 31 Dec 2026, owner: "always talk about the benefits". Only what GIN's own site says
+    # (member-benefits, faq, membership-levels); no health or money promises. No price here:
+    # it goes up on 1 Jan 2027 and Jose tells it on the call. Instagram allows 1,000 bytes.
     if es:
         return ("¡Gracias por preguntar por GIN! \U0001F451\n\n"
-                "La Global Information Network es el club privado de miembros de Kevin Trudeau: "
-                "entrenamientos, eventos en persona y una comunidad de miembros en 136 países.\n\n"
-                "Para darte la información correcta, 2 preguntas rápidas:\n"
+                "Es el mejor club privado de éxito para miembros. Lo que recibes:\n"
+                "\u2705 Entrenamiento de éxito paso a paso, nivel por nivel\n"
+                "\u2705 Más de 100 lecciones en video y audio\n"
+                "\u2705 4 grandes eventos al año (tu primera entrada es gratis)\n"
+                "\u2705 Reuniones cada mes, en persona o en línea\n"
+                "\u2705 Una comunidad de personas con tus mismas metas\n\n"
+                "Para orientarte mejor, 2 preguntas rápidas:\n"
                 "1) ¿A qué te dedicas?\n"
                 "2) ¿Qué área de tu vida quieres mejorar más ahora mismo?")
     return ("Thanks for asking about GIN! \U0001F451\n\n"
-            "The Global Information Network is Kevin Trudeau's private members club: training, "
-            "live events and a community of members in 136 countries.\n\n"
+            "It's the best private members club for success. What you get:\n"
+            "\u2705 Step-by-step success training, one level at a time\n"
+            "\u2705 100+ video and audio lessons\n"
+            "\u2705 4 major events a year (your first ticket is free)\n"
+            "\u2705 Monthly meetings, in person or online\n"
+            "\u2705 A community of people with the same goals\n\n"
             "So I can point you to the right info, 2 quick questions:\n"
             "1) What do you do for work?\n"
             "2) What's the one area of your life you most want to improve right now?")
@@ -122,12 +133,12 @@ def info_second(es):
     if es:
         return ("¡Gracias por compartirlo! \U0001F64F\n\n"
                 "El siguiente paso es una llamada de 30 minutos con Jose, para explicarte cómo funciona "
-                "GIN y ver si es para ti. Sin compromiso.\n\n" +
+                "GIN y cuánto cuesta, y ver si es para ti. Sin compromiso. (Soy afiliado: puedo ganar una comisión.)\n\n" +
                 (f"\U0001F449 Elige tu horario aquí: {link}" if link else
                  "Jose te escribirá personalmente aquí en las próximas 24 horas para coordinarla."))
     return ("Thank you for sharing that! \U0001F64F\n\n"
-            "The next step is a 30-minute call with Jose. He'll explain how GIN works and "
-            "whether it's a fit for you. No pressure.\n\n" +
+            "The next step is a 30-minute call with Jose. He'll explain how GIN works, what it costs and "
+            "whether it's a fit for you. No pressure. (I'm an affiliate, so I may earn a commission.)\n\n" +
             (f"\U0001F449 Pick a time here: {link}" if link else
              "Jose will message you personally here within 24 hours to set it up."))
 

@@ -13345,10 +13345,11 @@
    "bytes": 33861818,
    "done": false,
    "status": {
-    "youtube": "posted",
     "facebook": "held - Facebook limited to 2 a day",
-    "tiktok": "held - Tiktok limited to 3 a day",
-    "instagram": "held - Instagram limited to 5 a day while under review"
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "held - Tiktok limited to 3 a day"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-27T19:16",
@@ -13367,12 +13368,14 @@
    },
    "posting": false,
    "links": {
-    "youtube": "https://youtube.com/shorts/QcPUoC2lr8k"
+    "youtube": "https://youtube.com/shorts/QcPUoC2lr8k",
+    "instagram": "https://www.instagram.com/reel/DhneWeKhQw0/"
    },
    "caption_at_post": "Two railroads tried to crush Rockefeller. It made him richer.\n\nKevin Trudeau tells the story this way. The only two railroads carrying Rockefeller's kerosene teamed up and tripled their prices. He was almost broke and angry.\n\nHe walked his refineries and asked why oil needed railroads at all. It already moved through a pipe, so he built a pipeline across America, at about a third of what the railroads charged.\n\nKevin's point: the challenge held the seed of a greater benefit.\n\nWhat setback could you turn around?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #wealth #success #kevintrudeau",
    "posted_at": "2026-12-27T19:23",
    "tiktok_file": "KT_MINDSET46--01_rockefellerpipe_59s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "ig_posted_at": "2026-12-31T09:47"
   },
   {
    "file": "KT_MINDSET46/01_teachable_39s.mp4",

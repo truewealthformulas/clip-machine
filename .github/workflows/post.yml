@@ -95,10 +95,10 @@ jobs:
           # 5 a day, 5 Nov 2026, the owner: "lets post 5 per day".
           KT_SLOTS: "07:00,08:30,10:00,11:45,12:30,13:45,16:00,19:00,20:30,21:30"   # 18 Nov: 10 a day (YouTube + TikTok)
           YTFB_PER_DAY: "2"    # 17 Dec: owner OK, fewer better posts (was 4)
-          YT_PER_DAY: "1"       # 26 Dec: owner "yes do all" - 1 a day, evening, avatar version only (was 2)
-          YT_MIN_GAP_H: "5"
-          YT_EARLIEST: "18:30"
-          YT_NEED_REACT: "1"
+          YT_PER_DAY: "5"       # 31 Dec: owner - 5 a day, Kevin wide, a complete point under a minute (was 1)
+          YT_MIN_GAP_H: "2"
+          YT_EARLIEST: "07:00"
+          YT_NEED_REACT: "0"
           YT_PICK_STORIES: "0"
           YTFB_MIN_GAP_H: "6"
           TT_PER_DAY: "3"      # 17 Dec: owner OK, fewer better posts (was 4)

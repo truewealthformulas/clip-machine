@@ -16129,7 +16129,9 @@
    "bytes": 10767311,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "cover": "KT_DEBT5--01_underfive_37s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_DEBT5/02_zerobalance_43s.mp4",
@@ -16137,7 +16139,9 @@
    "bytes": 11289234,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "cover": "KT_DEBT5--02_zerobalance_43s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_KROC/01_colonelsanders_50s.mp4",
@@ -16145,7 +16149,9 @@
    "bytes": 17097761,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "cover": "KT_KROC--01_colonelsanders_50s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_MEMORY2/01_seventhgrade_40s.mp4",
@@ -16153,7 +16159,9 @@
    "bytes": 14454884,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "cover": "KT_MEMORY2--01_seventhgrade_40s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_PRAYER7/01_stopbegging_54s.mp4",
@@ -16161,7 +16169,9 @@
    "bytes": 19257278,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "cover": "KT_PRAYER7--01_stopbegging_54s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_RELATIONSHIPS17/01_workinside_51s.mp4",
@@ -16169,7 +16179,9 @@
    "bytes": 15568729,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "cover": "KT_RELATIONSHIPS17--01_workinside_51s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_RELATIONSHIPS6/01_boundaryrain_39s.mp4",
@@ -16177,7 +16189,9 @@
    "bytes": 12524958,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "cover": "KT_RELATIONSHIPS6--01_boundaryrain_39s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_SUCCESS34/01_buttonspushed_40s.mp4",
@@ -16185,7 +16199,9 @@
    "bytes": 14485143,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "cover": "KT_SUCCESS34--01_buttonspushed_40s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_WEALTH14/01_painoptional_43s.mp4",
@@ -16193,7 +16209,9 @@
    "bytes": 14779825,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "cover": "KT_WEALTH14--01_painoptional_43s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_WEALTH39/01_deservemoney_39s.mp4",
@@ -16201,7 +16219,9 @@
    "bytes": 13726557,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "cover": "KT_WEALTH39--01_deservemoney_39s__coverP3.jpg",
+   "prem_v": 3
   }
  ],
  "replan_v": 3

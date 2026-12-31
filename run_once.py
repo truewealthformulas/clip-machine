@@ -158,7 +158,7 @@ def main():
         held = json.load(open(os.path.join(HERE, "factory", "held_clips.json")))
         n = 0
         for c in man["clips"]:
-            if c["file"] in held and not c.get("done") and not c.get("posted_at"):
+            if isinstance(held.get(c["file"]), str) and not c.get("done") and not c.get("posted_at"):
                 c["done"], c["scheduled_at"] = True, None
                 n += 1
         if n:
@@ -188,6 +188,19 @@ def main():
             log(f"how-to first: {mf} clip(s) moved to the Instagram hours")
     except Exception as e:
         log(f"how-to first skipped: {e}")
+    try:       # clips on hold until a date (being re-cut): {"until": "...", "why": "..."}
+        now = engine.now_local().strftime("%Y-%m-%dT%H:%M")
+        held = json.load(open(os.path.join(HERE, "factory", "held_clips.json")))
+        for c in man["clips"]:
+            u = held[c["file"]].get("until", "") if isinstance(held.get(c["file"]), dict) else ""
+            if u > now and not c.get("posted_at") and (c.get("scheduled_at") or "")[:16] < u:
+                c["scheduled_at"] = c["hold_until"] = u
+                engine.save(man)
+                log(f"on hold until {u}: {c['file']}")
+            elif c.get("hold_until") and c["hold_until"] <= now:
+                c.pop("hold_until")
+    except Exception as e:
+        log(f"timed hold skipped: {e}")
 
     idxs, moved = engine.due_clips(man)
     if dry:
@@ -548,7 +561,8 @@ def method_first(man, engine):
     soon = (engine.now_local().replace(tzinfo=None) + timedelta(minutes=20)).strftime("%Y-%m-%dT%H:%M")
     idx = [i for i, c in enumerate(man["clips"])
            if (c.get("scheduled_at") or "")[:16] > soon and not c.get("posted_at") and not c.get("done")
-           and not c.get("posting") and not c.get("retry_only") and int(c.get("react_v") or 2) >= 2]
+           and not c.get("posting") and not c.get("retry_only") and int(c.get("react_v") or 2) >= 2
+           and not c.get("hold_until")]
     idx.sort(key=lambda i: man["clips"][i]["scheduled_at"])
     morning = [i for i in idx if ig_window_ok(datetime.strptime(man["clips"][i]["scheduled_at"][:16], "%Y-%m-%dT%H:%M"))]
     waiting = [i for i in idx if i not in morning and is_method(man["clips"][i])]

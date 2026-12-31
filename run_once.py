@@ -385,6 +385,10 @@ def main():
                     side_held[plat] = "held - already on YouTube (same clip or same title)"
                 elif plat == "youtube" and now.strftime("%H:%M") < os.environ.get("YT_EARLIEST", "00:00"):
                     side_held[plat] = "held - YouTube posts in the evening prime time"
+                elif (plat == "youtube" and int(clip.get("react_v") or 0) and os.environ.get("YT_AVATAR", "0") != "1"
+                      and not clip.get("yt_wide") and clip.get("ig_look") != "wide"):
+                    # 31 Dec 2026, owner: YouTube gets normal videos only, no avatar.
+                    side_held[plat] = "held - YouTube only gets videos without the avatar"
                 elif (plat == "youtube" and os.environ.get("YT_NEED_REACT") == "1"
                       and int(clip.get("react_v") or 0) < 2
                       and any(int(c.get("react_v") or 0) >= 2 and not (c.get("status") or {}).get("youtube")
@@ -392,7 +396,7 @@ def main():
                     # 26 Dec 2026, owner "yes do all": YouTube only gets the avatar
                     # version (our face + reaction + white-box title = original content).
                     side_held[plat] = "held - YouTube waits for the avatar version"
-                elif plat == "youtube" and os.environ.get("YT_PICK_STORIES", "1") == "1":
+                elif plat == "youtube" and os.environ.get("YT_PICK_STORIES", "1") == "1" and not clip.get("yt_wide"):
                     # 11 Dec 2026: YouTube keeps its spots for story clips with a
                     # full-screen short cut, while enough slots are left today.
                     weak = []

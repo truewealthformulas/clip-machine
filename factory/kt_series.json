@@ -8952,5 +8952,41 @@
     "cta_kind": "offer"
    }
   ]
+ },
+ "happiness_v6pdgp9_p4": {
+  "source": "v6pdgp9.mp4",
+  "brand": "KT_HAPPINESS4",
+  "note": "",
+  "clips": [
+   {
+    "slug": "cocacolarecipe",
+    "in": 546.94,
+    "out": 585.15,
+    "hook": [
+     "The Secret Original",
+     "Coca-Cola Formula"
+    ],
+    "caption": "The original Coca-Cola had only four ingredients.\n\nKevin Trudeau lists them: cocaine, kola nut, carbonated water and cane sugar. The kola nut gave caffeine and the brown color.\n\nHe explains that the cocaine gave you a lift and the caffeine gave you energy, so both affected your emotions and energy levels. That is how it competed for the lift people wanted.\n\nDid you know what the first recipe contained?\n\nKevin's daily nutrition pick is in my highlights.\n\n#ad #energy #secret #kevintrudeau",
+    "cta_kind": "offer"
+   }
+  ]
+ },
+ "relationships_v6rv5w3_p5": {
+  "source": "v6rv5w3.mp4",
+  "brand": "KT_RELATIONSHIPS18",
+  "note": "",
+  "clips": [
+   {
+    "slug": "recognitioncraving",
+    "in": 1682.09,
+    "out": 1708.8,
+    "hook": [
+     "Why Recognition Drives",
+     "Success Every Time"
+    ],
+    "caption": "Why recognition motivates people more than almost anything.\n\nKevin explains that many people crave attention, accolades and praise above all else. He calls it an amazing motivator that has been used throughout history.\n\nA plaque or an award is enough to make people work hard.\n\nWhen did a little recognition last light you up?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
+    "cta_kind": "question"
+   }
+  ]
  }
 }

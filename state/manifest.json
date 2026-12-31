@@ -10156,7 +10156,9 @@
     "kevin_s": 33.3,
     "total_s": 37.9
    },
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_RELATIONSHIPS12--02_twominds_38s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_MINDSET53/01_halfinchfromground_54s.mp4",
@@ -10322,7 +10324,9 @@
     "kevin_s": 28.9,
     "total_s": 33.5
    },
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_MANIFESTING24--01_missingwealthfrequency_53s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_MANIFESTING25/01_dreampicture_41s.mp4",
@@ -10551,7 +10555,9 @@
     "kevin_s": 32.2,
     "total_s": 36.8
    },
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_WEALTH43--01_cheapmotel_59s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_ADVERSITY28/01_rockbottombuilds_42s.mp4",
@@ -10595,7 +10601,9 @@
     "kevin_s": 32.5,
     "total_s": 37.1
    },
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_ADVERSITY28--01_rockbottombuilds_42s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_MANIFESTING27/01_notjustmoney_44s.mp4",
@@ -10639,7 +10647,9 @@
     "kevin_s": 33.1,
     "total_s": 37.7
    },
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_MANIFESTING27--01_notjustmoney_44s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_MONEY19/01_notgoodenough_43s.mp4",
@@ -10719,7 +10729,9 @@
     "kevin_s": 28.4,
     "total_s": 32.1
    },
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_SUCCESS60--01_thinkcircle_48s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_WEALTH46/01_richnature_56s.mp4",
@@ -10799,7 +10811,9 @@
     "kevin_s": 33.8,
     "total_s": 36.7
    },
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_ADVERSITY29--01_everyonehasproblems_34s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_MONEY20/01_privateclubdish_49s.mp4",
@@ -10953,7 +10967,9 @@
     "kevin_s": 31.1,
     "total_s": 34.3
    },
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_RELATIONSHIPS13--01_nobodydrainsyou_48s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_SPIRITUAL/01_inheritedmoneyfear_35s.mp4",
@@ -11090,7 +11106,9 @@
     "kevin_s": 33.8,
     "total_s": 36.7
    },
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_LETTINGGO8--01_allowingstate_41s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_MONEY22/02_onethingmillionaires_61s.mp4",
@@ -11134,7 +11152,9 @@
     "kevin_s": 34.0,
     "total_s": 38.6
    },
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_MONEY22--02_onethingmillionaires_61s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_SUCCESS62/01_spacedrepetition_55s.mp4",
@@ -11178,7 +11198,9 @@
     "kevin_s": 31.4,
     "total_s": 34.4
    },
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_SUCCESS62--01_spacedrepetition_55s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_WEALTH49/01_followleader_46s.mp4",
@@ -12909,7 +12931,7 @@
    "cover": "KT_MANIFESTING11--01_whybookfail_44s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
-   "ig_file": "KT_MANIFESTING11--01_whybookfail_44s__ig.mp4",
+   "ig_file": "KT_MANIFESTING11--01_whybookfail_44s__igw.mp4",
    "style": "T5",
    "t5_v": 5,
    "cine_v": 20,
@@ -12922,7 +12944,9 @@
     "total_s": 30.7
    },
    "prem_v": 3,
-   "hd_avatar": 1
+   "hd_avatar": 1,
+   "ig_full": "KT_MANIFESTING11--01_whybookfail_44s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_MANIFESTING35/01_manifestwrong_49s.mp4",
@@ -13065,7 +13089,7 @@
    "cover": "KT_MILLIONAIRE--01_networthnotsales_40s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
-   "ig_file": "KT_MILLIONAIRE--01_networthnotsales_40s__ig.mp4",
+   "ig_file": "KT_MILLIONAIRE--01_networthnotsales_40s__igw.mp4",
    "style": "T5",
    "t5_v": 5,
    "cine_v": 20,
@@ -13085,7 +13109,9 @@
    "posted_at": "2026-12-24T13:08",
    "tiktok_file": "KT_MILLIONAIRE--01_networthnotsales_40s__tt.mp4",
    "tt_extra": "ready",
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_full": "KT_MILLIONAIRE--01_networthnotsales_40s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_MILLIONAIRE2/01_peptalk_32s.mp4",
@@ -13293,7 +13319,7 @@
    "cover": "KT_MINDSET18--02_happybeforemoney_44s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
-   "ig_file": "KT_MINDSET18--02_happybeforemoney_44s__ig.mp4",
+   "ig_file": "KT_MINDSET18--02_happybeforemoney_44s__igw.mp4",
    "style": "T5",
    "t5_v": 5,
    "cine_v": 20,
@@ -13306,7 +13332,9 @@
     "total_s": 35.0
    },
    "prem_v": 3,
-   "hd_avatar": 1
+   "hd_avatar": 1,
+   "ig_full": "KT_MINDSET18--02_happybeforemoney_44s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_MINDSET2/01_glassesanalogy_57s.mp4",
@@ -13452,7 +13480,9 @@
    "caption_at_post": "You didn't ask for it. Did you still create it?\n\nKevin Trudeau says he asked the universe to free him from his companies so he could focus on his mission and his writing. What arrived was a set of circumstances he never pictured.\n\nHis view: you manifest what you need, not always the method you expected. Some things are off your radar and you have to trust them.\n\nSo he asks you to see it differently. It isn't happening to you. It's happening for you.\n\nWhat hard thing in your life might be happening for you?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
    "posted_at": "2026-12-25T11:51",
    "cover": "KT_MINDSET43--01_askeduniverse_47s__coverP3.jpg",
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_MINDSET43--01_askeduniverse_47s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_MINDSET46/01_rockefellerpipe_59s.mp4",
@@ -13597,7 +13627,9 @@
    "caption_at_post": "One book took him from the bottom of the pay scale to the top.\n\nKevin Trudeau remembers a full-page magazine ad from 1970. It showed Liberace and a book called The Magic of Believing.\n\nLiberace said the book took him from one of the lowest-paid performers in the world to one of the highest-paid. It gave his brain the confidence and knowingness that he could have what he wanted if he changed his vibration.\n\nHis word for it was belief, and it made all the difference.\n\nWhat do you believe is possible for you?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #confidence #kevintrudeau",
    "posted_at": "2026-12-24T11:32",
    "cover": "KT_MINDSET52--01_liberace_37s__coverP3.jpg",
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_MINDSET52--01_liberace_37s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_MINDSET52/01_richwave_33s.mp4",
@@ -14144,7 +14176,9 @@
    "tiktok_file": "KT_SUCCESS2--02_memoryinstitute_37s__tt.mp4",
    "tt_extra": "ready",
    "cover": "KT_SUCCESS2--02_memoryinstitute_37s__coverP3.jpg",
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_SUCCESS2--02_memoryinstitute_37s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_SUCCESS29/02_degreememory_55s.mp4",
@@ -14181,7 +14215,9 @@
    "tiktok_file": "KT_SUCCESS29--02_degreememory_55s__tt.mp4",
    "tt_extra": "ready",
    "cover": "KT_SUCCESS29--02_degreememory_55s__coverP3.jpg",
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_SUCCESS29--02_degreememory_55s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_SUCCESS50/01_failurehabits_32s.mp4",
@@ -14282,7 +14318,9 @@
    "tiktok_file": "KT_SUCCESS54--01_knowingnothing_38s__tt.mp4",
    "tt_extra": "ready",
    "cover": "KT_SUCCESS54--01_knowingnothing_38s__coverP3.jpg",
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_SUCCESS54--01_knowingnothing_38s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_SUCCESS58/01_givingback_31s.mp4",
@@ -14481,7 +14519,9 @@
    "tiktok_file": "KT_WEALTH3--01_safeworthy_54s__tt.mp4",
    "tt_extra": "ready",
    "cover": "KT_WEALTH3--01_safeworthy_54s__coverP3.jpg",
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_WEALTH3--01_safeworthy_54s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_WEALTH31/01_speakoutloud_33s.mp4",
@@ -14623,7 +14663,9 @@
    "caption_at_post": "Three beliefs about money that wealthy people hold.\n\nKevin Trudeau names three pillars that wealthy people are solid on. First, that money is safe to have. Second, that money is good. Third, that they deserve it.\n\nHe explains that many people grew up hearing the opposite: that money makes you a target and that money is the root of all evil. Those inherited beliefs quietly shape what we allow ourselves to have.\n\nWhich of the three is hardest for you to believe?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #rich #mindset",
    "posted_at": "2026-12-22T12:11",
    "cover": "KT_WEALTH34--02_threepillars_54s__coverP3.jpg",
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_WEALTH34--02_threepillars_54s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_WEALTH37/01_debtfreedream_35s.mp4",
@@ -14660,7 +14702,9 @@
    "tiktok_file": "KT_WEALTH37--01_debtfreedream_35s__tt.mp4",
    "tt_extra": "ready",
    "cover": "KT_WEALTH37--01_debtfreedream_35s__coverP3.jpg",
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_WEALTH37--01_debtfreedream_35s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_WEALTH41/01_memorycred_41s.mp4",
@@ -14804,7 +14848,9 @@
    "caption_at_post": "Why clearing out what you dislike comes before setting goals.\n\nKevin explains that the first step is always asking what you don't like. That could be in your life, your business or your relationships.\n\nOnce that is clear, you can describe what you do want as an end result. His example is doing something you enjoy that excites you to get up in the morning.\n\nWhat is one thing you are finally done putting up with?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #goals #success #mindset",
    "posted_at": "2026-12-23T15:47",
    "cover": "KT_WEALTH45--01_dontwant_49s__coverP3.jpg",
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_file": "KT_WEALTH45--01_dontwant_49s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_WEALTH50/01_notquitting_55s.mp4",
@@ -14915,7 +14961,9 @@
    "links": {},
    "posted_at": "2026-12-30T15:58",
    "tiktok_file": "KT_WEALTH54--01_nomoneynodegree_34s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "ig_file": "KT_WEALTH54--01_nomoneynodegree_34s__igw.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_WEALTH63/01_coursesfail_55s.mp4",
@@ -15058,7 +15106,7 @@
    "cover": "KT_MANIFESTING36--01_dreamvsaim_46s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
-   "ig_file": "KT_MANIFESTING36--01_dreamvsaim_46s__ig.mp4",
+   "ig_file": "KT_MANIFESTING36--01_dreamvsaim_46s__igw.mp4",
    "cine_v": 20,
    "react_v": 2,
    "react": {
@@ -15074,7 +15122,9 @@
    },
    "caption_at_post": "Dream big, but don't live in the dream world.\n\nKevin Trudeau explains the difference between a dream and a chief aim. A dream can be huge, even unreasonable, and he says you should dream big.\n\nBut if you only think about the unreasonable thing, he says you lose focus on reality. So you dream, then come back and focus on a reasonable target.\n\nWhich are you spending more time on right now, the dream or the plan?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #goals #mindset #kevintrudeau",
    "posted_at": "2026-12-22T16:25",
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_full": "KT_MANIFESTING36--01_dreamvsaim_46s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_MANIFESTING37/01_criminalexchange_57s.mp4",
@@ -15223,7 +15273,7 @@
    "cover": "KT_INFLUENCE--01_persuasionmyth_60s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
-   "ig_file": "KT_INFLUENCE--01_persuasionmyth_60s__ig.mp4",
+   "ig_file": "KT_INFLUENCE--01_persuasionmyth_60s__igw.mp4",
    "cine_v": 20,
    "react_v": 2,
    "react": {
@@ -15240,7 +15290,9 @@
    },
    "caption_at_post": "Most people have persuasion completely backwards.\n\nKevin explains that the art of persuasion is not trying to convince somebody or leading them down a road until they buy into your idea. He calls that the myth.\n\nWe're not steering anyone to agree with a certain idea. He says that's what most people think persuasion is, and it's not what wealthy people do.\n\nWhich have you tried more: convincing or listening?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
    "posted_at": "2026-12-29T14:03",
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_full": "KT_INFLUENCE--01_persuasionmyth_60s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_INFLUENCE/01_stopthinkingmoney_42s.mp4",
@@ -15265,7 +15317,7 @@
    "cover": "KT_INFLUENCE--01_stopthinkingmoney_42s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
-   "ig_file": "KT_INFLUENCE--01_stopthinkingmoney_42s__ig.mp4",
+   "ig_file": "KT_INFLUENCE--01_stopthinkingmoney_42s__igw.mp4",
    "cine_v": 20,
    "react_v": 2,
    "react": {
@@ -15282,7 +15334,9 @@
     "tiktok": "https://tiktok.com/@thesuccessclubco/video/7725218441195556104"
    },
    "caption_at_post": "Forget what you can get. Think about what helps the other person.\n\nKevin explains that when your mind is stuck on how to make more money, the focus stays on yourself. He says the emphasis has to be on the other person, and when the intention changes, everything falls into place.\n\nHis point: coming from genuine interest matters more than finding the perfect words. People don't care how much you know until they first know how much you care.\n\nWhere could you put the other person first this week?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #success #kevintrudeau",
-   "posted_at": "2026-12-30T17:06"
+   "posted_at": "2026-12-30T17:06",
+   "ig_full": "KT_INFLUENCE--01_stopthinkingmoney_42s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_INFLUENCE/02_stutterertomaster_59s.mp4",
@@ -15581,7 +15635,7 @@
    "cover": "KT_SUCCESS78--01_changeinside_36s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
-   "ig_file": "KT_SUCCESS78--01_changeinside_36s__ig.mp4",
+   "ig_file": "KT_SUCCESS78--01_changeinside_36s__igw.mp4",
    "cine_v": 20,
    "react_v": 2,
    "react": {
@@ -15600,7 +15654,9 @@
    "caption_at_post": "Change your thinking and the conditions of your life follow.\n\nKevin explains an old hermetic principle: as within, so without. When you change your thinking, the frequency you put out changes too, and so does the experience you have of life.\n\nHe says the shift starts on the inside, long before anything changes on the outside.\n\nWhich inner belief would you most like to change first?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #confidence #mindset #kevintrudeau",
    "posted_at": "2026-12-30T18:52",
    "tiktok_file": "KT_SUCCESS78--01_changeinside_36s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "ig_full": "KT_SUCCESS78--01_changeinside_36s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_WEALTH65/01_cubancard_46s.mp4",
@@ -15784,7 +15840,7 @@
    "cover": "KT_MANIFESTING44--01_magicofsuccess_41s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
-   "ig_file": "KT_MANIFESTING44--01_magicofsuccess_41s__ig.mp4",
+   "ig_file": "KT_MANIFESTING44--01_magicofsuccess_41s__igw.mp4",
    "cine_v": 20,
    "react_v": 2,
    "react": {
@@ -15801,7 +15857,9 @@
    },
    "caption_at_post": "Is there one magic trick behind getting what you want?\n\nKevin Trudeau says no. He describes success as a recipe with about forty points, and says every one of them matters. Some matter more than others, but each is a real ingredient.\n\nHe compares it to baking a cake. Flour is the big one, but the cinnamon and the small things are what make it fantastic.\n\nWhich ingredient in your own life is missing?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #goals #kevintrudeau",
    "posted_at": "2026-12-27T13:03",
-   "prem_v": 3
+   "prem_v": 3,
+   "ig_full": "KT_MANIFESTING44--01_magicofsuccess_41s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_HABITS2/01_mussels_63s.mp4",
@@ -15822,7 +15880,7 @@
    "cta_variant": 0,
    "cine_cover": 20,
    "tiktok_file": "KT_HABITS2--01_mussels_63s__tt.mp4",
-   "ig_file": "KT_HABITS2--01_mussels_63s__ig.mp4",
+   "ig_file": "KT_HABITS2--01_mussels_63s__igw.mp4",
    "cine_v": 20,
    "react_v": 2,
    "react": {
@@ -15834,7 +15892,9 @@
     "total_s": 36.6
    },
    "prem_v": 3,
-   "hd_avatar": 1
+   "hd_avatar": 1,
+   "ig_full": "KT_HABITS2--01_mussels_63s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_MONEY33/01_jobswalk_41s.mp4",
@@ -16181,7 +16241,7 @@
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_PURPOSE--01_dutyandbliss_45s__tt.mp4",
-   "ig_file": "KT_PURPOSE--01_dutyandbliss_45s__ig.mp4",
+   "ig_file": "KT_PURPOSE--01_dutyandbliss_45s__igw.mp4",
    "cine_v": 20,
    "react_v": 2,
    "react": {
@@ -16193,7 +16253,9 @@
     "total_s": 35.8
    },
    "prem_v": 3,
-   "hd_avatar": 1
+   "hd_avatar": 1,
+   "ig_full": "KT_PURPOSE--01_dutyandbliss_45s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_WEALTH67/01_fivefriends_52s.mp4",
@@ -16214,7 +16276,7 @@
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_WEALTH67--01_fivefriends_52s__tt.mp4",
-   "ig_file": "KT_WEALTH67--01_fivefriends_52s__ig.mp4",
+   "ig_file": "KT_WEALTH67--01_fivefriends_52s__igw.mp4",
    "cine_v": 20,
    "react_v": 2,
    "react": {
@@ -16226,7 +16288,9 @@
     "total_s": 38.1
    },
    "prem_v": 3,
-   "hd_avatar": 1
+   "hd_avatar": 1,
+   "ig_full": "KT_WEALTH67--01_fivefriends_52s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_SUCCESS79/01_arnoldrealestate_57s.mp4",
@@ -16283,7 +16347,7 @@
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_SMART--01_waltdisney_55s__tt.mp4",
-   "ig_file": "KT_SMART--01_waltdisney_55s__ig.mp4",
+   "ig_file": "KT_SMART--01_waltdisney_55s__igw.mp4",
    "cine_v": 20,
    "react_v": 2,
    "react": {
@@ -16294,7 +16358,9 @@
     "kevin_s": 32.8,
     "total_s": 37.4
    },
-   "hd_avatar": 1
+   "hd_avatar": 1,
+   "ig_full": "KT_SMART--01_waltdisney_55s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_MEDITATION5/01_attitudemoney_66s.mp4",
@@ -16313,12 +16379,14 @@
    "prem_v": 3,
    "cine_cover": 20,
    "tiktok_file": "KT_MEDITATION5--01_attitudemoney_66s__tt.mp4",
-   "ig_file": "KT_MEDITATION5--01_attitudemoney_66s__ig.mp4",
+   "ig_file": "KT_MEDITATION5--01_attitudemoney_66s__igw.mp4",
    "yt_file": "KT_MEDITATION5--01_attitudemoney_66s__yt.mp4",
    "cine_v": 20,
    "scheduled_at": "2026-12-31T20:40",
    "cta_keyword": "GOALS",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "ig_full": "KT_MEDITATION5--01_attitudemoney_66s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_DEBT5/01_underfive_37s.mp4",
@@ -16366,9 +16434,11 @@
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_DEBT5--02_zerobalance_43s__tt.mp4",
-   "ig_file": "KT_DEBT5--02_zerobalance_43s__ig.mp4",
+   "ig_file": "KT_DEBT5--02_zerobalance_43s__igw.mp4",
    "yt_file": "KT_DEBT5--02_zerobalance_43s__yt.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "ig_full": "KT_DEBT5--02_zerobalance_43s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_KROC/01_colonelsanders_50s.mp4",
@@ -16425,9 +16495,11 @@
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_MEMORY2--01_seventhgrade_40s__tt.mp4",
-   "ig_file": "KT_MEMORY2--01_seventhgrade_40s__ig.mp4",
+   "ig_file": "KT_MEMORY2--01_seventhgrade_40s__igw.mp4",
    "yt_file": "KT_MEMORY2--01_seventhgrade_40s__yt.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "ig_full": "KT_MEMORY2--01_seventhgrade_40s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_PRAYER7/01_stopbegging_54s.mp4",
@@ -16488,9 +16560,11 @@
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_RELATIONSHIPS6--01_boundaryrain_39s__tt.mp4",
-   "ig_file": "KT_RELATIONSHIPS6--01_boundaryrain_39s__ig.mp4",
+   "ig_file": "KT_RELATIONSHIPS6--01_boundaryrain_39s__igw.mp4",
    "yt_file": "KT_RELATIONSHIPS6--01_boundaryrain_39s__yt.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "ig_full": "KT_RELATIONSHIPS6--01_boundaryrain_39s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_SUCCESS34/01_buttonspushed_40s.mp4",
@@ -16538,9 +16612,11 @@
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_WEALTH14--01_painoptional_43s__tt.mp4",
-   "ig_file": "KT_WEALTH14--01_painoptional_43s__ig.mp4",
+   "ig_file": "KT_WEALTH14--01_painoptional_43s__igw.mp4",
    "yt_file": "KT_WEALTH14--01_painoptional_43s__yt.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "ig_full": "KT_WEALTH14--01_painoptional_43s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_WEALTH39/01_deservemoney_39s.mp4",
@@ -16562,9 +16638,11 @@
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_WEALTH39--01_deservemoney_39s__tt.mp4",
-   "ig_file": "KT_WEALTH39--01_deservemoney_39s__ig.mp4",
+   "ig_file": "KT_WEALTH39--01_deservemoney_39s__igw.mp4",
    "yt_file": "KT_WEALTH39--01_deservemoney_39s__yt.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "ig_full": "KT_WEALTH39--01_deservemoney_39s__ig.mp4",
+   "ig_look": "wide"
   },
   {
    "file": "KT_HAPPINESS4/01_cocacolarecipe_38s.mp4",
@@ -16612,9 +16690,11 @@
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_RELATIONSHIPS18--01_recognitioncraving_27s__tt.mp4",
-   "ig_file": "KT_RELATIONSHIPS18--01_recognitioncraving_27s__ig.mp4",
+   "ig_file": "KT_RELATIONSHIPS18--01_recognitioncraving_27s__igw.mp4",
    "yt_file": "KT_RELATIONSHIPS18--01_recognitioncraving_27s__yt.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "ig_full": "KT_RELATIONSHIPS18--01_recognitioncraving_27s__ig.mp4",
+   "ig_look": "wide"
   }
  ],
  "replan_v": 3

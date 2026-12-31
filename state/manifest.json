@@ -6560,7 +6560,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MINDSET40--01_blessenemies_40s__cover17.jpg",
+   "cover": "KT_MINDSET40--01_blessenemies_40s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 17,
    "scheduled_at": "2026-12-02T08:29",
@@ -6579,7 +6579,8 @@
     "hook": "Bless the teacher who yelled at you. That is the hard part.",
     "kevin_s": 32.3,
     "total_s": 35.7
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MINDSET40/01_noteasy_33s.mp4",
@@ -7327,7 +7328,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_ATTITUDE5--02_stupidstatement_53s__cover17.jpg",
+   "cover": "KT_ATTITUDE5--02_stupidstatement_53s__coverP3.jpg",
    "cover_v": 4,
    "cine_v": 17,
    "scheduled_at": "2026-12-01T21:00",
@@ -7346,7 +7347,8 @@
     "hook": "\"That's a stupid statement.\" That was Kevin's first reaction.",
     "kevin_s": 33.3,
     "total_s": 37.9
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_BUSINESS5/01_commskills_34s.mp4",
@@ -11065,7 +11067,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_LETTINGGO8--01_allowingstate_41s__cover17.jpg",
+   "cover": "KT_LETTINGGO8--01_allowingstate_41s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 17,
    "tiktok_file": "KT_LETTINGGO8--01_allowingstate_41s__tt.mp4",
@@ -11086,7 +11088,8 @@
     "title": "The third step of letting go",
     "kevin_s": 33.8,
     "total_s": 36.7
-   }
+   },
+   "prem_v": 3
   },
   {
    "file": "KT_MONEY22/02_onethingmillionaires_61s.mp4",
@@ -12387,7 +12390,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MINDSET60--02_buttonspushed_39s__cover.jpg",
+   "cover": "KT_MINDSET60--02_buttonspushed_39s__coverP3.jpg",
    "cover_v": 4,
    "scheduled_at": "2026-12-15T14:10",
    "cta_keyword": "GOALS",
@@ -12399,7 +12402,8 @@
     "tiktok": "https://tiktok.com/@thesuccessclubco/video/7719611085002738951"
    },
    "caption_at_post": "Someone keeps pushing your buttons. What if they're doing you a favor?\n\nKevin Trudeau suggests looking at a difficult person like a personal trainer. Every time they push a button, they show you something in you that is being triggered, and that's what you can work on.\n\nOnce you clear it, he says, that person can say or do anything and it has no effect on you. He ends with Eleanor Roosevelt's line: nobody can upset you without your permission.\n\nWhat is one button someone pushes in you that you'd like to remove?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #happiness #kevintrudeau",
-   "posted_at": "2026-12-15T14:16"
+   "posted_at": "2026-12-15T14:16",
+   "prem_v": 3
   },
   {
    "file": "KT_SUCCESS73/01_harvestseeds_52s.mp4",
@@ -12632,7 +12636,9 @@
    },
    "posted_at": "2026-12-17T08:30",
    "tiktok_file": "KT_TRUTH2--01_nooneowns_51s__tt.mp4",
-   "tt_extra": "already live"
+   "tt_extra": "already live",
+   "cover": "KT_TRUTH2--01_nooneowns_51s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_TRUTH2/02_badteacher_41s.mp4",
@@ -12693,7 +12699,9 @@
    "caption_at_post": "The Grab founder had no air conditioning, no Wi-Fi and no pay.\n\nKevin Trudeau tells the story of how he built a super app. He worked 15 to 20 hours a day, seven days a week, in a hot, humid Malaysian room with no ventilation, tethering to his phone to get online.\n\nKevin's point is simple: the man was willing to do whatever it took. Most people are not, and that is the difference.\n\nWhat would you put up with to build something of your own?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #business #success #mindset",
    "posted_at": "2026-12-16T11:43",
    "tiktok_file": "KT_WEALTH61--01_grabnowifi_53s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "cover": "KT_WEALTH61--01_grabnowifi_53s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_ADVERSITY33/01_everyrichdisaster_47s.mp4",
@@ -13020,7 +13028,7 @@
    "scheduled_at": "2026-12-19T08:43",
    "cta_keyword": "GOALS",
    "cta_variant": 9,
-   "cover": "KT_MEMORY9--01_brainmuscle_31s__cover20.jpg",
+   "cover": "KT_MEMORY9--01_brainmuscle_31s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_MEMORY9--01_brainmuscle_31s__tt.mp4",
@@ -13035,7 +13043,8 @@
     "youtube": "https://youtube.com/shorts/iTaP7M2sKL8",
     "tiktok": "https://tiktok.com/@thesuccessclubco/video/7721012526015712564"
    },
-   "posted_at": "2026-12-19T08:54"
+   "posted_at": "2026-12-19T08:54",
+   "prem_v": 3
   },
   {
    "file": "KT_MILLIONAIRE/01_networthnotsales_40s.mp4",
@@ -13133,7 +13142,7 @@
    "scheduled_at": "2026-12-22T21:45",
    "cta_keyword": "GOALS",
    "cta_variant": 38,
-   "cover": "KT_MINDSET10--01_nailpain_47s__cover20.jpg",
+   "cover": "KT_MINDSET10--01_nailpain_47s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_MINDSET10--01_nailpain_47s__tt.mp4",
@@ -13148,7 +13157,8 @@
    },
    "caption_at_post": "Why won't a dog move off a nail? Because moving hurts more.\n\nKevin Trudeau tells a story about a man having tea on a Southern porch. An old hound dog keeps groaning as it lies on a nail, and the man asks why it won't just move. The answer: it doesn't hurt enough yet.\n\nKevin says change often starts the same way. You have to get truly fed up with something before you act, because a nail that is painful enough gets you moving.\n\nWhat is the nail you keep lying on?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
    "posted_at": "2026-12-22T21:52",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "prem_v": 3
   },
   {
    "file": "KT_MINDSET17/01_fineintheend_31s.mp4",
@@ -13312,7 +13322,7 @@
    "scheduled_at": "2026-12-20T07:30",
    "cta_keyword": "GOALS",
    "cta_variant": 14,
-   "cover": "KT_MINDSET2--01_glassesanalogy_57s__cover20.jpg",
+   "cover": "KT_MINDSET2--01_glassesanalogy_57s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_MINDSET2--01_glassesanalogy_57s__tt.mp4",
@@ -13328,7 +13338,8 @@
     "tiktok": "https://tiktok.com/@thesuccessclubco/video/7721364787547999508"
    },
    "caption_at_post": "Ad: Kevin Trudeau tells a story from his school days.\n\nAs a kid, he thought the blurry blackboard was just how everyone saw it. Then a teacher sent him for an eye exam, he got glasses, and for the first time everything was crystal clear.\n\nHe says he had nothing to compare it against, so he never knew anything was off.\n\nKevin says it is the same with counter intentions. When you release them, you feel something you have never felt before.\n\nWhat is something you only noticed once it changed?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#mindset #awareness #kevintrudeau",
-   "posted_at": "2026-12-20T07:41"
+   "posted_at": "2026-12-20T07:41",
+   "prem_v": 3
   },
   {
    "file": "KT_MINDSET20/01_dreambigsteps_50s.mp4",
@@ -13939,7 +13950,9 @@
     "tiktok": "https://tiktok.com/@thesuccessclubco/video/7721810639240580360"
    },
    "caption_at_post": "Why would anyone put lunch on the calendar?\n\nKevin Trudeau says he writes everything down, not just business. Breakfast, lunch, the gym, meditation, even a haircut all go on the schedule.\n\nThe reason is simple. When someone asks for a meeting, his assistant can see he's already booked. Nobody takes the time he set aside, because it's written down.\n\nWhat do you protect on your calendar, and what do you let get crowded out?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #habits #kevintrudeau",
-   "posted_at": "2026-12-21T12:31"
+   "posted_at": "2026-12-21T12:31",
+   "cover": "KT_PRIORITIES9--01_scheduleeverything_51s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_PRIORITIES9/02_pencilplan_41s.mp4",
@@ -14304,7 +14317,9 @@
     "tiktok": "https://tiktok.com/@thesuccessclubco/video/7721731754985704724"
    },
    "caption_at_post": "A blind king sends a seer to watch a battle he cannot see.\n\nKevin explains a story from the Bhagavad Gita. Arjuna asks Krishna to drive the chariot into the middle of the battlefield so he can assess the situation.\n\nBack in his palace, the blind king has a seer, someone said to remote view. He orders the seer to report everything Arjuna and Krishna say, while a scribe writes it all down.\n\nKevin says this is how we understand how the text was written and who wrote it.\n\nWould you trust a story more if you knew how it was recorded?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #mind #kevintrudeau",
-   "posted_at": "2026-12-21T07:25"
+   "posted_at": "2026-12-21T07:25",
+   "cover": "KT_SUCCESS76--01_seerking_61s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_TRUTH3/01_fastestpath_35s.mp4",
@@ -15202,7 +15217,7 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_INFLUENCE--01_persuasionmyth_60s__cover20.jpg",
+   "cover": "KT_INFLUENCE--01_persuasionmyth_60s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "ig_file": "KT_INFLUENCE--01_persuasionmyth_60s__ig.mp4",
@@ -15221,7 +15236,8 @@
     "tiktok": "https://tiktok.com/@thesuccessclubco/video/7724802849829309697"
    },
    "caption_at_post": "Most people have persuasion completely backwards.\n\nKevin explains that the art of persuasion is not trying to convince somebody or leading them down a road until they buy into your idea. He calls that the myth.\n\nWe're not steering anyone to agree with a certain idea. He says that's what most people think persuasion is, and it's not what wealthy people do.\n\nWhich have you tried more: convincing or listening?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #mindset #kevintrudeau",
-   "posted_at": "2026-12-29T14:03"
+   "posted_at": "2026-12-29T14:03",
+   "prem_v": 3
   },
   {
    "file": "KT_INFLUENCE/01_stopthinkingmoney_42s.mp4",

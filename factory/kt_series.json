@@ -8990,5 +8990,23 @@
     "cta_kind": "question"
    }
   ]
+ },
+ "prayer_v6r8c9a_p6": {
+  "source": "v6r8c9a.mp4",
+  "brand": "KT_PRAYER9",
+  "note": "",
+  "clips": [
+   {
+    "slug": "truthinadvance",
+    "in": 2088.3,
+    "out": 2120.03,
+    "hook": [
+     "How To State",
+     "Your Goals"
+    ],
+    "caption": "\"Isn't that lying?\" Kevin's answer comes from Zig Ziglar.\n\nKevin Trudeau teaches that when you pray, you say something is, even though it isn't yet. Someone asks him whether that is lying.\n\nHe quotes his friend Zig Ziglar, a devout Baptist, who said you are telling the truth in advance. Kevin says that when you collapse time, it is already true.\n\nWhat would you say today if you spoke about your goal as already done?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #goals #mindset",
+    "cta_kind": "question"
+   }
+  ]
  }
 }

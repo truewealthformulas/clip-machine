@@ -1,0 +1,80 @@
+# The full ending back on clips the avatar step had cut at 34 s (factory/full_cut.py, 31 Dec 2026).
+name: full-cut
+on:
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "How many clips"
+        default: "45"
+concurrency:
+  group: full-cut
+  cancel-in-progress: false
+permissions:
+  contents: write
+env:
+  FACTORY_KEY: ${{ secrets.FACTORY_KEY }}
+  PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+  ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.l.outputs.matrix }}
+      count: ${{ steps.l.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - id: l
+        run: python3 factory/full_cut.py list "${{ inputs.count }}"
+  cut:
+    needs: list
+    if: needs.list.outputs.count != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        file: ${{ fromJSON(needs.list.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with: { path: ~/wcache, key: whisper-2ca53bb-small-en-v1 }
+      - run: bash factory/setup.sh
+      - run: pip install -q anthropic onnxruntime
+      - name: Cut the whole point and make the wide video
+        run: |
+          mkdir -p work && cd work
+          cp ../factory/assets/Montserrat.ttf Inter.ttf
+          cp ../factory/assets/PlayfairDisplay.ttf Playfair.ttf
+          python ../factory/full_cut.py one "${{ matrix.file }}"
+      - id: n
+        run: echo "name=full-$(echo '${{ matrix.file }}' | tr '/' '-')" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: { name: "${{ steps.n.outputs.name }}", path: /tmp/full_out, if-no-files-found: ignore, retention-days: 3 }
+  save:
+    needs: cut
+    if: ${{ always() && needs.cut.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "full-*", path: /tmp/fulls }
+      - run: |
+          git config user.name "clip-agents"
+          git config user.email "clip-agents@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 factory/full_cut.py save /tmp/fulls
+            git add state/manifest.json
+            git diff --staged --quiet && exit 0
+            git commit -q -m "full ending: clips cut again $(date -u +%FT%TZ)"
+            git push -q && exit 0
+            sleep 5
+          done
+          exit 1

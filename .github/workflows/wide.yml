@@ -1,0 +1,58 @@
+# The wide look for Instagram (31 Dec 2026, owner "yes", 7-day test) - see factory/wide.py.
+# Runs after each new clip is cut, and every 6 hours as a safety net. Only ig_file changes.
+name: wide
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "make (give clips the wide look) or undo (back to the old cut)"
+        default: "make"
+      count:
+        description: "How many clips"
+        default: "40"
+  workflow_run:
+    workflows: [cinematic, react]
+    types: [completed]
+  schedule:
+    - cron: "35 3,9,15,21 * * *"
+concurrency:
+  group: wide
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  wide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MODE: ${{ inputs.mode || 'make' }}
+      COUNT: ${{ inputs.count || '40' }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q pillow numpy
+      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Make
+        if: ${{ env.MODE == 'make' }}
+        run: |
+          mkdir -p work && cd work
+          cp ../factory/assets/Montserrat.ttf Inter.ttf
+          cp ../factory/assets/PlayfairDisplay.ttf Playfair.ttf
+          python ../factory/wide.py make "$COUNT"
+      - name: Save
+        run: |
+          git config user.name "clip-agents"
+          git config user.email "clip-agents@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            if [ "$MODE" = undo ]; then python factory/wide.py undo; else python factory/wide.py save; fi
+            git add state/manifest.json
+            git diff --staged --quiet && exit 0
+            git commit -q -m "wide look: Instagram $(date -u +%FT%TZ)"
+            git push -q && exit 0
+            sleep 5
+          done
+          exit 1

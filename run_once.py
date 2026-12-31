@@ -154,6 +154,18 @@ def main():
     if fixed:
         engine.save(man)
         log(f"repaired {fixed} platform status(es) that said held but were live")
+    try:       # clips that must never post, with the reason (30 Dec 2026)
+        held = json.load(open(os.path.join(HERE, "factory", "held_clips.json")))
+        n = 0
+        for c in man["clips"]:
+            if c["file"] in held and not c.get("done") and not c.get("posted_at"):
+                c["done"], c["scheduled_at"] = True, None
+                n += 1
+        if n:
+            engine.save(man)
+            log(f"held for good: {n} clip(s) (factory/held_clips.json)")
+    except Exception as e:
+        log(f"held list skipped: {e}")
     changed = engine.plan(man)
     if changed:
         log(f"scheduled {changed} clip(s)")

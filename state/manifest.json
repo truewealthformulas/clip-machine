@@ -13022,7 +13022,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2026-12-31T21:34",
+   "scheduled_at": "2027-01-01T08:01",
    "cta_keyword": "GOALS",
    "cta_variant": 55,
    "cover": "KT_MANIFESTING11--01_whybookfail_44s__coverP3.jpg",
@@ -15543,7 +15543,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2027-01-01T08:01",
+   "scheduled_at": "2027-01-01T09:03",
    "cta_keyword": "GOALS",
    "cta_variant": 4,
    "t5_best": 3.4,
@@ -16009,7 +16009,7 @@
    "style": "T5",
    "cover": "KT_HABITS2--01_mussels_63s__coverP3.jpg",
    "cover_v": 4,
-   "scheduled_at": "2026-12-31T20:51",
+   "scheduled_at": "2026-12-31T21:34",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "cine_cover": 20,
@@ -16036,7 +16036,12 @@
    "caption": "Why did Steve Jobs walk when he was stuck?\n\nKevin Trudeau explains a habit Steve Jobs swore by, the 10 minute rule. Kevin says that when you struggle with a decision or a problem, you go outside, take a walk and look at things far away.\n\nHe says this relaxes the brain and helps the right and left sides work together. It is a simple way to clear your mind when you're stuck.\n\nNo app, no cost, just ten minutes and a wider view.\n\nWhere do you go when you need to think clearly?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
    "bytes": 15624015,
    "done": false,
-   "status": {},
+   "status": {
+    "tiktok": "posted",
+    "youtube": "held - YouTube posts in the evening prime time",
+    "facebook": "held - Facebook spaced 6h apart",
+    "instagram": "held - Instagram limited to 5 a day while under review"
+   },
    "cta_kind": "offer",
    "t5_best": 9.6,
    "t5_from": null,
@@ -16065,7 +16070,13 @@
    "hd_avatar": 1,
    "ig_full": "KT_MONEY33--01_jobswalk_41s__ig.mp4",
    "ig_look": "wide",
-   "ig_full_point": 65.4
+   "ig_full_point": 65.4,
+   "posting": false,
+   "links": {
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7725533619774688513"
+   },
+   "caption_at_post": "Why did Steve Jobs walk when he was stuck?\n\nKevin Trudeau explains a habit Steve Jobs swore by, the 10 minute rule. Kevin says that when you struggle with a decision or a problem, you go outside, take a walk and look at things far away.\n\nHe says this relaxes the brain and helps the right and left sides work together. It is a simple way to clear your mind when you're stuck.\n\nNo app, no cost, just ten minutes and a wider view.\n\nWhere do you go when you need to think clearly?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
+   "posted_at": "2026-12-31T13:18"
   },
   {
    "file": "KT_RELATIONSHIPS15/01_daughterlove_43s.mp4",
@@ -16536,7 +16547,7 @@
    "ig_file": "KT_MEDITATION5--01_attitudemoney_66s__igw.mp4",
    "yt_file": "KT_MEDITATION5--01_attitudemoney_66s__yt.mp4",
    "cine_v": 20,
-   "scheduled_at": "2027-01-01T09:03",
+   "scheduled_at": "2027-01-01T10:20",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "ig_full": "KT_MEDITATION5--01_attitudemoney_66s__ig.mp4",

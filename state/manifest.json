@@ -13238,9 +13238,10 @@
    "done": false,
    "status": {
     "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
     "youtube": "held - YouTube posts in the evening prime time",
-    "tiktok": "held - Tiktok spaced 4h apart",
-    "instagram": "held - Instagram reels go out 7 am - 1 pm New York (best hours)"
+    "tiktok": "held - Tiktok spaced 4h apart"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-30T14:56",
@@ -13264,10 +13265,12 @@
    "hd_avatar": 1,
    "posting": false,
    "links": {
-    "facebook": "https://facebook.com/reel/1994678224845865/"
+    "facebook": "https://facebook.com/reel/1994678224845865/",
+    "instagram": "https://www.instagram.com/reel/DhnL6FhgAK2/"
    },
    "caption_at_post": "Dream big, yes. Live in a dream world, no.\n\nKevin Trudeau says people on stage who tell you that you can have anything you want are setting people up for disappointment. They send you after things you have no real chance of reaching.\n\nHis answer: think big and fantasize, then come back and ask what your next logical step is. Pick a target you know you can hit, focus on it, and go one step at a time.\n\nWhat is your next logical step right now?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #goals #success #mindset",
-   "posted_at": "2026-12-30T15:05"
+   "posted_at": "2026-12-30T15:05",
+   "ig_posted_at": "2026-12-31T07:06"
   },
   {
    "file": "KT_MINDSET34/01_selfsabotage_50s.mp4",
@@ -15826,7 +15829,8 @@
     "total_s": 35.6
    },
    "prem_v": 3,
-   "hd_avatar": 1
+   "hd_avatar": 1,
+   "stale": true
   },
   {
    "file": "KT_MANIFESTING45/01_exactlywant_32s.mp4",

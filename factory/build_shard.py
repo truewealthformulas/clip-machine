@@ -15,6 +15,8 @@ sys.path.insert(0, os.path.expanduser("~/ClipMachine"))
 import run_plans as R  # noqa: E402
 from shard import SIZE  # noqa: E402
 
+from wrap_hook import wrap_hook  # noqa: E402
+
 plan, shard = sys.argv[1], int(sys.argv[2])
 p = json.load(open(os.path.join(R.PLANS, f"{plan}.json")))
 key = f"{plan}__s{shard}"
@@ -43,7 +45,14 @@ if h < 1080:
     print(f"REFUSED: source is {h}p, the gate is 1080p")
 else:
     R.fix_edges(key)
-    fixed = json.load(open(os.path.join(R.PLANS, f"{key}.json")))["clips"]
+    # LONG TITLES GET A SECOND LINE (30 Dec 2026): 19 good clips were thrown away only
+    # because the title was one long line, too wide for a phone.
+    kp = os.path.join(R.PLANS, f"{key}.json")
+    kj = json.load(open(kp))
+    for c in kj["clips"]:
+        c["hook"] = wrap_hook(c["hook"])
+    json.dump(kj, open(kp, "w"), indent=1, ensure_ascii=False)
+    fixed = kj["clips"]
     R.batch([key], test=True)                       # render + check, never queue here
     bdir = os.path.join(R.K, "POST_TODAY", p["brand"])
     for c in fixed:

@@ -281,6 +281,18 @@ def gh(*a):
     return subprocess.run(["gh", *a, "-R", REPO], capture_output=True, text=True)
 
 
+def needs(c):
+    """31 Dec 2026 (owner: "no cover"): judged by the cover the clip really carries, because
+    cinematic.py put its own back after this job; and older clips that Instagram never got
+    count too, because the posting robot brings those back (ig_backfill_pick)."""
+    if c.get("done") and not c.get("posted_at") or c.get("dropped") or not c.get("file", "").startswith("KT_"):
+        return False
+    if f"__coverP{V}" in str(c.get("cover") or ""):
+        return False
+    st = str((c.get("status") or {}).get("instagram") or "")
+    return not c.get("posted_at") or not st or st.startswith(("held", "could not fetch"))
+
+
 def main(mode, n):
     import kevin_face as KF
     _, _, rec, ref = KF._load()
@@ -289,9 +301,10 @@ def main(mode, n):
         e = rec.feature(rec.alignCrop(img, f)).reshape(-1)
         return float((ref @ (e / (np.linalg.norm(e) or 1))).max())
     man = json.load(open(MAN))
-    q = [c for c in man["clips"] if not c.get("posted_at") and not c.get("done")
-         and c.get("file", "").startswith("KT_") and c.get("prem_v") != V]
-    q = sorted(q, key=lambda c: c.get("scheduled_at") or "9")[:n]
+    q = [c for c in man["clips"] if needs(c)]
+    # the waiting ones first, then the older ones Instagram never got, newest first
+    q = (sorted([c for c in q if not c.get("posted_at")], key=lambda c: c.get("scheduled_at") or "9")
+         + sorted([c for c in q if c.get("posted_at")], key=lambda c: (bool(c.get("react_v")), c["posted_at"]), reverse=True))[:n]
     os.makedirs(OUT, exist_ok=True)
     print(f"premium covers: {len(q)} clip(s)")
     if not q:
@@ -330,7 +343,7 @@ def save():
     raw = open(MAN).read()
     man = json.loads(raw)
     for c in man["clips"]:
-        if c["file"] in made and not c.get("posted_at") and not c.get("done"):
+        if c["file"] in made and needs(c):
             c["cover"], c["prem_v"] = made[c["file"]], V
     with open(MAN, "w") as f:
         json.dump(man, f, indent=1, ensure_ascii=True)

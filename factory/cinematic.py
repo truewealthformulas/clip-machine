@@ -1294,7 +1294,9 @@ def cmd_commit(d):
                 time.sleep(8)
             os.remove(cup)
             if ok:
-                c["cover"], c["cover_v"] = cname, R.COVER_V
+                if "__coverP" not in str(c.get("cover") or ""):    # 31 Dec: never undo the club cover
+                    c["cover"] = cname
+                c["cover_v"] = R.COVER_V
                 c["cine_cover"] = CINE_V
             else:
                 print("  cover upload FAILED:", cname, flush=True)

@@ -12821,7 +12821,9 @@
    "cover": "KT_WEALTH61--01_grabnowifi_53s__coverP3.jpg",
    "prem_v": 3,
    "ig_file": "KT_WEALTH61--01_grabnowifi_53s__igw.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_WEALTH61--01_grabnowifi_53s__ytw.mp4",
+   "yt_secs": 42.9
   },
   {
    "file": "KT_ADVERSITY33/01_everyrichdisaster_47s.mp4",
@@ -13213,7 +13215,9 @@
    "prem_v": 3,
    "ig_full": "KT_MILLIONAIRE--01_networthnotsales_40s__ig.mp4",
    "ig_look": "wide",
-   "ig_full_point": 65.6
+   "ig_full_point": 65.6,
+   "yt_wide": "KT_MILLIONAIRE--01_networthnotsales_40s__ytw.mp4",
+   "yt_secs": 34.3
   },
   {
    "file": "KT_MILLIONAIRE2/01_peptalk_32s.mp4",
@@ -13440,7 +13444,8 @@
    "ig_full": "KT_MINDSET18--02_happybeforemoney_44s__ig.mp4",
    "ig_look": "wide",
    "ig_full_point": 82.8,
-   "yt_wide": "KT_MINDSET18--02_happybeforemoney_44s__ytw.mp4"
+   "yt_wide": "KT_MINDSET18--02_happybeforemoney_44s__ytw.mp4",
+   "yt_secs": 30.7
   },
   {
    "file": "KT_MINDSET2/01_glassesanalogy_57s.mp4",
@@ -13591,7 +13596,9 @@
    "prem_v": 3,
    "ig_file": "KT_MINDSET43--01_askeduniverse_47s__igw.mp4",
    "ig_look": "wide",
-   "ig_full_point": 42.2
+   "ig_full_point": 42.2,
+   "yt_wide": "KT_MINDSET43--01_askeduniverse_47s__ytw.mp4",
+   "yt_secs": 48.4
   },
   {
    "file": "KT_MINDSET46/01_rockefellerpipe_59s.mp4",
@@ -13739,7 +13746,9 @@
    "prem_v": 3,
    "ig_file": "KT_MINDSET52--01_liberace_37s__igw.mp4",
    "ig_look": "wide",
-   "ig_full_point": 68.2
+   "ig_full_point": 68.2,
+   "yt_wide": "KT_MINDSET52--01_liberace_37s__ytw.mp4",
+   "yt_secs": 68.2
   },
   {
    "file": "KT_MINDSET52/01_richwave_33s.mp4",
@@ -14097,7 +14106,9 @@
    "cover": "KT_PRIORITIES9--01_scheduleeverything_51s__coverP3.jpg",
    "prem_v": 3,
    "ig_file": "KT_PRIORITIES9--01_scheduleeverything_51s__igw.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_PRIORITIES9--01_scheduleeverything_51s__ytw.mp4",
+   "yt_secs": 53.6
   },
   {
    "file": "KT_PRIORITIES9/02_pencilplan_41s.mp4",
@@ -14215,7 +14226,8 @@
    "ig_file": "KT_RELATIONSHIPS9--01_changeyourself_39s__igw.mp4",
    "ig_look": "wide",
    "ig_full_point": 86.4,
-   "yt_wide": "KT_RELATIONSHIPS9--01_changeyourself_39s__ytw.mp4"
+   "yt_wide": "KT_RELATIONSHIPS9--01_changeyourself_39s__ytw.mp4",
+   "yt_secs": 44.6
   },
   {
    "file": "KT_SECRET/01_richbeauty_49s.mp4",
@@ -14293,7 +14305,9 @@
    "prem_v": 3,
    "ig_file": "KT_SUCCESS2--02_memoryinstitute_37s__igw.mp4",
    "ig_look": "wide",
-   "ig_full_point": 66.4
+   "ig_full_point": 66.4,
+   "yt_wide": "KT_SUCCESS2--02_memoryinstitute_37s__ytw.mp4",
+   "yt_secs": 32.1
   },
   {
    "file": "KT_SUCCESS29/02_degreememory_55s.mp4",
@@ -14333,7 +14347,9 @@
    "prem_v": 3,
    "ig_file": "KT_SUCCESS29--02_degreememory_55s__igw.mp4",
    "ig_look": "wide",
-   "ig_full_point": 80.4
+   "ig_full_point": 80.4,
+   "yt_wide": "KT_SUCCESS29--02_degreememory_55s__ytw.mp4",
+   "yt_secs": 53.4
   },
   {
    "file": "KT_SUCCESS50/01_failurehabits_32s.mp4",
@@ -14437,7 +14453,9 @@
    "prem_v": 3,
    "ig_file": "KT_SUCCESS54--01_knowingnothing_38s__igw.mp4",
    "ig_look": "wide",
-   "ig_full_point": 81.3
+   "ig_full_point": 81.3,
+   "yt_wide": "KT_SUCCESS54--01_knowingnothing_38s__ytw.mp4",
+   "yt_secs": 53.7
   },
   {
    "file": "KT_SUCCESS58/01_givingback_31s.mp4",
@@ -14479,7 +14497,9 @@
    "cover": "KT_SUCCESS76--01_seerking_61s__coverP3.jpg",
    "prem_v": 3,
    "ig_file": "KT_SUCCESS76--01_seerking_61s__igw.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_SUCCESS76--01_seerking_61s__ytw.mp4",
+   "yt_secs": 57.4
   },
   {
    "file": "KT_TRUTH3/01_fastestpath_35s.mp4",
@@ -14641,7 +14661,9 @@
    "prem_v": 3,
    "ig_file": "KT_WEALTH3--01_safeworthy_54s__igw.mp4",
    "ig_look": "wide",
-   "ig_full_point": 86.4
+   "ig_full_point": 86.4,
+   "yt_wide": "KT_WEALTH3--01_safeworthy_54s__ytw.mp4",
+   "yt_secs": 86.2
   },
   {
    "file": "KT_WEALTH31/01_speakoutloud_33s.mp4",
@@ -14786,7 +14808,9 @@
    "prem_v": 3,
    "ig_file": "KT_WEALTH34--02_threepillars_54s__igw.mp4",
    "ig_look": "wide",
-   "ig_full_point": 83.5
+   "ig_full_point": 83.5,
+   "yt_wide": "KT_WEALTH34--02_threepillars_54s__ytw.mp4",
+   "yt_secs": 54.2
   },
   {
    "file": "KT_WEALTH37/01_debtfreedream_35s.mp4",
@@ -14829,7 +14853,9 @@
    "ig_file": "KT_WEALTH37--01_debtfreedream_35s__igw.mp4",
    "ig_look": "wide",
    "ig_full_point": 75.5,
-   "ig_posted_at": "2026-12-31T12:31"
+   "ig_posted_at": "2026-12-31T12:31",
+   "yt_wide": "KT_WEALTH37--01_debtfreedream_35s__ytw.mp4",
+   "yt_secs": 56.5
   },
   {
    "file": "KT_WEALTH41/01_memorycred_41s.mp4",
@@ -14976,7 +15002,9 @@
    "prem_v": 3,
    "ig_file": "KT_WEALTH45--01_dontwant_49s__igw.mp4",
    "ig_look": "wide",
-   "ig_full_point": 82.5
+   "ig_full_point": 82.5,
+   "yt_wide": "KT_WEALTH45--01_dontwant_49s__ytw.mp4",
+   "yt_secs": 56.3
   },
   {
    "file": "KT_WEALTH50/01_notquitting_55s.mp4",
@@ -15090,7 +15118,9 @@
    "tt_extra": "ready",
    "ig_file": "KT_WEALTH54--01_nomoneynodegree_34s__igw.mp4",
    "ig_look": "wide",
-   "ig_full_point": 86.4
+   "ig_full_point": 86.4,
+   "yt_wide": "KT_WEALTH54--01_nomoneynodegree_34s__ytw.mp4",
+   "yt_secs": 86.4
   },
   {
    "file": "KT_WEALTH63/01_coursesfail_55s.mp4",
@@ -15252,7 +15282,9 @@
    "prem_v": 3,
    "ig_full": "KT_MANIFESTING36--01_dreamvsaim_46s__ig.mp4",
    "ig_look": "wide",
-   "ig_full_point": 53.4
+   "ig_full_point": 53.4,
+   "yt_wide": "KT_MANIFESTING36--01_dreamvsaim_46s__ytw.mp4",
+   "yt_secs": 53.4
   },
   {
    "file": "KT_MANIFESTING37/01_criminalexchange_57s.mp4",
@@ -15423,7 +15455,9 @@
    "prem_v": 3,
    "ig_full": "KT_INFLUENCE--01_persuasionmyth_60s__ig.mp4",
    "ig_look": "wide",
-   "ig_full_point": 60.4
+   "ig_full_point": 60.4,
+   "yt_wide": "KT_INFLUENCE--01_persuasionmyth_60s__ytw.mp4",
+   "yt_secs": 30.9
   },
   {
    "file": "KT_INFLUENCE/01_stopthinkingmoney_42s.mp4",
@@ -15468,7 +15502,9 @@
    "posted_at": "2026-12-30T17:06",
    "ig_full": "KT_INFLUENCE--01_stopthinkingmoney_42s__ig.mp4",
    "ig_look": "wide",
-   "ig_full_point": 59.3
+   "ig_full_point": 59.3,
+   "yt_wide": "KT_INFLUENCE--01_stopthinkingmoney_42s__ytw.mp4",
+   "yt_secs": 54.3
   },
   {
    "file": "KT_INFLUENCE/02_stutterertomaster_59s.mp4",
@@ -15572,7 +15608,8 @@
    "ig_full": "KT_MANIFESTING39--02_miserablehappy_53s__ig.mp4",
    "ig_look": "wide",
    "ig_full_point": 80.3,
-   "yt_wide": "KT_MANIFESTING39--02_miserablehappy_53s__ytw.mp4"
+   "yt_wide": "KT_MANIFESTING39--02_miserablehappy_53s__ytw.mp4",
+   "yt_secs": 54.5
   },
   {
    "file": "KT_MEDITATION4/01_cavesevenmonths_48s.mp4",
@@ -15953,7 +15990,8 @@
    "ig_look": "wide",
    "hold_until": "2027-01-01T10:20",
    "ig_full_point": 80.2,
-   "yt_wide": "KT_MANIFESTING43--01_waterfrequencyexperiment_54s__ytw.mp4"
+   "yt_wide": "KT_MANIFESTING43--01_waterfrequencyexperiment_54s__ytw.mp4",
+   "yt_secs": 58.7
   },
   {
    "file": "KT_MANIFESTING44/01_magicofsuccess_41s.mp4",
@@ -15998,7 +16036,9 @@
    "prem_v": 3,
    "ig_full": "KT_MANIFESTING44--01_magicofsuccess_41s__ig.mp4",
    "ig_look": "wide",
-   "ig_full_point": 77.6
+   "ig_full_point": 77.6,
+   "yt_wide": "KT_MANIFESTING44--01_magicofsuccess_41s__ytw.mp4",
+   "yt_secs": 39.6
   },
   {
    "file": "KT_HABITS2/01_mussels_63s.mp4",
@@ -16082,7 +16122,9 @@
     "tiktok": "https://tiktok.com/@thesuccessclubco/video/7725533619774688513"
    },
    "caption_at_post": "Why did Steve Jobs walk when he was stuck?\n\nKevin Trudeau explains a habit Steve Jobs swore by, the 10 minute rule. Kevin says that when you struggle with a decision or a problem, you go outside, take a walk and look at things far away.\n\nHe says this relaxes the brain and helps the right and left sides work together. It is a simple way to clear your mind when you're stuck.\n\nNo app, no cost, just ten minutes and a wider view.\n\nWhere do you go when you need to think clearly?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
-   "posted_at": "2026-12-31T13:18"
+   "posted_at": "2026-12-31T13:18",
+   "yt_wide": "KT_MONEY33--01_jobswalk_41s__ytw.mp4",
+   "yt_secs": 49.4
   },
   {
    "file": "KT_RELATIONSHIPS15/01_daughterlove_43s.mp4",
@@ -16166,7 +16208,8 @@
    "ig_full": "KT_ADVERSITY34--01_neverontv_37s__ig.mp4",
    "ig_look": "wide",
    "ig_full_point": 85.9,
-   "yt_wide": "KT_ADVERSITY34--01_neverontv_37s__ytw.mp4"
+   "yt_wide": "KT_ADVERSITY34--01_neverontv_37s__ytw.mp4",
+   "yt_secs": 86.4
   },
   {
    "file": "KT_INFLUENCE2/01_economybad_63s.mp4",
@@ -16203,7 +16246,8 @@
    "ig_full": "KT_INFLUENCE2--01_economybad_63s__ig.mp4",
    "ig_look": "wide",
    "ig_full_point": 85.6,
-   "yt_wide": "KT_INFLUENCE2--01_economybad_63s__ytw.mp4"
+   "yt_wide": "KT_INFLUENCE2--01_economybad_63s__ytw.mp4",
+   "yt_secs": 47.2
   },
   {
    "file": "KT_INFLUENCE2/02_ratsinhead_50s.mp4",
@@ -16240,7 +16284,8 @@
    "ig_full": "KT_INFLUENCE2--02_ratsinhead_50s__ig.mp4",
    "ig_look": "wide",
    "ig_full_point": 44.6,
-   "yt_wide": "KT_INFLUENCE2--02_ratsinhead_50s__ytw.mp4"
+   "yt_wide": "KT_INFLUENCE2--02_ratsinhead_50s__ytw.mp4",
+   "yt_secs": 44.6
   },
   {
    "file": "KT_MANIFESTING45/01_exactlywant_32s.mp4",
@@ -16416,7 +16461,8 @@
    "ig_full": "KT_PURPOSE--01_dutyandbliss_45s__ig.mp4",
    "ig_look": "wide",
    "ig_full_point": 72.7,
-   "yt_wide": "KT_PURPOSE--01_dutyandbliss_45s__ytw.mp4"
+   "yt_wide": "KT_PURPOSE--01_dutyandbliss_45s__ytw.mp4",
+   "yt_secs": 46.2
   },
   {
    "file": "KT_WEALTH67/01_fivefriends_52s.mp4",
@@ -16453,7 +16499,8 @@
    "ig_full": "KT_WEALTH67--01_fivefriends_52s__ig.mp4",
    "ig_look": "wide",
    "ig_full_point": 86.4,
-   "yt_wide": "KT_WEALTH67--01_fivefriends_52s__ytw.mp4"
+   "yt_wide": "KT_WEALTH67--01_fivefriends_52s__ytw.mp4",
+   "yt_secs": 56.3
   },
   {
    "file": "KT_SUCCESS79/01_arnoldrealestate_57s.mp4",
@@ -16500,7 +16547,9 @@
     "instagram": "https://www.instagram.com/reel/DhnnDsSt83t/"
    },
    "caption_at_post": "Arnold's second career surprised a lot of people.\n\nKevin Trudeau explains that Arnold Schwarzenegger didn't just train with champions, he learned how they thought. That mindset helped him become the champion in bodybuilding.\n\nThen Kevin says Arnold did the same in real estate in Beverly Hills: he joined clubs, met people and built relationships with those who knew more and had more experience than him.\n\nWho in your life knows more than you do?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #wealth #mindset",
-   "posted_at": "2026-12-31T11:04"
+   "posted_at": "2026-12-31T11:04",
+   "yt_wide": "KT_SUCCESS79--01_arnoldrealestate_57s__ytw.mp4",
+   "yt_secs": 40.4
   },
   {
    "file": "KT_SMART/01_waltdisney_55s.mp4",
@@ -16537,7 +16586,8 @@
    "ig_full": "KT_SMART--01_waltdisney_55s__ig.mp4",
    "ig_look": "wide",
    "ig_full_point": 54.0,
-   "yt_wide": "KT_SMART--01_waltdisney_55s__ytw.mp4"
+   "yt_wide": "KT_SMART--01_waltdisney_55s__ytw.mp4",
+   "yt_secs": 54.0
   },
   {
    "file": "KT_MEDITATION5/01_attitudemoney_66s.mp4",
@@ -16589,7 +16639,9 @@
    "yt_file": "KT_DEBT5--01_underfive_37s__yt.mp4",
    "cine_v": 20,
    "ig_full": "KT_DEBT5--01_underfive_37s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_DEBT5--01_underfive_37s__ytw.mp4",
+   "yt_secs": 37.0
   },
   {
    "file": "KT_DEBT5/02_zerobalance_43s.mp4",
@@ -16615,7 +16667,9 @@
    "yt_file": "KT_DEBT5--02_zerobalance_43s__yt.mp4",
    "cine_v": 20,
    "ig_full": "KT_DEBT5--02_zerobalance_43s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_DEBT5--02_zerobalance_43s__ytw.mp4",
+   "yt_secs": 49.4
   },
   {
    "file": "KT_KROC/01_colonelsanders_50s.mp4",
@@ -16652,7 +16706,9 @@
    "caption_at_post": "Sleeping in his car at sixty, he still had a plan.\n\nKevin explains the story of Colonel Sanders. He was in his 60s, flat broke, driving from restaurant to restaurant trying to sell his chicken recipe for a small royalty. That was the start of Kentucky Fried Chicken.\n\nKevin's point: it doesn't matter where you are or where you've been. The only thing that matters is where you're going.\n\nIf you could start fresh today, where would you aim?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #mindset #goals #kevintrudeau",
    "posted_at": "2026-12-31T08:14",
    "ig_full": "KT_KROC--01_colonelsanders_50s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_KROC--01_colonelsanders_50s__ytw.mp4",
+   "yt_secs": 51.0
   },
   {
    "file": "KT_MEMORY2/01_seventhgrade_40s.mp4",
@@ -16678,7 +16734,9 @@
    "yt_file": "KT_MEMORY2--01_seventhgrade_40s__yt.mp4",
    "cine_v": 20,
    "ig_full": "KT_MEMORY2--01_seventhgrade_40s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_MEMORY2--01_seventhgrade_40s__ytw.mp4",
+   "yt_secs": 55.8
   },
   {
    "file": "KT_PRAYER7/01_stopbegging_54s.mp4",
@@ -16717,7 +16775,9 @@
    "yt_file": "KT_RELATIONSHIPS17--01_workinside_51s__yt.mp4",
    "cine_v": 20,
    "ig_full": "KT_RELATIONSHIPS17--01_workinside_51s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_RELATIONSHIPS17--01_workinside_51s__ytw.mp4",
+   "yt_secs": 86.4
   },
   {
    "file": "KT_RELATIONSHIPS6/01_boundaryrain_39s.mp4",
@@ -16743,7 +16803,9 @@
    "yt_file": "KT_RELATIONSHIPS6--01_boundaryrain_39s__yt.mp4",
    "cine_v": 20,
    "ig_full": "KT_RELATIONSHIPS6--01_boundaryrain_39s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_RELATIONSHIPS6--01_boundaryrain_39s__ytw.mp4",
+   "yt_secs": 55.5
   },
   {
    "file": "KT_SUCCESS34/01_buttonspushed_40s.mp4",
@@ -16769,7 +16831,9 @@
    "yt_file": "KT_SUCCESS34--01_buttonspushed_40s__yt.mp4",
    "cine_v": 20,
    "ig_full": "KT_SUCCESS34--01_buttonspushed_40s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_SUCCESS34--01_buttonspushed_40s__ytw.mp4",
+   "yt_secs": 56.7
   },
   {
    "file": "KT_WEALTH14/01_painoptional_43s.mp4",
@@ -16795,7 +16859,9 @@
    "yt_file": "KT_WEALTH14--01_painoptional_43s__yt.mp4",
    "cine_v": 20,
    "ig_full": "KT_WEALTH14--01_painoptional_43s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_WEALTH14--01_painoptional_43s__ytw.mp4",
+   "yt_secs": 44.3
   },
   {
    "file": "KT_WEALTH39/01_deservemoney_39s.mp4",
@@ -16821,7 +16887,9 @@
    "yt_file": "KT_WEALTH39--01_deservemoney_39s__yt.mp4",
    "cine_v": 20,
    "ig_full": "KT_WEALTH39--01_deservemoney_39s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_WEALTH39--01_deservemoney_39s__ytw.mp4",
+   "yt_secs": 47.4
   },
   {
    "file": "KT_HAPPINESS4/01_cocacolarecipe_38s.mp4",
@@ -16873,7 +16941,9 @@
    "yt_file": "KT_RELATIONSHIPS18--01_recognitioncraving_27s__yt.mp4",
    "cine_v": 20,
    "ig_full": "KT_RELATIONSHIPS18--01_recognitioncraving_27s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_RELATIONSHIPS18--01_recognitioncraving_27s__ytw.mp4",
+   "yt_secs": 40.8
   },
   {
    "file": "KT_PRAYER9/02_truthinadvance_32s.mp4",

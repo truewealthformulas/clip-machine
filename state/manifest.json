@@ -16095,10 +16095,11 @@
    "bytes": 15624015,
    "done": false,
    "status": {
-    "tiktok": "posted",
-    "youtube": "held - YouTube posts in the evening prime time",
     "facebook": "held - Facebook spaced 6h apart",
-    "instagram": "held - Instagram limited to 5 a day while under review"
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "held - YouTube posts in the evening prime time",
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "t5_best": 9.6,
@@ -16131,12 +16132,14 @@
    "ig_full_point": 65.4,
    "posting": false,
    "links": {
-    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7725533619774688513"
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7725533619774688513",
+    "instagram": "https://www.instagram.com/reel/Dhp7arNpCm2/"
    },
    "caption_at_post": "Why did Steve Jobs walk when he was stuck?\n\nKevin Trudeau explains a habit Steve Jobs swore by, the 10 minute rule. Kevin says that when you struggle with a decision or a problem, you go outside, take a walk and look at things far away.\n\nHe says this relaxes the brain and helps the right and left sides work together. It is a simple way to clear your mind when you're stuck.\n\nNo app, no cost, just ten minutes and a wider view.\n\nWhere do you go when you need to think clearly?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #mindset #success #kevintrudeau",
    "posted_at": "2026-12-31T13:18",
    "yt_wide": "KT_MONEY33--01_jobswalk_41s__ytw.mp4",
-   "yt_secs": 49.4
+   "yt_secs": 49.4,
+   "ig_posted_at": "2027-01-01T08:40"
   },
   {
    "file": "KT_RELATIONSHIPS15/01_daughterlove_43s.mp4",

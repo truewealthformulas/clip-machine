@@ -14208,10 +14208,11 @@
    "bytes": 13497027,
    "done": false,
    "status": {
-    "youtube": "posted",
     "facebook": "held - Facebook spaced 6h apart",
-    "tiktok": "held - Tiktok spaced 4h apart",
-    "instagram": "held - Instagram spaced 1.25h apart while under review"
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "held - Tiktok spaced 4h apart"
    },
    "cta_kind": "question",
    "scheduled_at": "2027-01-01T10:20",
@@ -14238,10 +14239,12 @@
    "yt_secs": 44.6,
    "posting": false,
    "links": {
-    "youtube": "https://youtube.com/shorts/nD7acdfyh5s"
+    "youtube": "https://youtube.com/shorts/nD7acdfyh5s",
+    "instagram": "https://www.instagram.com/reel/DhqW8hNhJHU/"
    },
    "caption_at_post": "Want your life to change? Start with the one thing you control.\n\nKevin Trudeau explains that if you want things in your life to change, you have to change things in your life. The number one job, he says, is working on being a better you, not cutting ties or trying to change anybody else.\n\nHe says that when you change from the inside, the relationship changes too. And even when other people stay the same, how you respond to them can shift completely.\n\nWhich relationship would feel different if you responded differently?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #relationships #kevintrudeau",
-   "posted_at": "2027-01-01T10:26"
+   "posted_at": "2027-01-01T10:26",
+   "ig_posted_at": "2027-01-01T12:40"
   },
   {
    "file": "KT_SECRET/01_richbeauty_49s.mp4",

@@ -1,19 +1,19 @@
-## success_v6xt8s2_p9: 1 of 1 clip(s) passed every gate
+## prayer_v6r8c9a_p7: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-31 21:01
-success_v6xt8s2_p9__s0 (KT_SUCCESS80): 1 of 1 passed pre-render gates
+## 2027-01-01 16:17
+prayer_v6r8c9a_p7__s0 (KT_PRAYER10): 1 of 1 passed pre-render gates
 
-RENDER success_v6xt8s2_p9__s0
-  PASS 01_buttonspushed_57s.mp4  01_buttonspushed_57s.mp4                               10 captions vs the sound  median +0
-       FIRST 5s : It is an energetic imprint. It is a memory. It is a holographic memory of something. | LAST  8s : It is clearer. You can actually confront it fully because you have power, but it does not h
-TEST MODE - passing clips NOT uploaded or queued: KT_SUCCESS80
+RENDER prayer_v6r8c9a_p7__s0
+  PASS 01_wealthychapel_56s.mp4  01_wealthychapel_56s.mp4                               8 captions vs the sound  median +0.
+       FIRST 5s : You can get on your knees. And by the way, one of the secrets. | LAST  8s : More so than ever before. A lot of people don't know, all the wealthy people in the world had chapels and actuall
+TEST MODE - passing clips NOT uploaded or queued: KT_PRAYER10
 
 
 ## UPLOAD
 1 clip(s) to add:
-   KT_SUCCESS80/01_buttonspushed_57s.mp4  (21 MB)
-   added KT_SUCCESS80/01_buttonspushed_57s.mp4
+   KT_PRAYER10/01_wealthychapel_56s.mp4  (22 MB)
+   added KT_PRAYER10/01_wealthychapel_56s.mp4
 
-manifest now holds 492 clips
+manifest now holds 493 clips
 commit and push state/manifest.json to let the machine see them

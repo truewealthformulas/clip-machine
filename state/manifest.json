@@ -13424,7 +13424,7 @@
    "done": false,
    "status": {},
    "cta_kind": "offer",
-   "scheduled_at": "2027-01-01T22:57",
+   "scheduled_at": "2027-01-02T12:18",
    "cta_keyword": "GOALS",
    "cta_variant": 62,
    "cover": "KT_MINDSET18--02_happybeforemoney_44s__coverP3.jpg",
@@ -15991,7 +15991,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2027-01-02T12:18",
+   "scheduled_at": "2027-01-01T13:03",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 20.4,
@@ -17120,7 +17120,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2027-01-01T13:03",
+   "scheduled_at": "2027-01-01T22:57",
    "cta_keyword": "GOALS",
    "cta_variant": 0
   }

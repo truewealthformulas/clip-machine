@@ -17212,7 +17212,9 @@
    "cine_v": 20,
    "prem_v": 3,
    "ig_full": "KT_PRAYER10--01_wealthychapel_56s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_PRAYER10--01_wealthychapel_56s__ytw.mp4",
+   "yt_secs": 86.4
   }
  ],
  "replan_v": 3

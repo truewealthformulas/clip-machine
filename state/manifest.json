@@ -16611,8 +16611,14 @@
    "file": "KT_SMART/01_waltdisney_55s.mp4",
    "caption": "Walt Disney had no blueprint when he bought the land.\n\nKevin Trudeau asks: did Disney know how he would raise the money? No. How he would build it? No. How it would be profitable? No.\n\nHe had a vague dream and enough information for the next logical step. That was enough to begin.\n\nWhat would you start if you only needed the next step?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #goals #kevintrudeau",
    "bytes": 15858959,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-31T23:42",
    "cta_keyword": "GOALS",
@@ -16643,7 +16649,16 @@
    "ig_look": "wide",
    "ig_full_point": 54.0,
    "yt_wide": "KT_SMART--01_waltdisney_55s__ytw.mp4",
-   "yt_secs": 54.0
+   "yt_secs": 54.0,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1174046608943053/",
+    "instagram": "https://www.instagram.com/reel/DhpxHuVAG_Z/",
+    "youtube": "https://youtube.com/shorts/HYWgpkEpTRk",
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7725810693982784820"
+   },
+   "caption_at_post": "Walt Disney had no blueprint when he bought the land.\n\nKevin Trudeau asks: did Disney know how he would raise the money? No. How he would build it? No. How it would be profitable? No.\n\nHe had a vague dream and enough information for the next logical step. That was enough to begin.\n\nWhat would you start if you only needed the next step?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #success #goals #kevintrudeau",
+   "posted_at": "2027-01-01T07:14"
   },
   {
    "file": "KT_MEDITATION5/01_attitudemoney_66s.mp4",

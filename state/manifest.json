@@ -15999,10 +15999,11 @@
    "bytes": 34810555,
    "done": false,
    "status": {
-    "tiktok": "posted",
-    "youtube": "held - YouTube posts in the evening prime time",
     "facebook": "held - Facebook spaced 6h apart",
-    "instagram": "held - last Instagram spot saved for 7-10 pm New York"
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "held - YouTube posts in the evening prime time",
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-27T12:52",
@@ -16029,7 +16030,8 @@
    },
    "posting": false,
    "links": {
-    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7724045426646617362"
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7724045426646617362",
+    "instagram": "https://www.instagram.com/reel/DhqEn0yMr0d/"
    },
    "caption_at_post": "Is there one magic trick behind getting what you want?\n\nKevin Trudeau says no. He describes success as a recipe with about forty points, and says every one of them matters. Some matter more than others, but each is a real ingredient.\n\nHe compares it to baking a cake. Flour is the big one, but the cinnamon and the small things are what make it fantastic.\n\nWhich ingredient in your own life is missing?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #goals #kevintrudeau",
    "posted_at": "2026-12-27T13:03",
@@ -16038,7 +16040,8 @@
    "ig_look": "wide",
    "ig_full_point": 77.6,
    "yt_wide": "KT_MANIFESTING44--01_magicofsuccess_41s__ytw.mp4",
-   "yt_secs": 39.6
+   "yt_secs": 39.6,
+   "ig_posted_at": "2027-01-01T10:00"
   },
   {
    "file": "KT_HABITS2/01_mussels_63s.mp4",

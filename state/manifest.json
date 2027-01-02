@@ -16837,10 +16837,11 @@
    "bytes": 9970383,
    "done": false,
    "status": {
-    "youtube": "posted",
     "facebook": "held - Facebook limited to 2 a day",
-    "tiktok": "held - Tiktok limited to 3 a day",
-    "instagram": "held - Instagram reels go out 7 am - 1 pm New York (best hours)"
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "held - Tiktok limited to 3 a day"
    },
    "cta_kind": "offer",
    "cover": "KT_DEBT5--02_zerobalance_43s__coverP3.jpg",
@@ -16873,11 +16874,13 @@
    },
    "posting": false,
    "links": {
-    "youtube": "https://youtube.com/shorts/fZ1DPHkWwHA"
+    "youtube": "https://youtube.com/shorts/fZ1DPHkWwHA",
+    "instagram": "https://www.instagram.com/reel/DhsfaKATero/"
    },
    "caption_at_post": "A credit card isn't the enemy. Spending money you don't have is.\n\nKevin Trudeau says that before he uses a card he asks one question: do I have the money in my bank account to pay for this?\n\nHe explains that he uses a credit card instead of a debit card for safety, because if a debit number gets out, someone can reach your bank account. He keeps business charge cards separate from personal credit.\n\nHis bottom line: you want a high credit score.\n\nDo you ask yourself that question before you swipe?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #credit #money #habits",
    "posted_at": "2027-01-01T18:29",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "ig_posted_at": "2027-01-02T08:33"
   },
   {
    "file": "KT_KROC/01_colonelsanders_50s.mp4",

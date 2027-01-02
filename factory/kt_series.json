@@ -8809,7 +8809,8 @@
      "Hurt Your Credit"
     ],
     "caption": "Your credit score cares how much of your limit you use.\n\nKevin Trudeau explains the idea of credit utilization. If you use half of your limit, your score still goes down.\n\nHis rule is to stay under five percent of the limit, which means owing very little on the card at any time.\n\nKevin says that is what it takes for the score to go up.\n\nHow much of your limit do you usually use?\n\n#ad #credit #money #habits",
-    "cta_kind": "offer"
+    "cta_kind": "offer",
+    "locked": true
    },
    {
     "slug": "zerobalance",
@@ -8858,7 +8859,8 @@
      "Changes Kids' Confidence"
     ],
     "caption": "What happens when kids train their memory? A class found out.\n\nKevin explains that if a child can improve how they recall, it changes everything. He tells of a seventh grade class he taught memory skills to in nine hours.\n\nBy the end of the school year, he says, they were eight months ahead of the curriculum and their vocabulary was at college sophomore level. Absences were virtually zero because the kids couldn't wait to go to school.\n\nIn his view, excelling lifts self-image and self-esteem.\n\nWhat made you feel confident at school?\n\n#ad #memory #confidence #habits",
-    "cta_kind": "question"
+    "cta_kind": "question",
+    "locked": true
    }
   ]
  },
@@ -8912,7 +8914,8 @@
      "Protects Your Mind"
     ],
     "caption": "The only boundary that matters isn't about other people.\n\nKevin Trudeau says the real question is whether you allow negative influence to affect you. He compares it to sitting in a car during a downpour: the rain pours down and you stay dry.\n\nWhen it stops, you get out, or you carry an umbrella. He says people can say anything to him and it has zero effect, because he is at cause over his own environment.\n\nWhat would it feel like to stay dry while others pour negativity?\n\n#ad #mindset #confidence #kevintrudeau",
-    "cta_kind": "question"
+    "cta_kind": "question",
+    "locked": true
    }
   ]
  },
@@ -9158,6 +9161,42 @@
     ],
     "caption": "Why giving and forgiving come before everything else, says Kevin.\n\nKevin Trudeau teaches that forgiveness and giving go hand in hand. In this clip he keeps it simple: forgive, give love, give compassion, and stop arguing and fighting.\n\nHe says the spiritual books state it many times: if you do not forgive, prayer does not work. His closing advice is short: do not be afraid to give.\n\nWhat is one thing you could give today without expecting anything back?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #success #love #kevintrudeau",
     "cta_kind": "offer"
+   }
+  ]
+ },
+ "prayer_v6r8c9a_p9": {
+  "source": "v6r8c9a.mp4",
+  "brand": "KT_PRAYER12",
+  "note": "",
+  "clips": [
+   {
+    "slug": "peaceprayer",
+    "in": 109.71,
+    "out": 161.83,
+    "hook": [
+     "Why Prayer Still",
+     "Matters For Happiness"
+    ],
+    "caption": "Billions pray for peace, yet the wars never stop. Why pray at all?\n\nKevin Trudeau shares what the Dalai Lama said: the whole world has prayed for peace for tens of thousands of years, and there is still war.\n\nSo why should you pray? Kevin says that when prayer is done properly, and you understand what it actually is, it opens up blessings in your life.\n\nDoes prayer look different to you when you think of it that way?\n\nKevin's free training, Your Wish Is Your Command, is in my highlights.\n\n#ad #happiness #mindset #kevintrudeau",
+    "cta_kind": "question"
+   }
+  ]
+ },
+ "wealth_v5ky1ig_p2": {
+  "source": "v5ky1ig.mp4",
+  "brand": "KT_WEALTH68",
+  "note": "",
+  "clips": [
+   {
+    "slug": "threeskills",
+    "in": 547.74,
+    "out": 576.9,
+    "hook": [
+     "The First Skill",
+     "For Money Online"
+    ],
+    "caption": "Most online money advice skips this first skill.\n\nKevin Trudeau says there are three skills to know, and the first is communication. Online, you have to get your point across, whether people are reading your words, listening to your audio or watching your video.\n\nHe says that without it, you will not succeed in business. Communication, he adds, is an art and a science.\n\nHow clearly do you get your point across?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #business #success",
+    "cta_kind": "question"
    }
   ]
  }

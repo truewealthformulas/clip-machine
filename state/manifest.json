@@ -17263,7 +17263,9 @@
    "cine_v": 20,
    "prem_v": 3,
    "ig_full": "KT_MEDITATION6--01_titanssecrettechnique_57s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_MEDITATION6--01_titanssecrettechnique_57s__ytw.mp4",
+   "yt_secs": 55.8
   },
   {
    "file": "KT_MIND2/01_dnaexperiment_52s.mp4",
@@ -17289,7 +17291,9 @@
    "cine_v": 20,
    "prem_v": 3,
    "ig_full": "KT_MIND2--01_dnaexperiment_52s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_MIND2--01_dnaexperiment_52s__ytw.mp4",
+   "yt_secs": 56.7
   }
  ],
  "replan_v": 3

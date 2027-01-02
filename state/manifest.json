@@ -16807,7 +16807,7 @@
    "cta_kind": "offer",
    "cover": "KT_DEBT5--01_underfive_37s__coverP3.jpg",
    "prem_v": 3,
-   "scheduled_at": "2027-01-02T12:18",
+   "scheduled_at": "2027-01-02T11:24",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 62.2,
@@ -16933,7 +16933,7 @@
    "cta_kind": "question",
    "cover": "KT_MEMORY2--01_seventhgrade_40s__coverP3.jpg",
    "prem_v": 3,
-   "scheduled_at": "2027-01-02T19:33",
+   "scheduled_at": "2027-01-02T12:12",
    "cta_keyword": "GOALS",
    "cta_variant": 8,
    "t5_best": 46.7,
@@ -17218,7 +17218,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2027-01-02T15:00",
+   "scheduled_at": "2027-01-02T19:33",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 20.5,
@@ -17329,7 +17329,10 @@
    "bytes": 14254417,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2027-01-02T12:18",
+   "cta_keyword": "GOALS",
+   "cta_variant": 2
   },
   {
    "file": "KT_MINDSET65/01_whoyoulisten_45s.mp4",
@@ -17337,7 +17340,10 @@
    "bytes": 12475866,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2027-01-02T14:07",
+   "cta_keyword": "GOALS",
+   "cta_variant": 1
   },
   {
    "file": "KT_PRAYER11/01_realreason_37s.mp4",
@@ -17345,7 +17351,10 @@
    "bytes": 13909471,
    "done": false,
    "status": {},
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "scheduled_at": "2027-01-02T15:00",
+   "cta_keyword": "GOALS",
+   "cta_variant": 0
   },
   {
    "file": "KT_PRAYER11/02_outgive_38s.mp4",
@@ -17353,7 +17362,10 @@
    "bytes": 15502459,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2027-01-03T06:57",
+   "cta_keyword": "GOALS",
+   "cta_variant": 3
   }
  ],
  "replan_v": 3

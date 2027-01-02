@@ -16807,10 +16807,11 @@
    "bytes": 9667883,
    "done": false,
    "status": {
-    "youtube": "posted",
-    "tiktok": "posted",
     "facebook": "held - Facebook spaced 6h apart",
-    "instagram": "held - Instagram spaced 1.25h apart while under review"
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "cover": "KT_DEBT5--01_underfive_37s__coverP3.jpg",
@@ -16844,10 +16845,12 @@
    "posting": false,
    "links": {
     "youtube": "https://youtube.com/shorts/WYca14vmub8",
-    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7726249067277241606"
+    "tiktok": "https://tiktok.com/@thesuccessclubco/video/7726249067277241606",
+    "instagram": "https://www.instagram.com/reel/Dhs7vrTzuqm/"
    },
    "caption_at_post": "Your credit score cares how much of your limit you use.\n\nKevin Trudeau explains the idea of credit utilization. If you use half of your limit, your score still goes down.\n\nHis rule is to stay under five percent of the limit, which means owing very little on the card at any time.\n\nKevin says that is what it takes for the score to go up.\n\nHow much of your limit do you usually use?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #credit #money #habits",
-   "posted_at": "2027-01-02T11:34"
+   "posted_at": "2027-01-02T11:34",
+   "ig_posted_at": "2027-01-02T12:40"
   },
   {
    "file": "KT_DEBT5/02_zerobalance_43s.mp4",
@@ -16997,7 +17000,7 @@
    "cta_kind": "question",
    "cover": "KT_RELATIONSHIPS17--01_workinside_51s__coverP3.jpg",
    "prem_v": 3,
-   "scheduled_at": "2027-01-02T19:23",
+   "scheduled_at": "2027-01-02T19:33",
    "cta_keyword": "GOALS",
    "cta_variant": 7,
    "t5_best": 42.4,
@@ -17249,7 +17252,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2027-01-02T19:33",
+   "scheduled_at": "2027-01-02T20:15",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 20.5,
@@ -17285,7 +17288,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2027-01-02T20:15",
+   "scheduled_at": "2027-01-02T20:47",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "t5_best": 42.1,
@@ -17369,7 +17372,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2027-01-02T20:47",
+   "scheduled_at": "2027-01-02T21:08",
    "cta_keyword": "GOALS",
    "cta_variant": 2,
    "cover": "KT_MEDITATION7--01_howlong_41s__coverP3.jpg",
@@ -17391,7 +17394,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2027-01-02T21:08",
+   "scheduled_at": "2027-01-02T21:56",
    "cta_keyword": "GOALS",
    "cta_variant": 1,
    "cover": "KT_MINDSET65--01_whoyoulisten_45s__coverP3.jpg",
@@ -17413,7 +17416,7 @@
    "done": false,
    "status": {},
    "cta_kind": "question",
-   "scheduled_at": "2027-01-02T21:56",
+   "scheduled_at": "2027-01-02T19:23",
    "cta_keyword": "GOALS",
    "cta_variant": 0,
    "cover": "KT_PRAYER11--01_realreason_37s__coverP3.jpg",

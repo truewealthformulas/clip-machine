@@ -17414,7 +17414,9 @@
    "yt_file": "KT_MEDITATION7--01_howlong_41s__yt.mp4",
    "cine_v": 20,
    "ig_full": "KT_MEDITATION7--01_howlong_41s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_MEDITATION7--01_howlong_41s__ytw.mp4",
+   "yt_secs": 86.4
   },
   {
    "file": "KT_MINDSET65/01_whoyoulisten_45s.mp4",
@@ -17449,7 +17451,9 @@
    "yt_file": "KT_MINDSET65--01_whoyoulisten_45s__yt.mp4",
    "cine_v": 20,
    "ig_full": "KT_MINDSET65--01_whoyoulisten_45s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_MINDSET65--01_whoyoulisten_45s__ytw.mp4",
+   "yt_secs": 55.0
   },
   {
    "file": "KT_PRAYER11/01_realreason_37s.mp4",
@@ -17484,7 +17488,9 @@
    "yt_file": "KT_PRAYER11--01_realreason_37s__yt.mp4",
    "cine_v": 20,
    "ig_full": "KT_PRAYER11--01_realreason_37s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_PRAYER11--01_realreason_37s__ytw.mp4",
+   "yt_secs": 86.5
   },
   {
    "file": "KT_PRAYER11/02_outgive_38s.mp4",
@@ -17510,7 +17516,9 @@
    "yt_file": "KT_PRAYER11--02_outgive_38s__yt.mp4",
    "cine_v": 20,
    "ig_full": "KT_PRAYER11--02_outgive_38s__ig.mp4",
-   "ig_look": "wide"
+   "ig_look": "wide",
+   "yt_wide": "KT_PRAYER11--02_outgive_38s__ytw.mp4",
+   "yt_secs": 39.8
   }
  ],
  "replan_v": 3

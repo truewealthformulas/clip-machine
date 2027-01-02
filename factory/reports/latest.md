@@ -1,33 +1,51 @@
-## meditation_v6s6277_p4: 1 of 1 clip(s) passed every gate
+## meditation_v6s6277_p5: 1 of 1 clip(s) passed every gate
 
 
-## 2027-01-01 21:21
-meditation_v6s6277_p4__s0 (KT_MEDITATION6): 1 of 1 passed pre-render gates
+## 2027-01-02 14:55
+meditation_v6s6277_p5__s0 (KT_MEDITATION7): 1 of 1 passed pre-render gates
 
-RENDER meditation_v6s6277_p4__s0
-  PASS 01_titanssecrettechnique_57s.mp4  01_titanssecrettechnique_57s.mp4                       11 captions vs the sound  median +0
-       FIRST 5s : That is the process of meditation. As I mentioned, what wealthy people | LAST  8s : Sometimes they would stop and pick up a leaf or a rock and just stare at it for 20 minutes.
-TEST MODE - passing clips NOT uploaded or queued: KT_MEDITATION6
-
-
-## mind_v6ulxgr: 1 of 1 clip(s) passed every gate
+RENDER meditation_v6s6277_p5__s0
+  PASS 01_howlong_41s.mp4  01_howlong_41s.mp4                                     10 captions vs the sound  median +0
+       FIRST 5s : Okay. How long should you meditate? | LAST  8s : If you spend five minutes, you don't get twice as much benefit. You may get 10% more benefit, even though you are spending twice as much tim
+TEST MODE - passing clips NOT uploaded or queued: KT_MEDITATION7
 
 
-## 2027-01-01 21:21
-mind_v6ulxgr__s0 (KT_MIND2): 1 of 1 passed pre-render gates
+## mindset_v5ky88y: 1 of 1 clip(s) passed every gate
 
-RENDER mind_v6ulxgr__s0
-  PASS 01_dnaexperiment_52s.mp4  01_dnaexperiment_52s.mp4                               6 captions vs the sound  median +0.
-       FIRST 5s : And someone said, let me know time and space. Look, scientists have proven | LAST  8s : Instantaneously. They show you a picture of a baby or some puppies. And guess what happens to the DNA
-TEST MODE - passing clips NOT uploaded or queued: KT_MIND2
+
+## 2027-01-02 14:55
+mindset_v5ky88y__s0 (KT_MINDSET65): 1 of 1 passed pre-render gates
+
+RENDER mindset_v5ky88y__s0
+  PASS 01_whoyoulisten_45s.mp4  01_whoyoulisten_45s.mp4                                11 captions vs the sound  median +0
+       FIRST 5s : Who do you listen to? Beware of those experts who I am certain are very well intentioned by | LAST  8s : That they have not achieved that state of being, the witness of the mind. Therefore,
+TEST MODE - passing clips NOT uploaded or queued: KT_MINDSET65
+
+
+## prayer_v6r8c9a_p8: 2 of 2 clip(s) passed every gate
+
+
+## 2027-01-02 15:07
+prayer_v6r8c9a_p8__s0 (KT_PRAYER11): 2 of 2 passed pre-render gates
+
+RENDER prayer_v6r8c9a_p8__s0
+  PASS 01_realreason_37s.mp4  01_realreason_37s.mp4                                  9 captions vs the sound  median +0.
+       FIRST 5s : You were probably thinking, "Oh, I know. The reason I want to pray is so that I can get stuff." | LAST  8s : It creates blessings in your life and helps you manifest and create the things t
+  PASS 02_outgive_38s.mp4  02_outgive_38s.mp4                                     7 captions vs the sound  median +0.
+       FIRST 5s : If you don't forgive, prayers don't work. This is stated | LAST  8s : Give it back a hundredfold in this lifetime. Give and it shall be given back to you a hundred to a thousand times.
+TEST MODE - passing clips NOT uploaded or queued: KT_PRAYER11
 
 
 ## UPLOAD
-2 clip(s) to add:
-   KT_MEDITATION6/01_titanssecrettechnique_57s.mp4  (20 MB)
-   KT_MIND2/01_dnaexperiment_52s.mp4  (16 MB)
-   added KT_MEDITATION6/01_titanssecrettechnique_57s.mp4
-   added KT_MIND2/01_dnaexperiment_52s.mp4
+4 clip(s) to add:
+   KT_MEDITATION7/01_howlong_41s.mp4  (14 MB)
+   KT_MINDSET65/01_whoyoulisten_45s.mp4  (12 MB)
+   KT_PRAYER11/01_realreason_37s.mp4  (14 MB)
+   KT_PRAYER11/02_outgive_38s.mp4  (16 MB)
+   added KT_MEDITATION7/01_howlong_41s.mp4
+   added KT_MINDSET65/01_whoyoulisten_45s.mp4
+   added KT_PRAYER11/01_realreason_37s.mp4
+   added KT_PRAYER11/02_outgive_38s.mp4
 
-manifest now holds 495 clips
+manifest now holds 499 clips
 commit and push state/manifest.json to let the machine see them

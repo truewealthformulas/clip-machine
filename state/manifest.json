@@ -17332,7 +17332,9 @@
    "cta_kind": "question",
    "scheduled_at": "2027-01-02T12:18",
    "cta_keyword": "GOALS",
-   "cta_variant": 2
+   "cta_variant": 2,
+   "cover": "KT_MEDITATION7--01_howlong_41s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_MINDSET65/01_whoyoulisten_45s.mp4",
@@ -17343,7 +17345,9 @@
    "cta_kind": "question",
    "scheduled_at": "2027-01-02T14:07",
    "cta_keyword": "GOALS",
-   "cta_variant": 1
+   "cta_variant": 1,
+   "cover": "KT_MINDSET65--01_whoyoulisten_45s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_PRAYER11/01_realreason_37s.mp4",
@@ -17354,7 +17358,9 @@
    "cta_kind": "question",
    "scheduled_at": "2027-01-02T15:00",
    "cta_keyword": "GOALS",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "cover": "KT_PRAYER11--01_realreason_37s__coverP3.jpg",
+   "prem_v": 3
   },
   {
    "file": "KT_PRAYER11/02_outgive_38s.mp4",
@@ -17365,7 +17371,9 @@
    "cta_kind": "offer",
    "scheduled_at": "2027-01-03T06:57",
    "cta_keyword": "GOALS",
-   "cta_variant": 3
+   "cta_variant": 3,
+   "cover": "KT_PRAYER11--02_outgive_38s__coverP3.jpg",
+   "prem_v": 3
   }
  ],
  "replan_v": 3

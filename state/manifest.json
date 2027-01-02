@@ -17254,13 +17254,14 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MEDITATION6--01_titanssecrettechnique_57s__cover20.jpg",
+   "cover": "KT_MEDITATION6--01_titanssecrettechnique_57s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_MEDITATION6--01_titanssecrettechnique_57s__tt.mp4",
    "ig_file": "KT_MEDITATION6--01_titanssecrettechnique_57s__ig.mp4",
    "yt_file": "KT_MEDITATION6--01_titanssecrettechnique_57s__yt.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "prem_v": 3
   },
   {
    "file": "KT_MIND2/01_dnaexperiment_52s.mp4",
@@ -17277,13 +17278,14 @@
    "t5_v": 5,
    "t5_zoom": 1.0,
    "style": "T5",
-   "cover": "KT_MIND2--01_dnaexperiment_52s__cover20.jpg",
+   "cover": "KT_MIND2--01_dnaexperiment_52s__coverP3.jpg",
    "cover_v": 4,
    "cine_cover": 20,
    "tiktok_file": "KT_MIND2--01_dnaexperiment_52s__tt.mp4",
    "ig_file": "KT_MIND2--01_dnaexperiment_52s__ig.mp4",
    "yt_file": "KT_MIND2--01_dnaexperiment_52s__yt.mp4",
-   "cine_v": 20
+   "cine_v": 20,
+   "prem_v": 3
   }
  ],
  "replan_v": 3

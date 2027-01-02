@@ -16010,10 +16010,11 @@
    "bytes": 10975404,
    "done": false,
    "status": {
-    "youtube": "posted",
     "facebook": "held - Facebook spaced 6h apart",
-    "tiktok": "held - Tiktok spaced 4h apart",
-    "instagram": "held - Instagram limited to 5 a day while under review"
+    "instagram": "posted",
+    "instagram_story": "story rejected - likely over the 60s story cap; no 59s cut was available for this clip",
+    "youtube": "posted",
+    "tiktok": "held - Tiktok spaced 4h apart"
    },
    "cta_kind": "question",
    "scheduled_at": "2027-01-01T13:03",
@@ -16047,12 +16048,14 @@
    "yt_secs": 58.7,
    "posting": false,
    "links": {
-    "youtube": "https://youtube.com/shorts/PF7WJYJu3hc"
+    "youtube": "https://youtube.com/shorts/PF7WJYJu3hc",
+    "instagram": "https://www.instagram.com/reel/Dhsolh_x4cu/"
    },
    "caption_at_post": "What happens when someone feels anger and aims it at a glass of water?\n\nKevin Trudeau describes an experiment. People looked at water and tried to send out a feeling, like anger or love. Then the water was frozen, sliced and compared with the original crystal.\n\nHe says the crystal changed every single time.\n\nWhich feeling would you choose to send out more often?\n\nKevin's book, Your Wish Is Your Command, is in my highlights.\n\n#ad #mindset #energy",
    "posted_at": "2027-01-01T13:14",
    "tiktok_file": "KT_MANIFESTING43--01_waterfrequencyexperiment_54s__tt.mp4",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "ig_posted_at": "2027-01-02T09:53"
   },
   {
    "file": "KT_MANIFESTING44/01_magicofsuccess_41s.mp4",

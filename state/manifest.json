@@ -16754,13 +16754,12 @@
    "file": "KT_MEDITATION5/01_attitudemoney_66s.mp4",
    "caption": "Why a wealthy man got furious over one careless remark about attitude.\n\nKevin Trudeau tells a story from 1979. He met a wealthy man in a Rolls Royce who had a positive, upbeat attitude. Kevin made a joke about it, and the man was upset because he cared and knew that mindset would hold Kevin back.\n\nThe man's lesson, as Kevin tells it: the attitude has to come first, and you keep it week after week, even when times are tight.\n\nWhich comes first for you, the attitude or the results?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #success #mindset",
    "bytes": 9290230,
-   "done": true,
+   "done": false,
    "status": {
     "facebook": "posted",
     "instagram": "posted",
     "instagram_story": "story posted",
-    "youtube": "posted",
-    "tiktok": "sent to Buffer - publishing by itself, not confirmed live after 2.5 min (Buffer post 6b38e7d685d68a419cc30e14)"
+    "youtube": "posted"
    },
    "cta_kind": "question",
    "t5_best": 15.9,
@@ -16799,7 +16798,13 @@
    },
    "caption_at_post": "Why a wealthy man got furious over one careless remark about attitude.\n\nKevin Trudeau tells a story from 1979. He met a wealthy man in a Rolls Royce who had a positive, upbeat attitude. Kevin made a joke about it, and the man was upset because he cared and knew that mindset would hold Kevin back.\n\nThe man's lesson, as Kevin tells it: the attitude has to come first, and you keep it week after week, even when times are tight.\n\nWhich comes first for you, the attitude or the results?\n\nKevin's network for money and success thinking (GIN) is in my highlights.\n\n#ad #money #success #mindset",
    "posted_at": "2027-01-02T07:07",
-   "tt_extra": "ready"
+   "tt_extra": "ready",
+   "retry_only": [
+    "tiktok"
+   ],
+   "agent_retried": [
+    "tiktok"
+   ]
   },
   {
    "file": "KT_DEBT5/01_underfive_37s.mp4",
